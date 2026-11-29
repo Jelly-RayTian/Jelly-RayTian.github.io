@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 import { localePaths } from '../../lib/paths';
 import { home } from '../../content/data/pages';
+import { work } from '../../content/data/work';
 import { content, entry, prs, repos, repoStats } from '../../lib/data';
 import { route, t, type Lang } from '../../i18n/ui';
 import Entry from '../../components/Entry.astro';
@@ -85,6 +86,7 @@ const recognition = [
 ];
 const sections = [
   { id: 'education', label: L('Education', '教育') },
+  { id: 'work', label: L('Work experience', '工作经历') },
   { id: 'experience', label: L('Experience', '经历') },
   { id: 'projects', label: L('Projects', '项目') },
   { id: 'open-source', label: L('Open source', '开源') },
@@ -138,6 +140,13 @@ const profile = [
             desc={L('Coursework: CS 135 Designing Functional Programs · MATH 135 Algebra · MATH 137 Calculus 1 · ECON 101 Introductory Microeconomics', '课程：CS 135 函数式程序设计 · MATH 135 代数 · MATH 137 微积分 1 · ECON 101 微观经济学入门')} />
           <Entry when={hs.date} title={hs.org} role={hs.degree} sub={hs.place}
             desc={L('Average approximately 93.3% · Calculus 12 · Statistics 12 · Computer Science 12 · Physics 12 · Economics 12', '平均分约 93.3% · Calculus 12 · Statistics 12 · Computer Science 12 · Physics 12 · Economics 12')} />
+        </div>
+      </section>
+
+      <section class="sec" id="work">
+        <div class="sec-h"><h2>{L('Work experience', '工作经历')}</h2></div>
+        <div class="entries">
+          {work[lang].map((w) => <Entry when={w.when} title={w.title} role={w.role} sub={w.sub} bullets={w.bullets} tags={w.tags} note={w.note} />)}
         </div>
       </section>
 

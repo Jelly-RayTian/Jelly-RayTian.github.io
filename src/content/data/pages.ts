@@ -4,14 +4,14 @@ import type { Lang } from '../../i18n/ui';
 export const pages: Record<Lang, Record<string, { k: string; h: string; p: string }>> = {
   en: {
     about: { k: 'About', h: 'Profile, education and how to reach me', p: 'Engineering is one part of how I work. The rest is organizing people, helping classmates, making things and staying curious.' },
-    experience: { k: 'Experience', h: 'Hackathons, research, leadership and volunteering', p: 'Competitions and team projects, research and presentations, and the groups I started or ran.' },
+    experience: { k: 'Experience', h: 'Work, hackathons, research, leadership and volunteering', p: 'A software development internship, competitions and team projects, research and presentations, and the groups I started or ran.' },
     projects: { k: 'Projects', h: 'Software I have built', p: 'Independent projects and course concepts. Each page says what I built, how I checked it and where it stands.' },
     openSource: { k: 'Open source', h: 'Pull requests to other people\'s projects', p: 'Every pull request I have sent to other people\'s projects, checked against GitHub and each project\'s main history.' },
     systems: { k: 'Writing', h: 'Publications, articles and systems write-ups', p: 'A self-published technical report, published articles, and longer notes from taking apart game files, Android devices and iOS.' },
   },
   zh: {
     about: { k: '关于', h: '个人简介、教育背景与联系方式', p: '工程只是我做事的一部分。另一部分是组织同伴、帮助同学、动手创作，以及保持好奇。' },
-    experience: { k: '经历', h: '黑客松、研究、领导力与志愿服务', p: '竞赛与团队项目、研究与展示，以及我发起或组织的小组。' },
+    experience: { k: '经历', h: '工作、黑客松、研究、领导力与志愿服务', p: '软件开发实习、竞赛与团队项目、研究与展示，以及我发起或组织的小组。' },
     projects: { k: '项目', h: '我做过的软件', p: '独立项目与课程概念。每个项目页都会说明做了什么、怎么检查、现在进展到哪。' },
     openSource: { k: '开源', h: '提交给他人项目的 pull request', p: '我提交给他人项目的每一个 pull request，已对照 GitHub 和各项目 main 的历史核实。' },
     systems: { k: '写作', h: '报告、文章与系统探索记录', p: '一份自行发布的技术报告、已发表的文章，以及拆解游戏文件、Android 设备和 iOS 的详细记录。' },

@@ -7,6 +7,7 @@ import ContentEntry from '../../../components/ContentEntry.astro';
 import { localePaths } from '../../../lib/paths';
 import { pages } from '../../../content/data/pages';
 import { entriesFor, entry } from '../../../lib/data';
+import { work } from '../../../content/data/work';
 import type { Lang } from '../../../i18n/ui';
 export const getStaticPaths = localePaths;
 const { lang } = Astro.props as { lang: Lang };
@@ -15,6 +16,7 @@ const L = (en: string, cn: string) => (zh ? cn : en);
 const pg = pages[lang].experience;
 const euclid = entry('euclid')[lang];
 const items = [
+  { id: 'work', label: L('Work experience', '工作经历') },
   { id: 'competitions', label: L('Hackathons & competitions', '黑客松与竞赛') },
   { id: 'research', label: L('Research & presentations', '研究与展示') },
   { id: 'leadership', label: L('Leadership', '领导力') },
@@ -25,8 +27,15 @@ const items = [
   <PageHead k={pg.k} h={pg.h} p={pg.p} />
   <SubNav items={items} label={pg.k} />
   <div class="wrap page-body">
-    <section class="sec" id="competitions">
+    <section class="sec" id="work">
       <div class="sec-h"><h2>{items[0].label}</h2></div>
+      <div class="entries">
+        {work[lang].map((w) => <Entry when={w.when} title={w.title} role={w.role} sub={w.sub} bullets={w.bullets} tags={w.tags} note={w.note} />)}
+      </div>
+    </section>
+
+    <section class="sec" id="competitions">
+      <div class="sec-h"><h2>{items[1].label}</h2></div>
       <div class="entries">
         <ContentEntry e={entry('civichack')} lang={lang} when={L('Nov 2026', '2026 年 11 月')} badge={L('Winner', '获奖')} win />
         <ContentEntry e={entry('communihacks')} lang={lang} when={L('Nov 2026', '2026 年 11 月')} badge={L('Team member', '团队成员')} />
@@ -36,7 +45,7 @@ const items = [
     </section>
 
     <section class="sec" id="research">
-      <div class="sec-h"><h2>{items[1].label}</h2></div>
+      <div class="sec-h"><h2>{items[2].label}</h2></div>
       <p class="sec-intro">{L('Course and independent work. It carries less weight than my engineering work, but shows how I think and communicate.', '课程与自发的研究、展示。分量上低于工程工作，但能体现我如何思考和表达。')}</p>
       <div class="entries">
         <Entry when={L('Nov 2026', '2026 年 11 月')} title="When Startup Failures Look the Same" href="https://doi.org/10.5281/zenodo.24096966"
@@ -50,14 +59,14 @@ const items = [
     </section>
 
     <section class="sec" id="leadership">
-      <div class="sec-h"><h2>{items[2].label}</h2></div>
+      <div class="sec-h"><h2>{items[3].label}</h2></div>
       <div class="entries">
         {entriesFor('leadership').filter((e) => e.id !== 'literature-symposium').map((e) => <ContentEntry e={e} lang={lang} />)}
       </div>
     </section>
 
     <section class="sec" id="volunteering">
-      <div class="sec-h"><h2>{items[3].label}</h2></div>
+      <div class="sec-h"><h2>{items[4].label}</h2></div>
       <div class="entries">
         {entriesFor('community').map((e) => <ContentEntry e={e} lang={lang} />)}
       </div>
