@@ -147,55 +147,16 @@
   },
   "creative": {
     "profile": "https://space.bilibili.com/597194489",
-    "stats": [
-      {
-        "value": "1,720",
-        "label": {
-          "en": "followers",
-          "zh": "粉丝"
-        },
-        "src": {
-          "en": "public profile query, 2026-11-02",
-          "zh": "公开主页查询，2026-11-02"
-        }
-      },
-      {
-        "value": "57,522",
-        "label": {
-          "en": "total likes",
-          "zh": "累计获赞"
-        },
-        "src": {
-          "en": "public profile query, 2026-11-02",
-          "zh": "公开主页查询，2026-11-02"
-        }
-      },
-      {
-        "value": "2.999M",
-        "label": {
-          "en": "total plays",
-          "zh": "累计播放"
-        },
-        "src": {
-          "en": "profile screenshot supplied by me",
-          "zh": "本人提供的主页截图"
-        }
-      },
-      {
-        "value": "816",
-        "label": {
-          "en": "uploads",
-          "zh": "投稿"
-        },
-        "src": {
-          "en": "profile screenshot (a public count query returned 771)",
-          "zh": "主页截图（公开计数查询为 771）"
-        }
-      }
-    ],
     "note": {
-      "en": "Account-wide totals, as a snapshot; they change over time.",
-      "zh": "账号整体数字，为某一时刻的快照，会随时间变化。"
+      "en": "Account-wide totals. Followers, likes and videos refresh automatically from the public profile; total plays come from the creator dashboard and are updated by hand.",
+      "zh": "账号整体数字。粉丝、获赞和视频数从公开主页自动刷新；累计播放来自创作中心，手动更新。"
+    },
+    "plays": {
+      "value": "3,013,127",
+      "src": {
+        "en": "creator dashboard screenshot, 2026-11-28",
+        "zh": "创作中心截图，2026-11-28"
+      }
     }
   },
   "entries": [

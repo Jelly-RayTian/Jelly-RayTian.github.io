@@ -24,7 +24,7 @@ src/
   content/
     projects/{en,zh}/*.md    one Markdown file per project and language
     systems/{en,zh}/*.md     systems articles (text, code blocks, images, references)
-    data/                    content.json (experience, education, honours), prs.json, cases.json, pages.ts
+    data/                    content.json (experience, education, honours), prs.json, bilibili.json, cases.json, pages.ts, work.ts
   i18n/ui.ts                 routes and interface strings (EN/ZH)
   lib/                       data helpers
   scripts/                   theme/menu, section highlighting, PR filter (small client scripts)
@@ -49,6 +49,8 @@ scripts/verify-dist.mjs      build verification
 - Merged, open and draft statuses for external PRs update on the next successful refresh. GitHub Actions can delay scheduled runs.
 - Hand-checked facts are kept: each PR's `summary`, and the closed-but-integrated classes (`squashed`, `consolidated`, `retained`). A new PR gets its title as summary; edit it in `prs.json` to improve it. A PR that is closed without being merged shows as `closed_unverified` until classified by hand.
 - Own-repository and private-repository PRs are never listed. Run locally with `node scripts/update-prs.mjs`.
+
+`src/content/data/bilibili.json` holds the Bilibili followers, likes and video count shown on About. The same workflow refreshes it from Bilibili's public, no-login endpoints (`node scripts/update-bilibili.mjs`) and rewrites it at most once a day unless a number changes; a blocked request keeps the last values. Total plays need a logged-in session, so `creative.plays` in `content.json` is updated by hand from the creator dashboard.
 
 ## Notes
 - Personal email and phone are intentionally not on the site.

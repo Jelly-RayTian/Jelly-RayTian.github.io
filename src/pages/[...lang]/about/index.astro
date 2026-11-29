@@ -7,6 +7,7 @@ import ContentEntry from '../../../components/ContentEntry.astro';
 import { localePaths } from '../../../lib/paths';
 import { pages } from '../../../content/data/pages';
 import { content, entriesFor, entry } from '../../../lib/data';
+import bili from '../../../content/data/bilibili.json';
 import { t, type Lang } from '../../../i18n/ui';
 export const getStaticPaths = localePaths;
 const { lang } = Astro.props as { lang: Lang };
@@ -14,6 +15,14 @@ const zh = lang === 'zh';
 const L = (en: string, cn: string) => (zh ? cn : en);
 const pg = pages[lang].about;
 const C = content.creative;
+const n = (v: number) => v.toLocaleString('en-US');
+const auto = L(`public profile, auto-updated · ${bili.date}`, `公开主页自动更新 · ${bili.date}`);
+const biliStats = [
+  { value: n(bili.followers), label: L('followers', '粉丝'), src: auto },
+  { value: n(bili.likes), label: L('total likes', '累计获赞'), src: auto },
+  { value: C.plays.value, label: L('total plays', '累计播放'), src: C.plays.src[lang] },
+  { value: n(bili.videos), label: L('videos', '视频'), src: auto },
+];
 const items = [
   { id: 'profile', label: L('Profile', '简介') },
   { id: 'education', label: L('Education', '教育') },
@@ -72,7 +81,7 @@ const items = [
       <div class="sec-h"><h2>{items[3].label}</h2><a class="arrow-link" href={C.profile}>{L('Bilibili profile', 'Bilibili 个人主页')} ↗</a></div>
       <p class="sec-intro">{L('A video channel with game experiments, modification effects and other creative videos, plus a short-film project.', '一个发布游戏实验、修改效果和其他创作视频的账号，以及一个短片项目。')}</p>
       <div class="cstats">
-        {C.stats.map((s) => <div><b>{s.value}</b><span>{s.label[lang]}</span><small>{s.src[lang]}</small></div>)}
+        {biliStats.map((s) => <div><b>{s.value}</b><span>{s.label}</span><small>{s.src}</small></div>)}
       </div>
       <p class="fine" style="margin:10px 0 24px">{C.note[lang]}</p>
       <div class="entries"><ContentEntry e={entry('film')} lang={lang} /></div>
