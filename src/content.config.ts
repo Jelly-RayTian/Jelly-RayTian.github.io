@@ -11,7 +11,7 @@ const projects = defineCollection({
     lang: z.enum(['en', 'zh']),
     title: z.string(),
     summary: z.string(),
-    kind: z.enum(['software', 'coursework']),
+    kind: z.enum(['software', 'hackathon', 'coursework']),
     order: z.number(),
     featured: z.boolean().default(false),
     stack: z.string().optional(),
