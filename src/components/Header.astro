@@ -15,7 +15,7 @@ const zh = lang === 'zh';
     <nav id="site-nav" aria-label="Main">
       <ul>
         {nav.map((n) => (
-          <li><a href={route(lang, n.path)} aria-current={isActive(n) ? 'page' : undefined}>{t(lang, n.key)}</a></li>
+          <li><a href={route(lang, n.path)} aria-current={isActive(n) ? 'page' : undefined}>{isActive(n) && <span class="nav-pill" aria-hidden="true"></span>}<span class="nav-t">{t(lang, n.key)}</span></a></li>
         ))}
       </ul>
     </nav>

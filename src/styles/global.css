@@ -48,7 +48,10 @@ main:focus{outline:none}
 #site-nav ul{display:flex;gap:2px;list-style:none;padding:0}
 #site-nav a{display:block;padding:7px 12px;border-radius:8px;text-decoration:none;font-size:14.5px;font-weight:500;color:var(--muted);transition:color .15s,background .15s}
 #site-nav a:hover{color:var(--ink);background:color-mix(in srgb,var(--ink) 5%,transparent)}
-#site-nav a[aria-current=page]{color:var(--ink);background:color-mix(in srgb,var(--ink) 7%,transparent)}
+#site-nav a{position:relative}
+#site-nav a[aria-current=page]{color:var(--ink)}
+.nav-pill{position:absolute;inset:0;border-radius:8px;background:color-mix(in srgb,var(--ink) 7%,transparent);view-transition-name:nav-pill}
+.nav-t{position:relative}
 .act{display:flex;align-items:center;gap:6px;flex:none}
 .icon-btn{display:inline-grid;place-items:center;min-width:36px;height:36px;padding:0 10px;border:1px solid var(--line);border-radius:9px;background:var(--card);color:var(--ink);font:600 13px var(--sans);cursor:pointer;text-decoration:none;transition:border-color .15s}
 .icon-btn:hover{border-color:var(--line2)}
@@ -406,5 +409,56 @@ footer nav a:hover{color:var(--accent)}
   .flow-main li:not(:last-child)::after{content:'↓';right:auto;left:50%;top:auto;bottom:-15px;transform:translateX(-50%)}
   .pv{flex-direction:column;align-items:flex-start}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* ---------- motion: quiet by default, a few small touches ---------- */
+@view-transition{navigation:auto}
+.nav{view-transition-name:site-header}
+::view-transition-old(root){animation:vt-out .16s ease-in both}
+::view-transition-new(root){animation:vt-in .34s cubic-bezier(.2,.7,.2,1) .04s both}
+::view-transition-group(nav-pill){animation-duration:.38s;animation-timing-function:cubic-bezier(.3,.8,.2,1)}
+::view-transition-old(site-header),::view-transition-new(site-header){animation-duration:.2s}
+@keyframes vt-out{to{opacity:0;transform:translateY(-6px)}}
+@keyframes vt-in{from{opacity:0;transform:translateY(10px)}}
+/* theme switch: circular reveal from the button (driven in site.ts) */
+html.theme-vt::view-transition-old(root),html.theme-vt::view-transition-new(root){animation:none;mix-blend-mode:normal}
+html.theme-vt .nav,html.theme-vt .nav-pill{view-transition-name:none}
+html.theme-anim #theme svg{animation:icon-in .5s cubic-bezier(.3,1.4,.5,1)}
+@keyframes icon-in{from{opacity:0;transform:rotate(-100deg) scale(.5)}}
+/* logo tilts a little */
+.mark i{transition:transform .35s cubic-bezier(.3,1.5,.5,1)}
+.mark:hover i{transform:rotate(-8deg) scale(1.06)}
+/* home hero: one short staggered entrance */
+.hero-grid>div>*,.hero .profile,.hero .stats{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.hero-grid>div>:nth-child(2){animation-delay:.06s}
+.hero-grid>div>:nth-child(3){animation-delay:.12s}
+.hero-grid>div>:nth-child(4){animation-delay:.18s}
+.hero-grid>div>:nth-child(5){animation-delay:.24s}
+.hero .profile{animation-delay:.16s}
+.hero .stats{animation-delay:.3s}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+/* scroll reveal (classes are added by site.ts, so content shows without JS) */
+.rv{opacity:0;transform:translateY(16px)}
+.rv.in{opacity:1;transform:none;transition:opacity .6s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+/* sliding indicator for the section indexes */
+.spy-ind{position:absolute;background:var(--ink);border-radius:2px;pointer-events:none;opacity:0;transition:transform .35s cubic-bezier(.3,.8,.2,1),width .35s cubic-bezier(.3,.8,.2,1),height .35s cubic-bezier(.3,.8,.2,1),opacity .2s}
+.index ol{position:relative}
+.index .spy-ind{left:-1px;top:0;width:2px}
+.index.has-ind a.on{border-left-color:transparent}
+.subnav .wrap{position:relative}
+.subnav .spy-ind{left:0;bottom:0;height:2px}
+.subnav.has-ind a.on{border-bottom-color:transparent}
+/* cards and links */
+.pcard-img img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.pcard:hover .pcard-img:not(.contain) img{transform:scale(1.03)}
+.pcard:hover .pcard-img.contain img{transform:translateY(-4px)}
+.pcard-meta span:last-child{transition:transform .25s cubic-bezier(.3,.8,.2,1)}
+.pcard:hover .pcard-meta span:last-child{transform:translateX(4px);color:var(--ink)}
+.btn:active{transform:translateY(0) scale(.98)}
+.repo:hover .bar span,.repo .bar span{transition:filter .2s}
+.repo:hover .bar span{filter:saturate(1.3)}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  @view-transition{navigation:none}
+  .rv{opacity:1;transform:none}
+}
 @media print{.nav,.subnav,.index,footer,.act{display:none!important} body{background:#fff}}
