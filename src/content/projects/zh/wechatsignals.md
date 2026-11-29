@@ -7,7 +7,7 @@ kind: "software"
 order: 2
 featured: true
 stack: "TypeScript · Swift · SQLite · macOS"
-period: "Oct 2026"
+period: "2026 年 10 月"
 status: "测试版：v0.1.0-beta.1，arm64，ad-hoc 签名，未公证。"
 image: "/assets/wechatsignals-screenshot.webp"
 imageDark: "/assets/wechatsignals-screenshot.webp"

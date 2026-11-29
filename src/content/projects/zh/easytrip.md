@@ -6,7 +6,7 @@ summary: "面向学生旅行规划概念的营销计划与 VC 风格路演。"
 kind: "coursework"
 order: 6
 featured: false
-stack: "E-commerce course · three-person team"
+stack: "电子商务课程 · 三人团队"
 period: "2026"
 status: "课程概念"
 links: []

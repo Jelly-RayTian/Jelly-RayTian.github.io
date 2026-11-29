@@ -5,7 +5,7 @@ import Entry from '../../../components/Entry.astro';
 import { getCollection } from 'astro:content';
 import { localePaths } from '../../../lib/paths';
 import { pages, systemsPoints } from '../../../content/data/pages';
-import { content } from '../../../lib/data';
+import { content, localMonth } from '../../../lib/data';
 import { route, t, type Lang } from '../../../i18n/ui';
 export const getStaticPaths = localePaths;
 const { lang } = Astro.props as { lang: Lang };
@@ -25,7 +25,7 @@ const outcome = (e: (typeof items)[number]) => e.data.glance.find((g) => g.k ===
           role={L('Technical report · Zenodo', '技术报告 · Zenodo')} sub={L('self-published, not peer-reviewed', '自行发布，未经同行评审')}
           desc={L('Source inspection and log replay of missing and misleading startup diagnostics in Madeira.', '基于源码分析和日志回放，研究 Madeira 启动诊断中的遗漏与误报。')}
           links={[{ label: 'DOI 10.5281/zenodo.24096966', url: 'https://doi.org/10.5281/zenodo.24096966' }]} />
-        {content.writing.map((w) => <Entry when={w.date} title={w.title} href={w.url} role={w.venue} />)}
+        {content.writing.map((w) => <Entry when={localMonth(w.date, lang)} title={w.title} href={w.url} role={w.venue} />)}
       </div>
     </section>
 

@@ -7,7 +7,7 @@ kind: "software"
 order: 5
 featured: false
 stack: "C · Vulkan · MoltenVK"
-period: "Oct 2026"
+period: "2026 年 10 月"
 status: "实验性"
 links: [{"label": "源码", "url": "https://github.com/Jelly-RayTian/Madeira-Experimental"}]
 ---

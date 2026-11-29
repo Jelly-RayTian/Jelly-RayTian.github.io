@@ -6,8 +6,8 @@ summary: "把 LEARN、Crowdmark、Odyssey 的 Waterloo 截止日期、考试和�
 kind: "software"
 order: 1
 featured: true
-stack: "TypeScript · React · Vite · Edge extension"
-period: "Oct 2026 – Present"
+stack: "TypeScript · React · Vite · Edge 扩展"
+period: "2026 年 10 月至今"
 status: "v1.11.0 已在 Microsoft Edge 加载项商店和 GitHub 上线（2026-11-29 核对）。"
 image: "/assets/watdesk.jpg"
 imageDark: "/assets/watdesk-dark.jpg"

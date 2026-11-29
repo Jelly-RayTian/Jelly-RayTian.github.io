@@ -7,7 +7,7 @@ kind: "software"
 order: 3
 featured: false
 stack: "Rust · Tauri · React · SQLite"
-period: "Jun – Jul 2026"
+period: "2026 年 6–7 月"
 status: "7 个正式发布版，v0.1.1 至 v1.0.2。"
 links: [{"label": "源码", "url": "https://github.com/Jelly-RayTian/CodeCompass"}, {"label": "发布版", "url": "https://github.com/Jelly-RayTian/CodeCompass/releases"}]
 ---

@@ -153,7 +153,7 @@ const legacy: Record<string, string> = {
   about: '/about/', achievements: '/about/#honours', leadership: '/experience/#leadership',
   cases: '/open-source/#cases', explorer: '/open-source/#all-prs', wall: '/open-source/', community: '/experience/#volunteering',
   systems: '/systems/', creative: '/about/#creative', papers: '/#research', competitions: '/experience/#competitions',
-  writing: '/#research', yc: '/#looking',
+  writing: '/#research', yc: '/about/#contact',
 };
 const path = location.pathname.replace(/^\/zh(?=\/|$)/, '') || '/';
 const target = legacy[location.hash.slice(1)];

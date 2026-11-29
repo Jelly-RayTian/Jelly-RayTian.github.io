@@ -39,3 +39,11 @@ export const repos = [...new Set(prs.map((p) => p.repo))];
 
 export const entriesFor = (section: string) => content.entries.filter((e) => e.section === section);
 export const entry = (id: string) => content.entries.find((e) => e.id === id)!;
+
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+/** "Nov 2026" -> "2026 年 11 月" on Chinese pages; anything else is returned unchanged. */
+export const localMonth = (d: string, lang: Lang) => {
+  const m = d.match(/^([A-Z][a-z]{2}) (\d{4})$/);
+  const i = m ? MONTHS.indexOf(m[1]) : -1;
+  return lang === 'zh' && m && i >= 0 ? `${m[2]} 年 ${i + 1} 月` : d;
+};

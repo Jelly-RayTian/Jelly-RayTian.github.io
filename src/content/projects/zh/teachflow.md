@@ -6,7 +6,7 @@ summary: "教育科技概念的营销计划：产品定位、背景与竞争分�
 kind: "coursework"
 order: 7
 featured: false
-stack: "Education technology course concept"
+stack: "教育科技课程构想"
 status: "课程概念"
 links: []
 ---

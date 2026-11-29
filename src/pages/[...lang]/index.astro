@@ -4,7 +4,7 @@ import { getCollection } from 'astro:content';
 import { localePaths } from '../../lib/paths';
 import { home } from '../../content/data/pages';
 import { work } from '../../content/data/work';
-import { content, entry, prs, repos, repoStats } from '../../lib/data';
+import { content, entry, localMonth, prs, repos, repoStats } from '../../lib/data';
 import { route, t, type Lang } from '../../i18n/ui';
 import Entry from '../../components/Entry.astro';
 export const getStaticPaths = localePaths;
@@ -18,8 +18,11 @@ const uw = content.education[0][lang];
 const hs = content.education[1][lang];
 const teamRepos = ['CommunihacksSeed/Seedtrack', 'CommunihacksSeed/exodus'];
 const ossRepos = repos.filter((r) => !teamRepos.includes(r)).sort((a, b) => repoStats(b).total - repoStats(a).total);
-const merged = prs.filter((p) => p.status === 'merged' && !teamRepos.includes(p.repo)).length;
-const mergedRepos = ossRepos.filter((r) => repoStats(r).merged > 0).length;
+// One definition everywhere: PRs that GitHub marks merged, in any repository I don't own (same as the open-source page total).
+const merged = prs.filter((p) => p.status === 'merged').length;
+const mergedRepos = repos.filter((r) => repoStats(r).merged > 0).length;
+const mergedTeam = prs.filter((p) => p.status === 'merged' && teamRepos.includes(p.repo)).length;
+const inMainTotal = prs.filter((p) => p.status === 'squashed' || p.status === 'consolidated').length;
 const proj = (slug: string) => route(lang, `/projects/${slug}/`);
 const recentProjectSlugs = ['pixel-buddies', 'velzora', 'ctxport', 'dynamite'];
 const recentProjects = (await getCollection('projects'))
@@ -67,7 +70,7 @@ const ossDesc: Record<string, { name: string; d: string; b: string }> = {
 const facts = [
   { v: '83/100', l: L('Euclid Mathematics Contest 2025', 'Euclid 数学竞赛 2025') },
   { v: '297', l: L('automated tests passing in WatDesk v1.11.0', 'WatDesk v1.11.0 通过的自动化测试') },
-  { v: String(merged), l: L(`pull requests merged in ${mergedRepos} open-source projects`, `个 PR 已合并，涉及 ${mergedRepos} 个开源项目`) },
+  { v: String(merged), l: L(`pull requests merged on GitHub, across ${mergedRepos} repositories`, `个 PR 已在 GitHub 合并，涉及 ${mergedRepos} 个仓库`) },
   { v: L('Winner', '获奖'), l: L('CIVIC Hack 2026 · Best storytelling and visualizations', 'CIVIC Hack 2026 · 最佳叙事与可视化') },
 ];
 const bar = (r: string) => { const st = repoStats(r); const t = st.total || 1; const inMain = st.squashed + st.consolidated; return [
@@ -93,7 +96,6 @@ const sections = [
   { id: 'research', label: L('Research & articles', '研究与文章') },
   { id: 'skills', label: L('Skills', '技能') },
   { id: 'awards', label: L('Honours', '荣誉') },
-  { id: 'looking', label: L('Looking for', '在找什么') },
 ];
 const profile = [
   [L('Program', '专业'), L('Honours Mathematics, Co-op', '数学荣誉学士，Co-op')],
@@ -111,10 +113,9 @@ const profile = [
           <span class="eyebrow">{h.kicker}</span>
           <h1>Ray Tian</h1>
           <p class="lede">{h.lede}</p>
-          <p class="avail"><span class="dot" aria-hidden="true"></span><span>{h.seeking}</span></p>
           <div class="btns">
             <a class="btn primary" href="#projects">{h.ctaProjects}</a>
-            <a class="btn" href="https://www.linkedin.com/in/dong-guo-604726444/">LinkedIn ↗</a>
+            <a class="btn" href="https://www.linkedin.com/in/ray-tian-604726444/">LinkedIn ↗</a>
             <a class="btn" href="https://github.com/Jelly-RayTian">GitHub ↗</a>
           </div>
         </div>
@@ -137,7 +138,7 @@ const profile = [
         <div class="sec-h"><h2>{L('Education', '教育')}</h2><a class="arrow-link" href={route(lang, '/about/#education')}>{L('Details', '详情')} →</a></div>
         <div class="entries">
           <Entry when={uw.date} title={uw.org} role={uw.degree} sub={uw.place}
-            desc={L('Coursework: CS 135 Designing Functional Programs · MATH 135 Algebra · MATH 137 Calculus 1 · ECON 101 Introductory Microeconomics', '课程：CS 135 函数式程序设计 · MATH 135 代数 · MATH 137 微积分 1 · ECON 101 微观经济学入门')} />
+            desc={L('Coursework: CS 135 Designing Functional Programs · MATH 135 Algebra · MATH 137 Calculus 1 · ECON 101 Introductory Microeconomics · ENGL 119 Communications in Mathematics and Computer Science', '课程：CS 135 函数式程序设计 · MATH 135 代数 · MATH 137 微积分 1 · ECON 101 微观经济学入门 · ENGL 119 数学与计算机科学写作与交流')} />
           <Entry when={hs.date} title={hs.org} role={hs.degree} sub={hs.place}
             desc={L('Average approximately 93.3% · Calculus 12 · Statistics 12 · Computer Science 12 · Physics 12 · Economics 12', '平均分约 93.3% · Calculus 12 · Statistics 12 · Computer Science 12 · Physics 12 · Economics 12')} />
         </div>
@@ -171,6 +172,7 @@ const profile = [
 
       <section class="sec" id="open-source">
         <div class="sec-h"><h2>{L('Open-source contributions', '开源贡献')}</h2><a class="arrow-link" href={route(lang, '/open-source/')}>{L('Every pull request', '全部 PR')} →</a></div>
+        <p class="sec-intro">{L(`${merged} pull requests merged on GitHub in total, ${mergedTeam} of them in hackathon team repositories (see Projects). Another ${inMainTotal} were applied to main by maintainers.`, `在 GitHub 上共合并 ${merged} 个 PR，其中 ${mergedTeam} 个在黑客松团队仓库（见“项目”）；另有 ${inMainTotal} 个由维护者应用进 main。`)}</p>
         <div class="repos">
           {ossRepos.map((r) => { const st = repoStats(r); const o = ossDesc[r] ?? { name: r, d: '', b: '' }; return (
             <a class="repo" href={`https://github.com/${r}/pulls?q=author%3AJelly-RayTian`}>
@@ -190,7 +192,7 @@ const profile = [
           <Entry when={L('Nov 2026', '2026 年 11 月')} title="When Startup Failures Look the Same" href="https://doi.org/10.5281/zenodo.24096966"
             role={L('Technical report · Zenodo', '技术报告 · Zenodo')} sub={L('self-published, not peer-reviewed', '自行发布，未经同行评审')}
             desc={L('Examines missing and misleading startup diagnostics in Madeira through source inspection and reproducible log replay. Includes a targeted fix and its evaluation limits.', '通过源码分析和可复现的日志回放研究 Madeira 启动诊断中的遗漏与误报，包含针对性修正及其评估局限。')} />
-          {content.writing.map((w) => <Entry when={w.date} title={w.title} href={w.url} role={w.venue} />)}
+          {content.writing.map((w) => <Entry when={localMonth(w.date, lang)} title={w.title} href={w.url} role={w.venue} />)}
           {research.map((r) => <Entry when={r.date} title={r.title} role={r.role} bullets={r.bullets} />)}
         </div>
       </section>
@@ -210,19 +212,6 @@ const profile = [
           <div><b>CIVIC Hack 2026</b><span>{L('Winner · Best storytelling and visualizations', '获奖 · 最佳叙事与可视化')}</span></div>
           <div><b>{L('Euclid Mathematics Contest 2025', 'Euclid 数学竞赛 2025')}</b><span>83 / 100</span></div>
           {recognition.map(([a, b]) => <div><b>{a}</b><span>{b}</span></div>)}
-        </div>
-      </section>
-
-      <section class="sec" id="looking">
-        <div class="sec-h"><h2>{L('What I\'m looking for', '我在找什么')}</h2></div>
-        <div class="callout">
-          <p>{h.seeking}</p>
-          <p style="margin-top:12px">{L('I\'m on Y Combinator\'s Co-Founder Matching platform, looking to join a founder with a concrete idea and build it together. I\'d cover product and engineering, and I\'m most interested in AI, developer tools, education, consumer and gaming. I\'m a student, so part-time during the term (about 10–15 hours a week, less during exam weeks, more during breaks), remote or Waterloo/Kitchener based — and I\'d like to start with a small trial project before committing.', '我在 Y Combinator 的 Co-Founder Matching 平台上，想加入一位有具体 idea 的创始人，一起把产品做出来。我负责产品与工程，感兴趣的方向是 AI、开发者工具、教育、消费与游戏。我是学生，学期期间兼职（每周约 10–15 小时，考试周会少，假期更多），远程或滑铁卢/Kitchener 本地，希望先从一个小的试做项目开始，合适再长期合作。')}</p>
-          <div class="btns">
-            <a class="btn primary" href="https://www.linkedin.com/in/dong-guo-604726444/">{L('Message me on LinkedIn', '在 LinkedIn 联系我')} ↗</a>
-            <a class="btn" href="https://www.ycombinator.com/cofounder-matching">YC Co-Founder Matching ↗</a>
-            <a class="btn" href={route(lang, '/about/#contact')}>{L('More ways to reach me', '更多联系方式')}</a>
-          </div>
         </div>
       </section>
     </div>

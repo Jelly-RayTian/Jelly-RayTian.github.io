@@ -49,7 +49,8 @@
           "CS 135 — Designing Functional Programs",
           "MATH 135 — Algebra",
           "MATH 137 — Calculus 1",
-          "ECON 101 — Introduction to Microeconomics"
+          "ECON 101 — Introduction to Microeconomics",
+          "ENGL 119 — Communications in Mathematics and Computer Science"
         ]
       },
       "zh": {
@@ -61,7 +62,8 @@
           "CS 135 — 函数式程序设计（Designing Functional Programs）",
           "MATH 135 — 代数（Algebra）",
           "MATH 137 — 微积分 1（Calculus 1）",
-          "ECON 101 — 微观经济学导论"
+          "ECON 101 — 微观经济学导论",
+          "ENGL 119 — 数学与计算机科学写作与交流（Communications in Mathematics and Computer Science）"
         ]
       }
     },
