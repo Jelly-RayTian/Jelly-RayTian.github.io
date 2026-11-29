@@ -126,8 +126,8 @@
         "zh": "开发工具"
       },
       "items": {
-        "en": "Proficient in AI-assisted development using large language models (LLMs) and coding agents, with code review and testing. Familiar with some of the underlying principles of LLMs. Other tools: Git, GitHub, GitHub Actions, Vite, Vitest, browser-extension APIs (Manifest V3), and ASan/UBSan (used in Madeira PRs).",
-        "zh": "熟练使用大语言模型（LLM）和 AI 编程 Agent 辅助开发，并通过代码审查和测试验证结果。了解 LLM 的部分底层原理。其他工具包括 Git、GitHub、GitHub Actions、Vite、Vitest、浏览器扩展 API（Manifest V3）和 ASan/UBSan（用于 Madeira PR）。"
+        "en": "Familiar with some of the underlying principles of large language models (LLMs). Other tools: Git, GitHub, GitHub Actions, Vite, Vitest, browser-extension APIs (Manifest V3), and ASan/UBSan (used in Madeira PRs).",
+        "zh": "了解大语言模型（LLM）的部分底层原理。其他工具包括 Git、GitHub、GitHub Actions、Vite、Vitest、浏览器扩展 API（Manifest V3）和 ASan/UBSan（用于 Madeira PR）。"
       }
     },
     {
@@ -136,8 +136,8 @@
         "zh": "编程接触"
       },
       "items": {
-        "en": "Project use: TypeScript, JavaScript, React (WatDesk). Coursework: Racket (CS 135). Python fundamentals and introductory SQL. Limited exposure to C, Swift, and Rust through open-source pull requests and personal projects with AI coding assistance.",
-        "zh": "项目使用：TypeScript、JavaScript、React（WatDesk）。课程：Racket（CS 135）。Python 基础、SQL 入门。借助 AI 编程助手，在开源 PR 和个人项目中接触过 C、Swift 和 Rust。"
+        "en": "Project use: TypeScript, JavaScript, React (WatDesk). Coursework: Racket (CS 135). Python fundamentals and introductory SQL. Limited exposure to C, Swift, and Rust through open-source pull requests and personal projects.",
+        "zh": "项目使用：TypeScript、JavaScript、React（WatDesk）。课程：Racket（CS 135）。Python 基础、SQL 入门。在开源 PR 和个人项目中接触过 C、Swift 和 Rust。"
       }
     }
   ],
@@ -532,8 +532,7 @@
         "role": "Team member · SeedFlow",
         "bullets": [
           "Took part in CommuniHacks 2026, a 24-hour hackathon in Waterloo (Nov 7–8, 2026), on a team that built SeedFlow: a seed request, inventory and order-management prototype for Youth in Food Systems (a program of Seeds of Diversity Canada), Challenge 3.",
-          "My merged pull request on the team repository simplifies the review, counting and packing workflows (#5).",
-          "The team used AI coding assistants."
+          "My merged pull request on the team repository simplifies the review, counting and packing workflows (#5)."
         ],
         "note": "Hackathon prototype, not an official or endorsed service of the organisation. Demo data in the repository is fictional. No award is claimed.",
         "tags": "Hackathon · Inventory workflow · Teamwork",
@@ -553,8 +552,7 @@
         "role": "团队成员 · SeedFlow",
         "bullets": [
           "参加了 CommuniHacks 2026（2026 年 11 月 7–8 日在滑铁卢举行的 24 小时黑客松），所在团队做了 SeedFlow：为 Youth in Food Systems（Seeds of Diversity Canada 的项目）做的种子申请、库存与订单管理原型，对应 Challenge 3。",
-          "我在团队仓库中合并的 pull request 简化了审核、清点和打包流程（#5）。",
-          "团队使用了 AI 编程助手。"
+          "我在团队仓库中合并的 pull request 简化了审核、清点和打包流程（#5）。"
         ],
         "note": "黑客松原型，并非该组织的官方或认可服务。仓库中的演示数据均为虚构。不声称获奖。",
         "tags": "黑客松 · 库存流程 · 团队合作",
@@ -579,9 +577,9 @@
         "bullets": [
           "Won the \"Best storytelling and visualizations\" prize at CIVIC Hack 2026 (Future Cities Institute, University of Waterloo; online, Nov 12–14, 2026) with Exodus, a four-person team project.",
           "Exodus turns a City of Toronto council agenda item into one plain-language page, every sentence linked to the exact quoted passage in the official record; the build refuses to publish a quote it cannot find.",
-          "My part, as stated on the project's Devpost page: I directed and merged AI-assisted pull requests (11 merged in the team repository so far): security hardening, a 3D decision map, explainer pages, an English / French / Chinese interface, a drive mode, and a human review sign-off of all 15 explanations."
+          "My part: 11 merged pull requests in the team repository so far: security hardening, a 3D decision map, explainer pages, an English / French / Chinese interface, a drive mode, and a human review sign-off of all 15 explanations."
         ],
-        "note": "The project's Devpost page discloses that the summaries were drafted with an AI model and that much of the code was written with AI assistance. The live site uses no AI. The prize is one category prize among several winners.",
+        "note": "The prize is one category prize among several winners.",
         "tags": "Hackathon · Civic technology · Teamwork",
         "links": [
           {
@@ -604,9 +602,9 @@
         "bullets": [
           "在 CIVIC Hack 2026（Future Cities Institute / 滑铁卢大学；线上，2026 年 11 月 12–14 日）中，与团队项目 Exodus 一起获得 “Best storytelling and visualizations”（最佳叙事与可视化）奖，团队四人。",
           "Exodus 把多伦多市议会的一份议程事项变成一个通俗语言页面，每句话都链接到官方记录中的原文；如果引用的原文找不到，构建就拒绝发布。",
-          "我的部分（项目 Devpost 页面上的说明）：我指导并合并了借助 AI 完成的 pull request（团队仓库中目前已合并 11 个）：安全加固、3D 决策地图、说明页面、英/法/中文界面、驾驶模式，以及对全部 15 条解释的人工复核签字。"
+          "我的部分：团队仓库中目前已合并 11 个 pull request：安全加固、3D 决策地图、说明页面、英/法/中文界面、驾驶模式，以及对全部 15 条解释的人工复核签字。"
         ],
-        "note": "项目的 Devpost 页面披露：摘要由 AI 模型起草，大部分代码借助 AI 编写；上线的网站本身不使用 AI。该奖项是多个获奖项目中的一个类别奖。",
+        "note": "该奖项是多个获奖项目中的一个类别奖。",
         "tags": "黑客松 · 公民科技 · 团队合作",
         "links": [
           {

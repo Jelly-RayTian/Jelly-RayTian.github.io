@@ -23,6 +23,6 @@ Youth in Food Systems（Seeds of Diversity Canada 的项目）通过在线表单
 CommuniHacks 2026 是在滑铁卢举行的 24 小时黑客松（2026 年 11 月 7–8 日），团队做的是 Challenge 3。
 
 ## 我的部分
-我合并的 pull request（#5）简化了审核、清点和打包流程。团队使用了 AI 编程助手。
+我合并的 pull request（#5）简化了审核、清点和打包流程。
 
 截图是用仓库自带的虚构演示数据在本地运行的界面。

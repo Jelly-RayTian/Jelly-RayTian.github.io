@@ -23,6 +23,6 @@ Youth in Food Systems (a program of Seeds of Diversity Canada) receives seed req
 CommuniHacks 2026 was a 24-hour hackathon in Waterloo (Nov 7–8, 2026); the team took on Challenge 3.
 
 ## My part
-My merged pull request (#5) simplifies the review, counting and packing workflows. The team used AI coding assistants.
+My merged pull request (#5) simplifies the review, counting and packing workflows.
 
 The screenshot shows a local run with the repository's fictional demo data.

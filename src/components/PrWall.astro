@@ -19,5 +19,5 @@ const { lang, compact = false, headline } = Astro.props;
       <div class="leg"><span class={`sw t-${s}`}></span><div><b>{count(s)}</b>{statusMeta[s][lang].n}{!compact && <><br /><span class="legd">{statusMeta[s][lang].d}</span></>}</div></div>
     ))}
   </div>
-  <p class="fine">{t(lang, 'notMerged')} {!compact && t(lang, 'aiNote')}</p>
+  <p class="fine">{t(lang, 'notMerged')}</p>
 </div>

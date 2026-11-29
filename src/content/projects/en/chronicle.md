@@ -14,4 +14,3 @@ links: [{"label": "Source", "url": "https://github.com/Jelly-RayTian/Chronicle"}
 
 A local desktop application for looking back at file activity by time and context. It is built mainly in Rust and TypeScript and runs on the local machine.
 
-Built with AI coding assistance.

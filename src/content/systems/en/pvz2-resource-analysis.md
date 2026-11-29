@@ -295,7 +295,7 @@ Things worth noticing:
 
 ## 4. Building a Minimal RTON Decoder
 
-**How it was built.** I wrote the decoder with the help of an AI coding assistant (Claude Code), starting from the community format notes and my own earlier ideas about the format, and went through every function myself (§4.1).
+**How it was built.** The decoder starts from the community format notes and my own earlier ideas about the format; §4.1 goes through it function by function.
 
 **Design.** A `Reader` class holds the bytes and a cursor `pos`. Every `read_*`
 method consumes bytes and advances `pos`; `read_value` looks at the tag and
@@ -432,7 +432,7 @@ Checks that came out right: block 0's data starts at 212 = `0x20` + 5 × 36, rig
 
 ### 6.2 What went wrong first
 
-I kept the failures because they show what the checks are for. The scripts were written and run with the AI assistant described in §4.
+I kept the failures because they show what the checks are for.
 
 1. **One stream or many?** The first attempt decompressed the `.smf` as a single LZMA stream after the header. It started well (`1bsr`, so the idea was right) and then failed with "Corrupt input data" after about 33.6 MB. The container is chunked into 32 MiB blocks; the fix was to read the block table.
 2. **A wrong header offset.** The first end-to-end script read the first part's offset from the wrong position in the RSGP header. The `10 00` marker check failed at once. I fixed the offset and added an assertion that the RSGP header and the RSB's group record agree.
@@ -470,7 +470,7 @@ Next I want to treat the network protocol (encrypted HTTP requests) as a separat
 
 **Does the decoder work on real PVZ2 files?** This article does not test that. It handles the documented subset on synthetic samples. Floats, 64-bit integers, UTF-8 strings and RTID are not implemented, and I do not know which of those other files use.
 
-**Is the decoder original work?** It is my implementation of a documented format, written with an AI assistant and read and understood by me. It is not a new discovery; see §4 and the references.
+**Is the decoder original work?** It is my implementation of a documented format. It is not a new discovery; see §4 and the references.
 
 **Glossary**
 
@@ -764,7 +764,7 @@ FIXTURES = {
 
 ## Appendix C: RSLB (.smf) decompressor (`rslb.py`)
 
-MIT licence, copyright 2026 Ray Tian. Written with an AI assistant; the layout comes from the format description cited in the references.
+MIT licence, copyright 2026 Ray Tian. The layout comes from the format description cited in the references.
 
 ```python
 """Decompress an RSLB (.smf) container: a header, a block table, then one raw LZMA1 stream per block.

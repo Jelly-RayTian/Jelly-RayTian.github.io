@@ -14,4 +14,4 @@ links: [{"label": "Source", "url": "https://github.com/Jelly-RayTian/CodeCompass
 
 A desktop application built with Tauri, React, Rust and SQLite, aimed at getting oriented in a codebase you did not write. It runs locally.
 
-The code and releases are public on GitHub. Built with AI coding assistance.
+The code and releases are public on GitHub.

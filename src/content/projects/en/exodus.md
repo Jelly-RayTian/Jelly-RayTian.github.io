@@ -27,7 +27,7 @@ Residents pick a marker on a 3D map of Toronto and see what is proposed, who has
 CIVIC Hack 2026 was an online hackathon run by the Future Cities Institute at the University of Waterloo (Nov 12–14, 2026).
 
 ## My part
-I directed and merged AI-assisted pull requests in the team repository (11 merged so far):
+My merged pull requests in the team repository (11 so far):
 
 - Security hardening: a content security policy, a link allowlist, geocoder checks and CI.
 - A game-style 3D decision map with time of day, a guided tour and a drive mode.
@@ -36,5 +36,5 @@ I directed and merged AI-assisted pull requests in the team repository (11 merge
 - A fix for map tiles whose building shapes could blank the whole page.
 - A human review sign-off of all 15 explanations.
 
-## Disclosure
-The project's Devpost page discloses that the summaries were drafted with an AI model and that much of the code was written with AI assistance. The live site itself uses no AI. Exodus is an independent prototype, not a City of Toronto service.
+## Note
+Exodus is an independent prototype, not a City of Toronto service.

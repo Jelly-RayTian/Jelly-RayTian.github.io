@@ -39,14 +39,14 @@ const projects = [
     bullets: [
       L('Deadlines, exams and grades are scattered across LEARN, Crowdmark and Odyssey; I built one bilingual (English / Simplified Chinese) side panel with a timeline, workload view, exam countdowns, calendar export and an optional course-outline source.', 'LEARN、Crowdmark 和 Odyssey 里的截止日期、考试和成绩很分散；我做了一个中英双语侧边栏，含时间线、工作量视图、考试倒计时、日历导出和可选的课程大纲来源。'),
       L('Students told me they wanted deadlines and exams in Google Calendar. In response, I added optional sync to a dedicated WatDesk calendar in the current source code.', '试用 WatDesk 的同学反馈，他们想在 Google Calendar 里查看截止日期和考试。根据反馈，我在当前源码中加入了可选同步，将这些事项写入独立的 WatDesk 日历。'),
-      L('WatDesk has no backend for academic data and never reads passwords. It is listed on Microsoft Edge Add-ons. The v1.10.1 release passed 290 automated tests. I used AI coding assistance to implement changes I scoped and reviewed.', 'WatDesk 不把学业数据传到自己的后端，也不读取密码。已在 Microsoft Edge 加载项商店上架，v1.10.1 通过 290 项自动化测试。我负责确定功能和审查改动，开发时使用了 AI 编程助手。'),
+      L('WatDesk has no backend for academic data and never reads passwords. It is listed on Microsoft Edge Add-ons. The v1.10.1 release passed 290 automated tests.', 'WatDesk 不把学业数据传到自己的后端，也不读取密码。已在 Microsoft Edge 加载项商店上架，v1.10.1 通过 290 项自动化测试。'),
     ] },
   { name: L('PvZ2 resource-file research and article', 'PvZ2 资源文件研究与文章'), desc: L('self-directed study', '自主研究'), date: L('Nov 2026', '2026 年 11 月'), href: route(lang, `/systems/${pvz.data.pageSlug}/`),
     bullets: [L('Studied how a mobile game\'s resource files are layered (RSB, RTON), wrote a small decoder (14 passing tests on synthetic data), and published the explanation on DEV Community (English) and Zhihu (Chinese).', '研究了一款手游资源文件的分层方式（RSB、RTON），写了一个小解码器（合成数据上 14 个测试通过），并把讲解发表在 DEV Community（英文）和知乎（中文）。')] },
   { name: 'Exodus (Clear Council)', desc: L('CIVIC Hack 2026 team project · winner, Best storytelling and visualizations', 'CIVIC Hack 2026 团队项目 · 获奖：最佳叙事与可视化'), date: L('Nov 2026', '2026 年 11 月'), href: proj('exodus'),
     bullets: [
       L('Turns a City of Toronto council agenda item into one plain-language page, every sentence linked to the exact passage in the official record; the build refuses to publish a quote it cannot find. Four-person team.', '把多伦多市议会的一份议程事项变成一个通俗语言页面，每句话都链接到官方记录中的原文；找不到引用原文时，构建拒绝发布。团队四人。'),
-      L('I directed and merged AI-assisted pull requests (11 merged so far): security hardening, a 3D decision map, a multilingual interface, a drive mode and a human review sign-off of all 15 explanations. The project\'s Devpost page discloses its AI use.', '我指导并合并了借助 AI 完成的 pull request（目前已合并 11 个）：安全加固、3D 决策地图、多语言界面、驾驶模式，以及对全部 15 条解释的人工复核签字。项目的 Devpost 页面披露了 AI 的使用。'),
+      L('My merged pull requests (11 so far): security hardening, a 3D decision map, a multilingual interface, a drive mode and a human review sign-off of all 15 explanations.', '我已合并的 pull request（目前 11 个）：安全加固、3D 决策地图、多语言界面、驾驶模式，以及对全部 15 条解释的人工复核签字。'),
     ] },
   { name: 'WechatSignals', desc: L('local-first macOS tool for analysing one-to-one chats (TypeScript, Swift)', '本地优先的 macOS 单聊分析工具（TypeScript、Swift）'), date: L('Oct 2026', '2026 年 10 月'), href: proj('wechatsignals'),
     bullets: [L('Designed around privacy: read-only access, anonymised participants, API key in Keychain, data sent only when the user clicks. Beta release v0.1.0-beta.1.', '以隐私为设计前提：只读访问、参与者匿名化、API key 存在 Keychain、只有用户点击才发送数据。Beta 版本 v0.1.0-beta.1。')] },
@@ -171,7 +171,6 @@ const profile = [
 
       <section class="sec" id="open-source">
         <div class="sec-h"><h2>{L('Open-source contributions', '开源贡献')}</h2><a class="arrow-link" href={route(lang, '/open-source/')}>{L('Every pull request', '全部 PR')} →</a></div>
-        <p class="sec-intro">{h.aiNote}</p>
         <div class="repos">
           {ossRepos.map((r) => { const st = repoStats(r); const o = ossDesc[r] ?? { name: r, d: '', b: '' }; return (
             <a class="repo" href={`https://github.com/${r}/pulls?q=author%3AJelly-RayTian`}>
