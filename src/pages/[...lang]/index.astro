@@ -21,7 +21,7 @@ const ossRepos = repos.filter((r) => !teamRepos.includes(r)).sort((a, b) => repo
 const merged = prs.filter((p) => p.status === 'merged' && !teamRepos.includes(p.repo)).length;
 const mergedRepos = ossRepos.filter((r) => repoStats(r).merged > 0).length;
 const proj = (slug: string) => route(lang, `/projects/${slug}/`);
-const recentProjectSlugs = ['pixel-buddies', 'velzora', 'ctxport'];
+const recentProjectSlugs = ['pixel-buddies', 'velzora', 'ctxport', 'dynamite'];
 const recentProjects = (await getCollection('projects'))
   .map((entry) => entry.data)
   .filter((project) => project.lang === lang && recentProjectSlugs.includes(project.pageSlug))
