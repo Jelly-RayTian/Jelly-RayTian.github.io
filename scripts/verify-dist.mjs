@@ -37,7 +37,10 @@ for (const f of html) {
 }
 ok(!exists('assets/Ray-Tian-Resume.pdf'), 'old résumé PDF is still in dist');
 const pdfs = []; (function walk(d) { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); e.isDirectory() ? walk(p) : /\.pdf$/i.test(p) && pdfs.push(p); } })(dist);
-ok(pdfs.length === 0, `PDF files in dist: ${pdfs.join(', ')}`);
+// Only the employer letters the owner chose to publish are allowed; anything else (e.g. a résumé) fails.
+const allowedPdfs = ['docs/shinsoft-employment-verification.pdf', 'docs/shinsoft-recommendation.pdf'];
+const strayPdfs = pdfs.filter((p) => !allowedPdfs.includes(path.relative(dist, p).split(path.sep).join('/')));
+ok(strayPdfs.length === 0, `PDF files in dist: ${strayPdfs.join(', ')}`);
 const sm = fs.readdirSync(dist).filter((f) => /^sitemap-\d+\.xml$/.test(f)).map((f) => read(f)).join('');
 for (const p of ['', 'about/', 'systems/pvz2-resource-analysis/', 'zh/about/']) ok(sm.includes(`https://jelly-raytian.github.io/${p}`), `sitemap lacks /${p}`);
 console.log(`${html.length} HTML files checked, ${fail.length} problem(s)`);

@@ -1,0 +1,19 @@
+---
+/** A work-experience row with optional signed documents (thumbnail → PDF). */
+import Entry from './Entry.astro';
+import type { WorkEntry as W } from '../content/data/work';
+interface Props { w: W }
+const { w } = Astro.props;
+---
+<Entry when={w.when} title={w.title} role={w.role} sub={w.sub} bullets={w.bullets} tags={w.tags} note={w.note}>
+  {w.docs && w.docs.length > 0 && (
+    <div class="docs">
+      {w.docs.map((d) => (
+        <a class="doc" href={d.pdf} target="_blank" rel="noopener">
+          <img src={d.thumb} alt="" width="254" height="360" loading="lazy" />
+          <span><b>{d.label} ↗</b><small>{d.sub}</small></span>
+        </a>
+      ))}
+    </div>
+  )}
+</Entry>

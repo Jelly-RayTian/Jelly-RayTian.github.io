@@ -12,6 +12,8 @@ export interface WorkEntry {
   bullets: string[];
   tags: string[];
   note: string;
+  /** Signed documents from the employer, shown as thumbnails linking to the PDF. */
+  docs?: { label: string; sub: string; pdf: string; thumb: string }[];
 }
 
 export const work: Record<Lang, WorkEntry[]> = {
@@ -27,7 +29,11 @@ export const work: Record<Lang, WorkEntry[]> = {
         'Helped investigate a data-saving issue in a business application: reproduced the unexpected behaviour, recorded the steps and inputs, and helped verify the corrected workflow after the fix.',
       ],
       tags: ['Software testing', 'Defect investigation', 'Fix verification'],
-      note: 'Employment verification and a recommendation letter from the General Manager are available on request.',
+      note: 'Both letters below are signed by the General Manager and stamped with the company seal. My legal name and the manager\'s email are redacted in these public copies; the originals are available on request.',
+      docs: [
+        { label: 'Employment verification letter', sub: 'Signed and stamped · redacted · PDF', pdf: '/docs/shinsoft-employment-verification.pdf', thumb: '/docs/shinsoft-employment-verification.jpg' },
+        { label: 'Letter of recommendation', sub: 'Signed and stamped · redacted · PDF', pdf: '/docs/shinsoft-recommendation.pdf', thumb: '/docs/shinsoft-recommendation.jpg' },
+      ],
     },
   ],
   zh: [
@@ -42,7 +48,11 @@ export const work: Record<Lang, WorkEntry[]> = {
         '协助排查一个业务应用中的数据保存问题：复现异常行为，记录操作步骤和输入，并在修复后协助验证修正后的流程。',
       ],
       tags: ['软件测试', '缺陷排查', '修复验证'],
-      note: '可应要求提供公司总经理出具的在职证明和推荐信。',
+      note: '下面两份信件均由公司总经理签字，并加盖公司公章。公开版本已对我的法定姓名和总经理邮箱打码；原件可应要求提供。',
+      docs: [
+        { label: '在职证明', sub: '签字并加盖公章 · 已打码 · PDF（英文）', pdf: '/docs/shinsoft-employment-verification.pdf', thumb: '/docs/shinsoft-employment-verification.jpg' },
+        { label: '推荐信', sub: '签字并加盖公章 · 已打码 · PDF（英文）', pdf: '/docs/shinsoft-recommendation.pdf', thumb: '/docs/shinsoft-recommendation.jpg' },
+      ],
     },
   ],
 };

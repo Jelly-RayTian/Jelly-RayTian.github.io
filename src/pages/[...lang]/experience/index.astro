@@ -3,6 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PageHead from '../../../components/PageHead.astro';
 import SubNav from '../../../components/SubNav.astro';
 import Entry from '../../../components/Entry.astro';
+import WorkEntry from '../../../components/WorkEntry.astro';
 import ContentEntry from '../../../components/ContentEntry.astro';
 import { localePaths } from '../../../lib/paths';
 import { pages } from '../../../content/data/pages';
@@ -30,7 +31,7 @@ const items = [
     <section class="sec" id="work">
       <div class="sec-h"><h2>{items[0].label}</h2></div>
       <div class="entries">
-        {work[lang].map((w) => <Entry when={w.when} title={w.title} role={w.role} sub={w.sub} bullets={w.bullets} tags={w.tags} note={w.note} />)}
+        {work[lang].map((w) => <WorkEntry w={w} />)}
       </div>
     </section>
 

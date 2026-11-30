@@ -7,6 +7,7 @@ import { work } from '../../content/data/work';
 import { content, entry, localMonth, prs, repos, repoStats } from '../../lib/data';
 import { route, t, type Lang } from '../../i18n/ui';
 import Entry from '../../components/Entry.astro';
+import WorkEntry from '../../components/WorkEntry.astro';
 export const getStaticPaths = localePaths;
 const { lang } = Astro.props as { lang: Lang };
 const zh = lang === 'zh';
@@ -147,7 +148,7 @@ const profile = [
       <section class="sec" id="work">
         <div class="sec-h"><h2>{L('Work experience', '工作经历')}</h2></div>
         <div class="entries">
-          {work[lang].map((w) => <Entry when={w.when} title={w.title} role={w.role} sub={w.sub} bullets={w.bullets} tags={w.tags} note={w.note} />)}
+          {work[lang].map((w) => <WorkEntry w={w} />)}
         </div>
       </section>
 
