@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-11-29",
+ "generated_on": "2026-11-30",
  "prs": [
   {
    "repo": "CommunihacksSeed/exodus",
@@ -194,6 +194,14 @@
    "summary": "UI: one dark design language, motion system, number-first KPIs"
   },
   {
+   "repo": "Jesse-njx/CivicVerse",
+   "number": 2,
+   "url": "https://github.com/Jesse-njx/CivicVerse/pull/2",
+   "title": "Live demo: less chrome, more room for the two panes",
+   "status": "merged",
+   "summary": "Live demo: less chrome, more room for the two panes"
+  },
+  {
    "repo": "Jesse-njx/DataNexus",
    "number": 1,
    "url": "https://github.com/Jesse-njx/DataNexus/pull/1",
@@ -202,12 +210,44 @@
    "summary": "UI: motion system, hero readiness ring, demo-distance 3D graph"
   },
   {
+   "repo": "Jesse-njx/DataNexus",
+   "number": 2,
+   "url": "https://github.com/Jesse-njx/DataNexus/pull/2",
+   "title": "Fix blank page after redeploy (stale route chunks)",
+   "status": "merged",
+   "summary": "Fix blank page after redeploy (stale route chunks)"
+  },
+  {
+   "repo": "Jesse-njx/DataNexus",
+   "number": 3,
+   "url": "https://github.com/Jesse-njx/DataNexus/pull/3",
+   "title": "Guided demo: say where to click at every step",
+   "status": "merged",
+   "summary": "Guided demo: say where to click at every step"
+  },
+  {
+   "repo": "Jesse-njx/DataNexus",
+   "number": 4,
+   "url": "https://github.com/Jesse-njx/DataNexus/pull/4",
+   "title": "Guided demo: last step reacts to Download",
+   "status": "merged",
+   "summary": "Guided demo: last step reacts to Download"
+  },
+  {
    "repo": "Jesse-njx/HydroSpectre",
    "number": 1,
    "url": "https://github.com/Jesse-njx/HydroSpectre/pull/1",
    "title": "UI polish: data-first entry, in-flow demo guide, KPI dominance, panel layout, caveat diet",
    "status": "merged",
    "summary": "UI polish: data-first entry, in-flow demo guide, KPI dominance, panel layout, caveat diet"
+  },
+  {
+   "repo": "Jesse-njx/HydroSpectre",
+   "number": 2,
+   "url": "https://github.com/Jesse-njx/HydroSpectre/pull/2",
+   "title": "Commander: fall back to the baseline run when no run is selected",
+   "status": "merged",
+   "summary": "Commander: fall back to the baseline run when no run is selected"
   },
   {
    "repo": "Jesse-njx/Stasis",
