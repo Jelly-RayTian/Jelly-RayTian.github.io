@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-01",
+ "generated_on": "2026-12-02",
  "prs": [
   {
    "repo": "DaKheera47/job-ops",
@@ -286,7 +286,7 @@
    "number": 27,
    "url": "https://github.com/Memoryport/ctxport/pull/27",
    "title": "A-CHMD-2: evidence-grounded claims, bounded L0, verify-before-optimize, tree-DP renderer (experimental)",
-   "status": "open",
+   "status": "merged",
    "summary": "A-CHMD-2: evidence-grounded claims, bounded L0, verify-before-optimize, tree-DP renderer (experimental)"
   },
   {
