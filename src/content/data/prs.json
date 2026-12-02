@@ -282,6 +282,30 @@
    "summary": "Ignores a second tap on Install while the first install is still preparing, so two installs cannot start."
   },
   {
+   "repo": "Math-Eray/mathlab-studio",
+   "number": 11,
+   "url": "https://github.com/Math-Eray/mathlab-studio/pull/11",
+   "title": "Persistent experience library and GitHub research sync",
+   "status": "merged",
+   "summary": "Persistent experience library and GitHub research sync"
+  },
+  {
+   "repo": "Math-Eray/mathlab-studio",
+   "number": 12,
+   "url": "https://github.com/Math-Eray/mathlab-studio/pull/12",
+   "title": "Render math in project titles; keep readiness badge on one line",
+   "status": "merged",
+   "summary": "Render math in project titles; keep readiness badge on one line"
+  },
+  {
+   "repo": "Math-Eray/mathlab-studio",
+   "number": 13,
+   "url": "https://github.com/Math-Eray/mathlab-studio/pull/13",
+   "title": "Research recovery from GitHub, Muse discovery, seed research memory, portfolio-style UI",
+   "status": "open",
+   "summary": "Research recovery from GitHub, Muse discovery, seed research memory, portfolio-style UI"
+  },
+  {
    "repo": "Memoryport/ctxport",
    "number": 27,
    "url": "https://github.com/Memoryport/ctxport/pull/27",
