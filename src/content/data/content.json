@@ -571,6 +571,68 @@
       }
     },
     {
+      "id": "kdubhacks",
+      "section": "event",
+      "en": {
+        "title": "K-Dub Hacks 2026 · three podium finishes",
+        "role": "Two-person team with Jun Xi Ni",
+        "bullets": [
+          "1st place, Track 3 — Audit-Ready, Faster, with Stasis: ISO 9001 readiness for a small manufacturer from the documents it already has.",
+          "2nd place, Track 2 — Your Data, Working for You, with DataNexus: structured, source-linked product records from a manufacturer's website and documents.",
+          "3rd place, Track 4 — Smalltown Big Portal, with CivicVerse: a community portal demo for St. Jacobs, Ontario.",
+          "48-hour in-person hackathon at the Spur Innovation Center, Waterloo (Nov 27–29, 2026): 78 builders, 41 projects, 11 winning teams across four tracks."
+        ],
+        "tags": "Hackathon · Product prototyping · Teamwork",
+        "links": [
+          {
+            "label": "Winners and recap",
+            "url": "https://kdubhacks.com/recap"
+          },
+          {
+            "label": "Stasis",
+            "url": "https://github.com/ItsMyHack/Stasis"
+          },
+          {
+            "label": "DataNexus",
+            "url": "https://github.com/ItsMyHack/DataNexus"
+          },
+          {
+            "label": "CivicVerse",
+            "url": "https://github.com/ItsMyHack/CivicVerse"
+          }
+        ]
+      },
+      "zh": {
+        "title": "K-Dub Hacks 2026 · 三个赛道获奖",
+        "role": "与 Jun Xi Ni 两人组队",
+        "bullets": [
+          "赛道 3「Audit-Ready, Faster」第一名，项目 Stasis：帮小型制造商用现有资料准备 ISO 9001 认证。",
+          "赛道 2「Your Data, Working for You」第二名，项目 DataNexus：从制造商的网站和文档生成可追溯来源的结构化产品记录。",
+          "赛道 4「Smalltown Big Portal」第三名，项目 CivicVerse：为安大略省 St. Jacobs 做的社区门户演示。",
+          "在滑铁卢 Spur Innovation Center 举办的 48 小时线下黑客松（2026 年 11 月 27–29 日）：78 名参赛者、41 个项目，四个赛道共 11 支获奖队伍。"
+        ],
+        "tags": "黑客松 · 产品原型 · 团队合作",
+        "links": [
+          {
+            "label": "获奖名单与回顾",
+            "url": "https://kdubhacks.com/recap"
+          },
+          {
+            "label": "Stasis",
+            "url": "https://github.com/ItsMyHack/Stasis"
+          },
+          {
+            "label": "DataNexus",
+            "url": "https://github.com/ItsMyHack/DataNexus"
+          },
+          {
+            "label": "CivicVerse",
+            "url": "https://github.com/ItsMyHack/CivicVerse"
+          }
+        ]
+      }
+    },
+    {
       "id": "civichack",
       "section": "event",
       "en": {

@@ -72,12 +72,13 @@ const facts = [
   { v: '83/100', l: L('Euclid Mathematics Contest 2025', 'Euclid 数学竞赛 2025') },
   { v: '297', l: L('automated tests passing in WatDesk v1.11.0', 'WatDesk v1.11.0 通过的自动化测试') },
   { v: String(merged), l: L(`pull requests merged on GitHub, across ${mergedRepos} repositories`, `个 PR 已在 GitHub 合并，涉及 ${mergedRepos} 个仓库`) },
-  { v: L('Winner', '获奖'), l: L('CIVIC Hack 2026 · Best storytelling and visualizations', 'CIVIC Hack 2026 · 最佳叙事与可视化') },
+  { v: '4', l: L('hackathon prizes in Nov 2026: 1st, 2nd and 3rd at K-Dub Hacks, and a CIVIC Hack category win', '个黑客松奖项（2026 年 11 月）：K-Dub Hacks 第一、第二、第三名，以及 CIVIC Hack 单项奖') },
 ];
 const bar = (r: string) => { const st = repoStats(r); const t = st.total || 1; const inMain = st.squashed + st.consolidated; return [
   ['merged', st.merged], ['main', inMain], ['open', st.open], ].map(([k, n]) => ({ k: String(k), w: (Number(n) / t) * 100 })).filter((x) => x.w > 0); };
 const research = ['housing-advocacy', 'ai-economics'].map((id) => entry(id)[lang]);
 const competitions = [
+  { name: 'K-Dub Hacks 2026', badge: L('1st · 2nd · 3rd', '第一 · 第二 · 第三'), desc: L('Three podium finishes in a two-person team with Jun Xi Ni: 1st in Track 3 (Audit-Ready, Faster) with Stasis, 2nd in Track 2 (Your Data, Working for You) with DataNexus, and 3rd in Track 4 (Smalltown Big Portal) with CivicVerse. 48-hour in-person hackathon in Waterloo with 41 projects.', '与 Jun Xi Ni 两人组队，三个赛道都上了领奖台：赛道 3（Audit-Ready, Faster）以 Stasis 获第一名，赛道 2（Your Data, Working for You）以 DataNexus 获第二名，赛道 4（Smalltown Big Portal）以 CivicVerse 获第三名。滑铁卢的 48 小时线下黑客松，共 41 个项目。'), date: L('Nov 2026', '2026 年 11 月'), href: 'https://kdubhacks.com/recap' },
   { name: 'CIVIC Hack 2026', badge: L('Winner', '获奖'), desc: L('Best storytelling and visualizations, with the team project Exodus (Clear Council): one of 6 winning teams among 27 submissions on Devpost. Online hackathon run by the Future Cities Institute, University of Waterloo.', '以团队项目 Exodus（Clear Council）获得 Best storytelling and visualizations（最佳叙事与可视化）：Devpost 上 27 个提交中的 6 个获奖项目之一。Future Cities Institute / 滑铁卢大学主办的线上黑客松。'), date: L('Nov 2026', '2026 年 11 月'), href: 'https://devpost.com/software/exodus-czjiq5' },
   { name: 'CommuniHacks 2026', badge: L('Team member', '团队成员'), desc: L('24-hour hackathon in Waterloo. Team prototype SeedFlow for Youth in Food Systems; my pull request simplifying the review and packing workflows was merged. No award.', '在滑铁卢举行的 24 小时黑客松。团队原型 SeedFlow（为 Youth in Food Systems 开发）；我简化审核与打包流程的 pull request 已合并。未获奖。'), date: L('Nov 2026', '2026 年 11 月'), href: 'https://github.com/CommunihacksSeed/Seedtrack/pull/5' },
   { name: L('Euclid Mathematics Contest', 'Euclid 数学竞赛'), badge: '83/100', desc: L('University of Waterloo mathematics contest for Grade 12 students.', '滑铁卢大学面向 12 年级学生的数学竞赛。'), date: '2025', href: '' },
@@ -156,7 +157,7 @@ const profile = [
         <div class="sec-h"><h2>{L('Experience', '经历')}</h2><a class="arrow-link" href={route(lang, '/experience/')}>{L('All experience', '全部经历')} →</a></div>
         <h3 class="sub-title">{L('Hackathons & competitions', '黑客松与竞赛')}</h3>
         <div class="entries">
-          {competitions.map((c) => <Entry when={c.date} title={c.name} href={c.href || undefined} badge={c.badge} win={c.badge === L('Winner', '获奖')} desc={c.desc} />)}
+          {competitions.map((c) => <Entry when={c.date} title={c.name} href={c.href || undefined} badge={c.badge} win={c.badge === L('Winner', '获奖') || c.name.startsWith('K-Dub')} desc={c.desc} />)}
         </div>
         <h3 class="sub-title">{L('Leadership & community', '领导力与社区')}</h3>
         <div class="entries">
@@ -210,6 +211,7 @@ const profile = [
       <section class="sec" id="awards">
         <div class="sec-h"><h2>{L('Honours & awards', '荣誉与奖项')}</h2><a class="arrow-link" href={route(lang, '/about/#honours')}>{L('Details', '详情')} →</a></div>
         <div class="honours">
+          <div><b>K-Dub Hacks 2026</b><span>{L('1st (Stasis), 2nd (DataNexus) and 3rd (CivicVerse) across three tracks', '三个赛道分获第一（Stasis）、第二（DataNexus）、第三（CivicVerse）')}</span></div>
           <div><b>CIVIC Hack 2026</b><span>{L('Winner · Best storytelling and visualizations', '获奖 · 最佳叙事与可视化')}</span></div>
           <div><b>{L('Euclid Mathematics Contest 2025', 'Euclid 数学竞赛 2025')}</b><span>83 / 100</span></div>
           {recognition.map(([a, b]) => <div><b>{a}</b><span>{b}</span></div>)}

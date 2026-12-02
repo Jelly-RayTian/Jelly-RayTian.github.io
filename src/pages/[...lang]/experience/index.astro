@@ -38,6 +38,7 @@ const items = [
     <section class="sec" id="competitions">
       <div class="sec-h"><h2>{items[1].label}</h2></div>
       <div class="entries">
+        <ContentEntry e={entry('kdubhacks')} lang={lang} when={L('Nov 2026', '2026 年 11 月')} badge={L('1st · 2nd · 3rd', '第一 · 第二 · 第三')} win />
         <ContentEntry e={entry('civichack')} lang={lang} when={L('Nov 2026', '2026 年 11 月')} badge={L('Winner', '获奖')} win />
         <ContentEntry e={entry('communihacks')} lang={lang} when={L('Nov 2026', '2026 年 11 月')} badge={L('Team member', '团队成员')} />
         <Entry when="2025" title={euclid.title} role={euclid.role} tags={euclid.tags}
