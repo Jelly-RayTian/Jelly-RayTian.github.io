@@ -2,6 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { getCollection, render } from 'astro:content';
 import ProjectVisual from '../../../components/ProjectVisual.astro';
+import AwardBadge from '../../../components/AwardBadge.astro';
 import { route, t, type Lang } from '../../../i18n/ui';
 export async function getStaticPaths() {
   const all = await getCollection('projects');
@@ -19,7 +20,7 @@ const { Content } = await render(entry);
     <p class="crumb"><a href={route(lang, '/projects/')}>← {t(lang, 'backTo')} {t(lang, 'projects')}</a></p>
     <header class="detail-head">
       {d.period && <span class="eyebrow">{d.period}</span>}
-      {d.award && <p><span class={`award inline p${d.award.place}`}><span class="medal" aria-hidden="true"></span>{d.award.label}</span></p>}
+      {d.award && <p><AwardBadge award={d.award} inline /></p>}
       <h1>{d.title}</h1>
       <p>{d.summary}</p>
       {d.stack && <div class="tags">{d.stack.split(/\s*·\s*/).map((x) => <span class="tag">{x}</span>)}</div>}

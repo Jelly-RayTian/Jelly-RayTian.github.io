@@ -1,0 +1,26 @@
+---
+/** Prize badge: a drawn medal with ribbon, metal-coloured rank, and the event name. */
+interface Props { award: { place: 1 | 2 | 3; label: string }; inline?: boolean }
+const { award, inline = false } = Astro.props;
+const [rank, ...rest] = award.label.split(' · ');
+const event = rest.join(' · ');
+const num = String(award.place);
+const gid = `award-metal-${award.place}`;
+---
+<span class={`award p${award.place}${inline ? ' inline' : ''}`}>
+  <svg class="medal" viewBox="0 0 20 24" aria-hidden="true">
+    <path class="ribbon-l" d="M5 0h4.2l2.3 9.2-3.6 1.4z" />
+    <path class="ribbon-r" d="M15 0h-4.2L8.5 9.2l3.6 1.4z" />
+    <defs>
+      <radialGradient id={gid} cx="35%" cy="30%" r="75%">
+        <stop offset="0" class="s1" />
+        <stop offset=".55" class="s2" />
+        <stop offset="1" class="s3" />
+      </radialGradient>
+    </defs>
+    <circle class="disc" cx="10" cy="15.5" r="7.2" fill={`url(#${gid})`} />
+    <circle class="ring" cx="10" cy="15.5" r="5.4" />
+    <text x="10" y="18.4" text-anchor="middle">{num}</text>
+  </svg>
+  <b>{rank}</b>{event && <><i aria-hidden="true"></i><span>{event}</span></>}
+</span>
