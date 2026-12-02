@@ -10,6 +10,7 @@ stack: "TypeScript · Node.js · SQLite · Docker"
 period: "Nov 2026"
 status: "1st place, Track 3 — Audit-Ready, Faster, K-Dub Hacks 2026. Two-person team with Jun Xi Ni."
 image: "/assets/kdub-stasis.jpg"
+award: { place: 1, label: "1st place · K-Dub Hacks 2026" }
 links:
   - label: "Live demo"
     url: https://csclub.uwaterloo.ca/~j49ni/stasis/

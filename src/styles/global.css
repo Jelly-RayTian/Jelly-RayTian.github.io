@@ -192,7 +192,7 @@ main:focus{outline:none}
 
 /* ---------- project cards ---------- */
 .pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
-.pcard{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;transition:border-color .15s,transform .15s,box-shadow .15s}
+.pcard{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;transition:border-color .15s,transform .15s,box-shadow .15s}
 .pcard:hover{border-color:var(--line2);transform:translateY(-2px);box-shadow:var(--shadow)}
 .pcard-img{aspect-ratio:16/9;background:var(--bg2);border-bottom:1px solid var(--line);overflow:hidden;display:grid;place-items:center}
 .pcard-img img{width:100%;height:100%;object-fit:cover;object-position:top}
@@ -206,6 +206,15 @@ main:focus{outline:none}
 .pcard p{font-size:14.5px;color:var(--ink2);line-height:1.55}
 .pcard .tags{margin-top:auto;padding-top:8px}
 .pcard.sm .pcard-body{padding:16px 18px}
+.award{position:absolute;top:12px;left:12px;z-index:2;display:inline-flex;align-items:center;gap:7px;height:28px;padding:0 11px 0 8px;border-radius:99px;font:700 12.5px/1 var(--sans);letter-spacing:.01em;color:#1b1406;background:linear-gradient(180deg,#ffe58a,#f2c443);box-shadow:0 6px 16px -6px rgba(0,0,0,.45),inset 0 0 0 1px rgba(255,255,255,.45)}
+.award .medal{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff7d1,#d9a21c 60%,#a8740a);box-shadow:inset 0 0 0 1.5px rgba(120,80,0,.45)}
+.award.p2{color:#15181d;background:linear-gradient(180deg,#f4f6f9,#c9ced6)}
+.award.p2 .medal{background:radial-gradient(circle at 35% 30%,#fff,#aab2bd 60%,#7d8692);box-shadow:inset 0 0 0 1.5px rgba(70,78,90,.45)}
+.award.p3{color:#2a1407;background:linear-gradient(180deg,#f6c79d,#d98b4f)}
+.award.p3 .medal{background:radial-gradient(circle at 35% 30%,#ffe2c7,#c46f2f 60%,#8f4a19);box-shadow:inset 0 0 0 1.5px rgba(110,55,15,.45)}
+.award.inline{position:static;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08);margin-top:12px}
+.pcard:hover .award .medal{animation:medal-spin .8s cubic-bezier(.3,1.2,.5,1)}
+@keyframes medal-spin{from{transform:rotateY(0)}to{transform:rotateY(360deg)}}
 [data-theme=light] .pcard-img .d,[data-theme=dark] .pcard-img .l{display:none}
 
 /* ---------- detail pages ---------- */

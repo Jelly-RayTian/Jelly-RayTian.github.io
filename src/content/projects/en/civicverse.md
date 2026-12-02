@@ -10,6 +10,7 @@ stack: "TypeScript · React · MapLibre · Python · FastAPI"
 period: "Nov 2026"
 status: "3rd place, Track 4 — Smalltown Big Portal, K-Dub Hacks 2026. Two-person team with Jun Xi Ni."
 image: "/assets/kdub-civicverse.jpg"
+award: { place: 3, label: "3rd place · K-Dub Hacks 2026" }
 links:
   - label: "Live demo"
     url: https://csclub.uwaterloo.ca/~j49ni/civicverse/

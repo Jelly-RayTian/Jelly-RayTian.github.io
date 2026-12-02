@@ -10,6 +10,7 @@ stack: "TypeScript · MapLibre · Static site"
 period: "Nov 2026"
 status: "Winner, Best storytelling and visualizations, CIVIC Hack 2026 (one of 6 winning teams among 27 submissions). Four-person team."
 image: "/assets/exodus-map.jpg"
+award: { place: 1, label: "Winner · CIVIC Hack 2026" }
 links:
   - label: "Live site"
     url: https://csclub.uwaterloo.ca/~j49ni/exodus/

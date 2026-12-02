@@ -23,6 +23,8 @@ const projects = defineCollection({
     imageDark: z.string().optional(),
     icon: z.string().optional(),
     flow: z.array(z.string()).optional(),
+    /** Prize shown as a badge on the card and detail page. place: 1/2/3 colours it gold/silver/bronze. */
+    award: z.object({ place: z.union([z.literal(1), z.literal(2), z.literal(3)]), label: z.string() }).optional(),
     links: z.array(link).default([]),
   }),
 });

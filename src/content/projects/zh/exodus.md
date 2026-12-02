@@ -10,6 +10,7 @@ stack: "TypeScript · MapLibre · 静态网站"
 period: "2026 年 11 月"
 status: "CIVIC Hack 2026 获奖：Best storytelling and visualizations（27 个提交中的 6 个获奖团队之一）。团队四人。"
 image: "/assets/exodus-map.jpg"
+award: { place: 1, label: "获奖 · CIVIC Hack 2026" }
 links:
   - label: "在线网站"
     url: https://csclub.uwaterloo.ca/~j49ni/exodus/

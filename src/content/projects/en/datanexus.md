@@ -10,6 +10,7 @@ stack: "Python · FastAPI · React · TypeScript · SQLite"
 period: "Nov 2026"
 status: "2nd place, Track 2 — Your Data, Working for You, K-Dub Hacks 2026. Two-person team with Jun Xi Ni."
 image: "/assets/kdub-datanexus.jpg"
+award: { place: 2, label: "2nd place · K-Dub Hacks 2026" }
 links:
   - label: "Live demo"
     url: https://csclub.uwaterloo.ca/~j49ni/datanexus/
