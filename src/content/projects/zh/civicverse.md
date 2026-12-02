@@ -2,7 +2,7 @@
 pageSlug: "civicverse"
 lang: "zh"
 title: "CivicVerse"
-summary: "为安大略省 St. Jacobs 做的社区门户演示：居民在地图上查看地点、服务和活动，向基于门户自身数据回答的助手提问，并上报非紧急问题；工作人员在后台处理这些报告。K-Dub Hacks 2026 第三名。"
+summary: "为安大略省 St. Jacobs 做的社区门户演示：居民在地图上查看地点、服务和活动，向基于门户自身数据回答的助手提问，并上报非紧急问题；工作人员在后台处理这些报告。"
 kind: "hackathon"
 order: 9.3
 featured: true

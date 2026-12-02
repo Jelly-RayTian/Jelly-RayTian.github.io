@@ -9,7 +9,6 @@ const contain = Boolean(d.cover);
 const tags: string[] = (d.stack ?? '').split(/\s*·\s*/).filter(Boolean);
 ---
 <a class={small ? 'pcard sm' : 'pcard'} href={route(lang, `/projects/${d.pageSlug}/`)}>
-  {d.award && <AwardBadge award={d.award} />}
   {!small && (
     img ? (
       <div class={contain ? 'pcard-img contain' : 'pcard-img'}>
@@ -23,6 +22,7 @@ const tags: string[] = (d.stack ?? '').split(/\s*·\s*/).filter(Boolean);
     )
   )}
   <div class="pcard-body">
+    {d.award && <AwardBadge award={d.award} />}
     <div class="pcard-meta"><span>{d.period ?? ''}</span><span aria-hidden="true">→</span></div>
     <h3>{d.title}</h3>
     <p>{d.summary}</p>

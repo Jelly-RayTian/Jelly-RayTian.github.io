@@ -2,7 +2,7 @@
 pageSlug: "stasis"
 lang: "en"
 title: "Stasis"
-summary: "Gets a small manufacturer ready for ISO 9001 certification from the mess it already has: staff drop in photos, emails, spreadsheets and voice notes, and Stasis maps them to the standard's clauses and shows what is missing. 1st place, K-Dub Hacks 2026."
+summary: "Gets a small manufacturer ready for ISO 9001 certification from the mess it already has: staff drop in photos, emails, spreadsheets and voice notes, and Stasis maps them to the standard's clauses and shows what is missing."
 kind: "hackathon"
 order: 9.1
 featured: true

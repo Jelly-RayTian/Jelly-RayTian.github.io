@@ -2,7 +2,7 @@
 pageSlug: "datanexus"
 lang: "zh"
 title: "DataNexus"
-summary: "把小型制造商的网站、PDF 规格书和表格变成结构化的产品记录，每个数值都能追溯到它来自的网页、表格行或页面元素。K-Dub Hacks 2026 第二名。"
+summary: "把小型制造商的网站、PDF 规格书和表格变成结构化的产品记录，每个数值都能追溯到它来自的网页、表格行或页面元素。"
 kind: "hackathon"
 order: 9.2
 featured: true

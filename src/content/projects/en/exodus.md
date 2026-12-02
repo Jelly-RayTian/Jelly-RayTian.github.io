@@ -2,7 +2,7 @@
 pageSlug: "exodus"
 lang: "en"
 title: "Exodus (Clear Council)"
-summary: "Turns a City of Toronto council agenda item into one plain-language page, with every sentence linked to the exact passage in the official record. CIVIC Hack 2026 winner, Best storytelling and visualizations."
+summary: "Turns a City of Toronto council agenda item into one plain-language page, with every sentence linked to the exact passage in the official record. Prize: Best storytelling and visualizations."
 kind: "hackathon"
 order: 10
 featured: true

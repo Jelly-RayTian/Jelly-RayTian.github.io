@@ -2,7 +2,7 @@
 pageSlug: "civicverse"
 lang: "en"
 title: "CivicVerse"
-summary: "A demo community portal for St. Jacobs, Ontario: residents explore a map of places, services and events, ask a grounded assistant and report non-emergency problems, and staff work those reports in a console. 3rd place, K-Dub Hacks 2026."
+summary: "A demo community portal for St. Jacobs, Ontario: residents explore a map of places, services and events, ask a grounded assistant and report non-emergency problems, and staff work those reports in a console."
 kind: "hackathon"
 order: 9.3
 featured: true

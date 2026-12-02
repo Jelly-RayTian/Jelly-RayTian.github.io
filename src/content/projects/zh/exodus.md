@@ -2,7 +2,7 @@
 pageSlug: "exodus"
 lang: "zh"
 title: "Exodus（Clear Council）"
-summary: "把多伦多市议会的一份议程事项变成一个通俗语言页面，每句话都链接到官方记录中的原文。CIVIC Hack 2026 获奖：最佳叙事与可视化。"
+summary: "把多伦多市议会的一份议程事项变成一个通俗语言页面，每句话都链接到官方记录中的原文。奖项：最佳叙事与可视化。"
 kind: "hackathon"
 order: 10
 featured: true

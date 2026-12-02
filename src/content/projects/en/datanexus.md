@@ -2,7 +2,7 @@
 pageSlug: "datanexus"
 lang: "en"
 title: "DataNexus"
-summary: "Turns a small manufacturer's website, PDF spec sheets and spreadsheets into structured product records, with every value linked back to the page, row or element it came from. 2nd place, K-Dub Hacks 2026."
+summary: "Turns a small manufacturer's website, PDF spec sheets and spreadsheets into structured product records, with every value linked back to the page, row or element it came from."
 kind: "hackathon"
 order: 9.2
 featured: true

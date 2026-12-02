@@ -2,7 +2,7 @@
 pageSlug: "stasis"
 lang: "zh"
 title: "Stasis"
-summary: "帮小型制造商从现有的杂乱资料里准备 ISO 9001 认证：员工把照片、邮件、表格和语音直接丢进来，Stasis 把它们对应到标准条款，并指出还缺什么。K-Dub Hacks 2026 第一名。"
+summary: "帮小型制造商从现有的杂乱资料里准备 ISO 9001 认证：员工把照片、邮件、表格和语音直接丢进来，Stasis 把它们对应到标准条款，并指出还缺什么。"
 kind: "hackathon"
 order: 9.1
 featured: true
