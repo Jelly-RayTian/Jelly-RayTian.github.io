@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-02",
+ "generated_on": "2026-12-03",
  "prs": [
   {
    "repo": "DaKheera47/job-ops",
@@ -302,8 +302,16 @@
    "number": 13,
    "url": "https://github.com/Math-Eray/mathlab-studio/pull/13",
    "title": "Research recovery from GitHub, Muse discovery, seed research memory, portfolio-style UI",
-   "status": "open",
+   "status": "merged",
    "summary": "Research recovery from GitHub, Muse discovery, seed research memory, portfolio-style UI"
+  },
+  {
+   "repo": "Math-Eray/mathlab-studio",
+   "number": 14,
+   "url": "https://github.com/Math-Eray/mathlab-studio/pull/14",
+   "title": "Talk to a study, choose models per step, see exactly where it is",
+   "status": "merged",
+   "summary": "Talk to a study, choose models per step, see exactly where it is"
   },
   {
    "repo": "Memoryport/ctxport",
