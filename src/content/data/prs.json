@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-03",
+ "generated_on": "2026-12-04",
  "prs": [
   {
    "repo": "DaKheera47/job-ops",
@@ -282,6 +282,14 @@
    "summary": "Ignores a second tap on Install while the first install is still preparing, so two installs cannot start."
   },
   {
+   "repo": "Math-Eray/001",
+   "number": 96,
+   "url": "https://github.com/Math-Eray/001/pull/96",
+   "title": "MathLab research updates (mathlab/research)",
+   "status": "open",
+   "summary": "MathLab research updates (mathlab/research)"
+  },
+  {
    "repo": "Math-Eray/mathlab-studio",
    "number": 11,
    "url": "https://github.com/Math-Eray/mathlab-studio/pull/11",
@@ -312,6 +320,30 @@
    "title": "Talk to a study, choose models per step, see exactly where it is",
    "status": "merged",
    "summary": "Talk to a study, choose models per step, see exactly where it is"
+  },
+  {
+   "repo": "Math-Eray/mathlab-studio",
+   "number": 17,
+   "url": "https://github.com/Math-Eray/mathlab-studio/pull/17",
+   "title": "Restore the bilingual interface and fix the GitHub sync layout",
+   "status": "merged",
+   "summary": "Restore the bilingual interface and fix the GitHub sync layout"
+  },
+  {
+   "repo": "Math-Eray/mathlab-studio",
+   "number": 18,
+   "url": "https://github.com/Math-Eray/mathlab-studio/pull/18",
+   "title": "Switch subscription from a paused study and fix the route marks",
+   "status": "merged",
+   "summary": "Switch subscription from a paused study and fix the route marks"
+  },
+  {
+   "repo": "Math-Eray/mathlab-studio",
+   "number": 19,
+   "url": "https://github.com/Math-Eray/mathlab-studio/pull/19",
+   "title": "Use a single prover",
+   "status": "merged",
+   "summary": "Use a single prover"
   },
   {
    "repo": "Memoryport/ctxport",
