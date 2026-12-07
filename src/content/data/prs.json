@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-04",
+ "generated_on": "2026-12-07",
  "prs": [
   {
    "repo": "DaKheera47/job-ops",
@@ -288,6 +288,30 @@
    "title": "MathLab research updates (mathlab/research)",
    "status": "open",
    "summary": "MathLab research updates (mathlab/research)"
+  },
+  {
+   "repo": "Math-Eray/001",
+   "number": 97,
+   "url": "https://github.com/Math-Eray/001/pull/97",
+   "title": "MathLab: Erdos-Szekeres monotone subsequence theorem for 5 terms",
+   "status": "open",
+   "summary": "MathLab: Erdos-Szekeres monotone subsequence theorem for 5 terms"
+  },
+  {
+   "repo": "Math-Eray/001",
+   "number": 98,
+   "url": "https://github.com/Math-Eray/001/pull/98",
+   "title": "MathLab: An explicit Erdős-Straus family inside the uncovered class 121 mod 840",
+   "status": "open",
+   "summary": "MathLab: An explicit Erdős-Straus family inside the uncovered class 121 mod 840"
+  },
+  {
+   "repo": "Math-Eray/001",
+   "number": 99,
+   "url": "https://github.com/Math-Eray/001/pull/99",
+   "title": "MathLab: An explicit Erdős-Straus family inside the uncovered class 121 mod 840",
+   "status": "open",
+   "summary": "MathLab: An explicit Erdős-Straus family inside the uncovered class 121 mod 840"
   },
   {
    "repo": "Math-Eray/mathlab-studio",
