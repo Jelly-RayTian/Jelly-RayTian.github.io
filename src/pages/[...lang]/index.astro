@@ -25,7 +25,7 @@ const mergedRepos = repos.filter((r) => repoStats(r).merged > 0).length;
 const mergedTeam = prs.filter((p) => p.status === 'merged' && teamRepos.includes(p.repo)).length;
 const inMainTotal = prs.filter((p) => p.status === 'squashed' || p.status === 'consolidated').length;
 const proj = (slug: string) => route(lang, `/projects/${slug}/`);
-const recentProjectSlugs = ['pixel-buddies', 'velzora', 'ctxport', 'dynamite', 'mathlab'];
+const recentProjectSlugs = ['pixel-buddies', 'ctxport', 'dynamite', 'mathlab'];
 const recentProjects = (await getCollection('projects'))
   .map((entry) => entry.data)
   .filter((project) => project.lang === lang && recentProjectSlugs.includes(project.pageSlug))

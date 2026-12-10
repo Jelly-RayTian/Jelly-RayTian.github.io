@@ -7,7 +7,7 @@ const exists = (f) => fs.existsSync(path.join(dist, f));
 
 const redirects = ['education/', 'volunteering/', 'creative/', 'contact/'];
 const pages = ['', 'about/', 'experience/', 'projects/', 'open-source/', 'systems/', ...redirects,
-  'projects/pixel-buddies/', 'projects/velzora/', 'projects/ctxport/',
+  'projects/pixel-buddies/', 'projects/ctxport/',
   'projects/watdesk/', 'projects/wechatsignals/', 'projects/codecompass/', 'projects/chronicle/', 'projects/madeira-experimental/', 'projects/easytrip/', 'projects/teachflow/',
   'systems/pvz2-resource-analysis/', 'systems/android-device-customization/', 'systems/ios-jailbreaking/'];
 const all = [];
@@ -17,7 +17,7 @@ ok(exists('404.html'), 'missing 404.html'); ok(exists('sitemap-index.xml'), 'mis
 
 // walk all html
 const html = []; (function walk(d) { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); e.isDirectory() ? walk(p) : p.endsWith('.html') && html.push(p); } })(dist);
-const banned = [/résumé/i, /Ray-Tian-Resume/i, /resume\.pdf/i, />\s*Resume\s*</i, /Download PDF/i, /Healix/i, /Disconnected/i, /IDA Pro/i, /gmail/i, /Ruiming/i, /mailto:/i];
+const banned = [/résumé/i, /Ray-Tian-Resume/i, /resume\.pdf/i, />\s*Resume\s*</i, /Download PDF/i, /Healix/i, /Disconnected/i, /IDA Pro/i, /gmail/i, /Ruiming/i, /mailto:/i, /Velzora/i];
 for (const f of html) {
   const rel = path.relative(dist, f); const s = fs.readFileSync(f, 'utf8');
   for (const b of banned) ok(!b.test(s.replace(/<script[\s\S]*?<\/script>/g, '')), `${rel}: contains ${b}`);
