@@ -1,6 +1,14 @@
 {
- "generated_on": "2026-12-07",
+ "generated_on": "2026-12-12",
  "prs": [
+  {
+   "repo": "BerriAI/litellm",
+   "number": 58248,
+   "url": "https://github.com/BerriAI/litellm/pull/58248",
+   "title": "fix(router): import redis lazily so Router() works without the proxy extras",
+   "status": "open",
+   "summary": "fix(router): import redis lazily so Router() works without the proxy extras"
+  },
   {
    "repo": "DaKheera47/job-ops",
    "number": 787,
@@ -938,12 +946,36 @@
    "summary": "Fixes label placement for rotated preset stamps."
   },
   {
+   "repo": "PrefectHQ/prefect",
+   "number": 24384,
+   "url": "https://github.com/PrefectHQ/prefect/pull/24384",
+   "title": "End the OpenTelemetry span of a sync task run that times out",
+   "status": "open",
+   "summary": "End the OpenTelemetry span of a sync task run that times out"
+  },
+  {
+   "repo": "PrefectHQ/prefect",
+   "number": 24385,
+   "url": "https://github.com/PrefectHQ/prefect/pull/24385",
+   "title": "Retry the hosted API server health check after a request timeout",
+   "status": "open",
+   "summary": "Retry the hosted API server health check after a request timeout"
+  },
+  {
    "repo": "sherlock-project/sherlock",
    "number": 3204,
    "url": "https://github.com/sherlock-project/sherlock/pull/3204",
    "title": "Use Chess.com public API for profile detection",
    "status": "open",
    "summary": "Use Chess.com public API for profile detection"
+  },
+  {
+   "repo": "Taku-OS/taku-os",
+   "number": 232,
+   "url": "https://github.com/Taku-OS/taku-os/pull/232",
+   "title": "feat(opencode): OpenCode ACP runtime adapter and switcher contract (#231)",
+   "status": "open",
+   "summary": "feat(opencode): OpenCode ACP runtime adapter and switcher contract (#231)"
   },
   {
    "repo": "willfaust/Madeira",
