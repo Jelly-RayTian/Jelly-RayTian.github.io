@@ -1,12 +1,12 @@
 {
- "generated_on": "2026-12-12",
+ "generated_on": "2026-12-13",
  "prs": [
   {
    "repo": "BerriAI/litellm",
    "number": 58248,
    "url": "https://github.com/BerriAI/litellm/pull/58248",
    "title": "fix(router): import redis lazily so Router() works without the proxy extras",
-   "status": "open",
+   "status": "merged",
    "summary": "fix(router): import redis lazily so Router() works without the proxy extras"
   },
   {
