@@ -1,6 +1,14 @@
 {
- "generated_on": "2026-12-13",
+ "generated_on": "2026-12-15",
  "prs": [
+  {
+   "repo": "adaltas/node-csv",
+   "number": 584,
+   "url": "https://github.com/adaltas/node-csv/pull/584",
+   "title": "fix(csv-parse): avoid quadratic copy when grouping duplicate columns",
+   "status": "merged",
+   "summary": "fix(csv-parse): avoid quadratic copy when grouping duplicate columns"
+  },
   {
    "repo": "BerriAI/litellm",
    "number": 58248,
@@ -974,7 +982,7 @@
    "number": 232,
    "url": "https://github.com/Taku-OS/taku-os/pull/232",
    "title": "feat(opencode): OpenCode ACP runtime adapter and switcher contract (#231)",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "feat(opencode): OpenCode ACP runtime adapter and switcher contract (#231)"
   },
   {
