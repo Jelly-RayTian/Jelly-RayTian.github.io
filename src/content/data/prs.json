@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-15",
+ "generated_on": "2026-12-16",
  "prs": [
   {
    "repo": "adaltas/node-csv",
@@ -968,6 +968,30 @@
    "title": "Retry the hosted API server health check after a request timeout",
    "status": "open",
    "summary": "Retry the hosted API server health check after a request timeout"
+  },
+  {
+   "repo": "rails/rails",
+   "number": 60626,
+   "url": "https://github.com/rails/rails/pull/60626",
+   "title": "Fix double-escaping in strip_links",
+   "status": "open",
+   "summary": "Fix double-escaping in strip_links"
+  },
+  {
+   "repo": "rails/rails",
+   "number": 60629,
+   "url": "https://github.com/rails/rails/pull/60629",
+   "title": "Fix XmlMini Nokogiri backend dropping entity content",
+   "status": "open",
+   "summary": "Fix XmlMini Nokogiri backend dropping entity content"
+  },
+  {
+   "repo": "rails/rails-html-sanitizer",
+   "number": 253,
+   "url": "https://github.com/rails/rails-html-sanitizer/pull/253",
+   "title": "Keep CDATA content in TextOnlyScrubber instead of dropping it",
+   "status": "open",
+   "summary": "Keep CDATA content in TextOnlyScrubber instead of dropping it"
   },
   {
    "repo": "sherlock-project/sherlock",
