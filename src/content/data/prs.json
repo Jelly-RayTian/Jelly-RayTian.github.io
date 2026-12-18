@@ -1010,6 +1010,54 @@
    "summary": "feat(opencode): OpenCode ACP runtime adapter and switcher contract (#231)"
   },
   {
+   "repo": "temporalio/sdk-python",
+   "number": 2297,
+   "url": "https://github.com/temporalio/sdk-python/pull/2297",
+   "title": "Return from WorkflowStreamClient.flush() while publishing continues",
+   "status": "closed_unverified",
+   "summary": "Return from WorkflowStreamClient.flush() while publishing continues"
+  },
+  {
+   "repo": "temporalio/sdk-python",
+   "number": 2298,
+   "url": "https://github.com/temporalio/sdk-python/pull/2298",
+   "title": "Reject strings and mappings for list-like type hints in value_to_type",
+   "status": "closed_unverified",
+   "summary": "Reject strings and mappings for list-like type hints in value_to_type"
+  },
+  {
+   "repo": "temporalio/sdk-python",
+   "number": 2299,
+   "url": "https://github.com/temporalio/sdk-python/pull/2299",
+   "title": "Accept headers in ScheduleActionStartWorkflow constructor overloads",
+   "status": "closed_unverified",
+   "summary": "Accept headers in ScheduleActionStartWorkflow constructor overloads"
+  },
+  {
+   "repo": "temporalio/sdk-python",
+   "number": 2300,
+   "url": "https://github.com/temporalio/sdk-python/pull/2300",
+   "title": "Decode NamedTuple type hints into the NamedTuple in value_to_type",
+   "status": "closed_unverified",
+   "summary": "Decode NamedTuple type hints into the NamedTuple in value_to_type"
+  },
+  {
+   "repo": "temporalio/sdk-python",
+   "number": 2301,
+   "url": "https://github.com/temporalio/sdk-python/pull/2301",
+   "title": "Handle None type args on builtin generics in value_to_type",
+   "status": "closed_unverified",
+   "summary": "Handle None type args on builtin generics in value_to_type"
+  },
+  {
+   "repo": "temporalio/sdk-python",
+   "number": 2302,
+   "url": "https://github.com/temporalio/sdk-python/pull/2302",
+   "title": "Reject too few values for fixed-length tuple hints in value_to_type",
+   "status": "closed_unverified",
+   "summary": "Reject too few values for fixed-length tuple hints in value_to_type"
+  },
+  {
    "repo": "willfaust/Madeira",
    "number": 396,
    "url": "https://github.com/willfaust/Madeira/pull/396",
