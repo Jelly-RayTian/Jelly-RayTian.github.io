@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-16",
+ "generated_on": "2026-12-18",
  "prs": [
   {
    "repo": "adaltas/node-csv",
@@ -70,7 +70,7 @@
    "number": 794,
    "url": "https://github.com/DaKheera47/job-ops/pull/794",
    "title": "fix(llm): preserve fenced text and complete JSON response values",
-   "status": "open",
+   "status": "merged",
    "summary": "LLM responses: preserves fenced text and completes JSON response values."
   },
   {
