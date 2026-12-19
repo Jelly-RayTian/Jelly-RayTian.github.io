@@ -80,7 +80,7 @@ const ldJson = JSON.stringify(ld).replace(/</g, '\\u003c');
         var d = document.documentElement;
         d.classList.add('js');
         var th = null; try { th = localStorage.getItem('theme'); } catch (e) {}
-        d.dataset.theme = th === 'light' || th === 'dark' ? th : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        d.dataset.theme = th === 'dark' ? 'dark' : 'light';
       })();
     </script>
   </head>
