@@ -10,6 +10,14 @@
    "summary": "fix(csv-parse): avoid quadratic copy when grouping duplicate columns"
   },
   {
+   "repo": "adaltas/node-csv",
+   "number": 589,
+   "url": "https://github.com/adaltas/node-csv/pull/589",
+   "title": "fix(stream-transform): accept a sync handler which ignores the params argument",
+   "status": "open",
+   "summary": "fix(stream-transform): accept a sync handler which ignores the params argument"
+  },
+  {
    "repo": "BerriAI/litellm",
    "number": 58248,
    "url": "https://github.com/BerriAI/litellm/pull/58248",
