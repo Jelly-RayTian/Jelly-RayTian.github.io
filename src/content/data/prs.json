@@ -106,6 +106,14 @@
    "summary": "Add Simplified Chinese interface (work in progress)"
   },
   {
+   "repo": "executablebooks/markdown-it-py",
+   "number": 528,
+   "url": "https://github.com/executablebooks/markdown-it-py/pull/528",
+   "title": "🐛 FIX: Keep SyntaxTreeNode parent in sync when children are reassigned",
+   "status": "open",
+   "summary": "🐛 FIX: Keep SyntaxTreeNode parent in sync when children are reassigned"
+  },
+  {
    "repo": "garethgeorge/backrest",
    "number": 1526,
    "url": "https://github.com/garethgeorge/backrest/pull/1526",
@@ -816,6 +824,14 @@
    "title": "Use Chess.com public API for profile detection",
    "status": "open",
    "summary": "Use Chess.com public API for profile detection"
+  },
+  {
+   "repo": "Suor/funcy",
+   "number": 249,
+   "url": "https://github.com/Suor/funcy/pull/249",
+   "title": "zip_values()/zip_dicts() yield common keys in first-dict order",
+   "status": "open",
+   "summary": "zip_values()/zip_dicts() yield common keys in first-dict order"
   },
   {
    "repo": "svg/svgo",
