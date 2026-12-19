@@ -28,7 +28,7 @@ const projectLd = {
   [d.kind === 'hackathon' ? 'contributor' : 'creator']: { '@id': new URL('/#person', Astro.site!).href },
 };
 ---
-<BaseLayout lang={lang} path={`/projects/${d.pageSlug}/`} title={d.title} description={d.summary} ogImage={d.image ?? '/assets/watdesk.jpg'} type="article" jsonLd={[projectLd]}>
+<BaseLayout lang={lang} path={`/projects/${d.pageSlug}/`} title={d.title} description={d.summary} ogImage={d.image} type="article" jsonLd={[projectLd]}>
   <div class="wrap narrow">
     <p class="crumb"><a href={route(lang, '/projects/')}>← {t(lang, 'backTo')} {t(lang, 'projects')}</a></p>
     <header class="detail-head">
