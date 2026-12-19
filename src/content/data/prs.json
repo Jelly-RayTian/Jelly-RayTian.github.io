@@ -26,6 +26,14 @@
    "summary": "fix(csv-generate): report column function errors instead of crashing or hanging"
   },
   {
+   "repo": "alecthomas/voluptuous",
+   "number": 589,
+   "url": "https://github.com/alecthomas/voluptuous/pull/589",
+   "title": "Honor an explicit max_valid=0 in SomeOf",
+   "status": "open",
+   "summary": "Honor an explicit max_valid=0 in SomeOf"
+  },
+  {
    "repo": "BerriAI/litellm",
    "number": 58248,
    "url": "https://github.com/BerriAI/litellm/pull/58248",
@@ -138,6 +146,14 @@
    "summary": "🐛 FIX: Keep SyntaxTreeNode parent in sync when children are reassigned"
   },
   {
+   "repo": "fabiocaccamo/python-benedict",
+   "number": 702,
+   "url": "https://github.com/fabiocaccamo/python-benedict/pull/702",
+   "title": "Fix `get_bool` ignoring boolean strings with surrounding whitespace",
+   "status": "open",
+   "summary": "Fix `get_bool` ignoring boolean strings with surrounding whitespace"
+  },
+  {
    "repo": "garethgeorge/backrest",
    "number": 1526,
    "url": "https://github.com/garethgeorge/backrest/pull/1526",
@@ -160,6 +176,14 @@
    "title": "fix: sort RFCs on person profiles by RFC number",
    "status": "open",
    "summary": "fix: sort RFCs on person profiles by RFC number"
+  },
+  {
+   "repo": "jaraco/inflect",
+   "number": 340,
+   "url": "https://github.com/jaraco/inflect/pull/340",
+   "title": "Handle ordinal and comma-grouped strings in number_to_words threshold (fixes #316)",
+   "status": "open",
+   "summary": "Handle ordinal and comma-grouped strings in number_to_words threshold (fixes #316)"
   },
   {
    "repo": "krisk/Fuse",
@@ -194,6 +218,14 @@
    "summary": "Ignores a second tap on Install while the first install is still preparing, so two installs cannot start."
   },
   {
+   "repo": "martinblech/xmltodict",
+   "number": 471,
+   "url": "https://github.com/martinblech/xmltodict/pull/471",
+   "title": "fix(parse): apply cdata_separator to text split by comments",
+   "status": "open",
+   "summary": "fix(parse): apply cdata_separator to text split by comments"
+  },
+  {
    "repo": "MauriceNino/dashdot",
    "number": 1468,
    "url": "https://github.com/MauriceNino/dashdot/pull/1468",
@@ -216,6 +248,14 @@
    "title": "Fix #2871: keep privileged tabs when using the Reopen in Container shortcut",
    "status": "open",
    "summary": "Fix #2871: keep privileged tabs when using the Reopen in Container shortcut"
+  },
+  {
+   "repo": "onnx/onnx",
+   "number": 9109,
+   "url": "https://github.com/onnx/onnx/pull/9109",
+   "title": "test(backend): add DictVectorizer conformance cases",
+   "status": "open",
+   "summary": "test(backend): add DictVectorizer conformance cases"
   },
   {
    "repo": "PDFCraftTool/pdfcraft",
