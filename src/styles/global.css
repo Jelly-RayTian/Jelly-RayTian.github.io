@@ -590,7 +590,7 @@ html.theme-anim #theme svg{animation:icon-in .5s cubic-bezier(.3,1.4,.5,1)}
 .btn.primary:hover::after{transform:translateX(115%) skewX(-18deg)}
 .dot{animation:pulse-ring 2.6s ease-in-out infinite}
 @keyframes pulse-ring{0%,100%{box-shadow:0 0 0 3px color-mix(in srgb,var(--ok) 22%,transparent)}50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--ok) 8%,transparent)}}
-.tile{animation:tile-pop .38s cubic-bezier(.22,1,.36,1) both}
+.tile{animation:tile-pop .24s cubic-bezier(.22,1,.36,1) both}
 @keyframes tile-pop{from{opacity:0;transform:scale(.72)}to{opacity:1;transform:scale(1)}}
 .chips li,.tag,.badge{transition:transform .2s cubic-bezier(.22,1,.36,1),border-color .2s ease,background-color .2s ease}
 .chips li:hover,.tag:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line2))}
