@@ -9,6 +9,8 @@ import { localePaths } from '../../../lib/paths';
 import { pages } from '../../../content/data/pages';
 import { entriesFor, entry } from '../../../lib/data';
 import { work } from '../../../content/data/work';
+import { publications } from '../../../content/data/publications';
+import { security, securityIntro, kaggle } from '../../../content/data/activities';
 import type { Lang } from '../../../i18n/ui';
 export const getStaticPaths = localePaths;
 const { lang } = Astro.props as { lang: Lang };
@@ -19,6 +21,7 @@ const euclid = entry('euclid')[lang];
 const items = [
   { id: 'work', label: L('Work experience', '工作经历') },
   { id: 'competitions', label: L('Hackathons & competitions', '黑客松与竞赛') },
+  { id: 'security', label: L('Security research', '安全研究') },
   { id: 'research', label: L('Research & presentations', '研究与展示') },
   { id: 'leadership', label: L('Leadership', '领导力') },
   { id: 'volunteering', label: L('Volunteering', '志愿服务') },
@@ -43,17 +46,23 @@ const items = [
         <ContentEntry e={entry('communihacks')} lang={lang} when={L('Nov 2026', '2026 年 11 月')} badge={L('Team member', '团队成员')} />
         <Entry when="2025" title={euclid.title} role={euclid.role} tags={euclid.tags}
           desc={L('University of Waterloo mathematics contest for Grade 12 students.', '滑铁卢大学面向 12 年级学生的数学竞赛。')} />
+        {kaggle[lang].map((a) => <Entry when={a.when} title={a.title} href={a.href} role={a.role} sub={a.sub} bullets={a.bullets} links={a.links} />)}
+      </div>
+    </section>
+
+    <section class="sec" id="security">
+      <div class="sec-h"><h2>{items[2].label}</h2></div>
+      <p class="sec-intro">{securityIntro[lang]}</p>
+      <div class="entries">
+        {security[lang].map((a) => <Entry when={a.when} title={a.title} href={a.href} role={a.role} sub={a.sub} bullets={a.bullets} links={a.links} />)}
       </div>
     </section>
 
     <section class="sec" id="research">
-      <div class="sec-h"><h2>{items[2].label}</h2></div>
+      <div class="sec-h"><h2>{items[3].label}</h2></div>
       <p class="sec-intro">{L('Course and independent work. It carries less weight than my engineering work, but shows how I think and communicate.', '课程与自发的研究、展示。分量上低于工程工作，但能体现我如何思考和表达。')}</p>
       <div class="entries">
-        <Entry when={L('Nov 2026', '2026 年 11 月')} title="When Startup Failures Look the Same" href="https://doi.org/10.5281/zenodo.24096966"
-          role={L('Technical report · Zenodo', '技术报告 · Zenodo')} sub={L('self-published, not peer-reviewed', '自行发布，未经同行评审')}
-          desc={L('Examines missing and misleading startup diagnostics in Madeira through source inspection and reproducible log replay. Includes a targeted fix and its evaluation limits.', '通过源码分析和可复现的日志回放研究 Madeira 启动诊断中的遗漏与误报，包含针对性修正及其评估局限。')}
-          links={[{ label: 'DOI 10.5281/zenodo.24096966', url: 'https://doi.org/10.5281/zenodo.24096966' }]} />
+        {publications[lang].map((p) => <Entry when={p.when} title={p.title} href={p.href} role={p.role} sub={p.sub} desc={p.desc} links={p.links} />)}
         <ContentEntry e={entry('housing-advocacy')} lang={lang} />
         <ContentEntry e={entry('ai-economics')} lang={lang} />
         <ContentEntry e={entry('literature-symposium')} lang={lang} />
@@ -61,14 +70,14 @@ const items = [
     </section>
 
     <section class="sec" id="leadership">
-      <div class="sec-h"><h2>{items[3].label}</h2></div>
+      <div class="sec-h"><h2>{items[4].label}</h2></div>
       <div class="entries">
         {entriesFor('leadership').filter((e) => e.id !== 'literature-symposium').map((e) => <ContentEntry e={e} lang={lang} />)}
       </div>
     </section>
 
     <section class="sec" id="volunteering">
-      <div class="sec-h"><h2>{items[4].label}</h2></div>
+      <div class="sec-h"><h2>{items[5].label}</h2></div>
       <div class="entries">
         {entriesFor('community').map((e) => <ContentEntry e={e} lang={lang} />)}
       </div>

@@ -5,7 +5,7 @@ import type { WorkEntry as W } from '../content/data/work';
 interface Props { w: W }
 const { w } = Astro.props;
 ---
-<Entry when={w.when} title={w.title} role={w.role} sub={w.sub} bullets={w.bullets} tags={w.tags} note={w.note}>
+<Entry when={w.when} title={w.title} role={w.role} sub={w.sub} bullets={w.bullets} tags={w.tags} note={w.note} badge={w.upcoming}>
   {w.docs && w.docs.length > 0 && (
     <div class="docs">
       {w.docs.map((d) => (

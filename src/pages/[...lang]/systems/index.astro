@@ -6,6 +6,7 @@ import { getCollection } from 'astro:content';
 import { localePaths } from '../../../lib/paths';
 import { pages, systemsPoints } from '../../../content/data/pages';
 import { content, localMonth } from '../../../lib/data';
+import { publications } from '../../../content/data/publications';
 import { route, t, type Lang } from '../../../i18n/ui';
 export const getStaticPaths = localePaths;
 const { lang } = Astro.props as { lang: Lang };
@@ -21,10 +22,7 @@ const outcome = (e: (typeof items)[number]) => e.data.glance.find((g) => g.k ===
     <section class="sec" id="published">
       <div class="sec-h"><h2>{L('Published', '已发表')}</h2></div>
       <div class="entries">
-        <Entry when={L('Nov 2026', '2026 年 11 月')} title="When Startup Failures Look the Same" href="https://doi.org/10.5281/zenodo.24096966"
-          role={L('Technical report · Zenodo', '技术报告 · Zenodo')} sub={L('self-published, not peer-reviewed', '自行发布，未经同行评审')}
-          desc={L('Source inspection and log replay of missing and misleading startup diagnostics in Madeira.', '基于源码分析和日志回放，研究 Madeira 启动诊断中的遗漏与误报。')}
-          links={[{ label: 'DOI 10.5281/zenodo.24096966', url: 'https://doi.org/10.5281/zenodo.24096966' }]} />
+        {publications[lang].map((p) => <Entry when={p.when} title={p.title} href={p.href} role={p.role} sub={p.sub} desc={p.desc} links={p.links} />)}
         {content.writing.map((w) => <Entry when={localMonth(w.date, lang)} title={w.title} href={w.url} role={w.venue} />)}
       </div>
     </section>

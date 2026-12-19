@@ -4,6 +4,8 @@ import { getCollection } from 'astro:content';
 import { localePaths } from '../../lib/paths';
 import { home } from '../../content/data/pages';
 import { work } from '../../content/data/work';
+import { publications } from '../../content/data/publications';
+import { security, securityIntro, kaggle } from '../../content/data/activities';
 import { content, entry, localMonth, prs, repos, repoStats } from '../../lib/data';
 import { route, t, type Lang } from '../../i18n/ui';
 import Entry from '../../components/Entry.astro';
@@ -17,13 +19,11 @@ const systems = (await getCollection('systems')).filter((s) => s.data.lang === l
 const pvz = systems.find((e) => e.data.pageSlug === 'pvz2-resource-analysis')!;
 const uw = content.education[0][lang];
 const hs = content.education[1][lang];
-const teamRepos = ['CommunihacksSeed/Seedtrack', 'CommunihacksSeed/exodus'];
-const ossRepos = repos.filter((r) => !teamRepos.includes(r)).sort((a, b) => repoStats(b).total - repoStats(a).total);
+// Home shows only repositories where at least one PR landed; open and closed PRs are all listed on the open-source page.
+const ossRepos = repos.filter((r) => { const st = repoStats(r); return st.merged + st.squashed + st.consolidated > 0; }).sort((a, b) => repoStats(b).total - repoStats(a).total);
 // One definition everywhere: PRs that GitHub marks merged, in any repository I don't own (same as the open-source page total).
 const merged = prs.filter((p) => p.status === 'merged').length;
 const mergedRepos = repos.filter((r) => repoStats(r).merged > 0).length;
-const mergedTeam = prs.filter((p) => p.status === 'merged' && teamRepos.includes(p.repo)).length;
-const inMainTotal = prs.filter((p) => p.status === 'squashed' || p.status === 'consolidated').length;
 const proj = (slug: string) => route(lang, `/projects/${slug}/`);
 const recentProjectSlugs = ['pixel-buddies', 'ctxport', 'dynamite', 'mathlab'];
 const recentProjects = (await getCollection('projects'))
@@ -158,6 +158,12 @@ const profile = [
         <h3 class="sub-title">{L('Hackathons & competitions', '黑客松与竞赛')}</h3>
         <div class="entries">
           {competitions.map((c) => <Entry when={c.date} title={c.name} href={c.href || undefined} badge={c.badge} win={c.badge === L('Winner', '获奖') || c.name.startsWith('K-Dub')} desc={c.desc} />)}
+          {kaggle[lang].map((a) => <Entry when={a.when} title={a.title} href={a.href} role={a.role} sub={a.sub} bullets={a.bullets} links={a.links} />)}
+        </div>
+        <h3 class="sub-title">{L('Security research', '安全研究')}</h3>
+        <p class="sec-intro">{securityIntro[lang]}</p>
+        <div class="entries">
+          {security[lang].map((a) => <Entry when={a.when} title={a.title} href={a.href} role={a.role} sub={a.sub} bullets={a.bullets} links={a.links} />)}
         </div>
         <h3 class="sub-title">{L('Leadership & community', '领导力与社区')}</h3>
         <div class="entries">
@@ -174,7 +180,6 @@ const profile = [
 
       <section class="sec" id="open-source">
         <div class="sec-h"><h2>{L('Open-source contributions', '开源贡献')}</h2><a class="arrow-link" href={route(lang, '/open-source/')}>{L('Every pull request', '全部 PR')} →</a></div>
-        <p class="sec-intro">{L(`${merged} pull requests merged on GitHub in total, ${mergedTeam} of them in hackathon team repositories (see Projects). Another ${inMainTotal} were applied to main by maintainers.`, `在 GitHub 上共合并 ${merged} 个 PR，其中 ${mergedTeam} 个在黑客松团队仓库（见“项目”）；另有 ${inMainTotal} 个由维护者应用进 main。`)}</p>
         <div class="repos">
           {ossRepos.map((r) => { const st = repoStats(r); const o = ossDesc[r] ?? { name: r, d: '', b: '' }; return (
             <a class="repo" href={`https://github.com/${r}/pulls?q=author%3AJelly-RayTian`}>
@@ -191,9 +196,7 @@ const profile = [
       <section class="sec" id="research">
         <div class="sec-h"><h2>{L('Research & articles', '研究与文章')}</h2><a class="arrow-link" href={route(lang, '/systems/')}>{L('All research', '全部研究')} →</a></div>
         <div class="entries">
-          <Entry when={L('Nov 2026', '2026 年 11 月')} title="When Startup Failures Look the Same" href="https://doi.org/10.5281/zenodo.24096966"
-            role={L('Technical report · Zenodo', '技术报告 · Zenodo')} sub={L('self-published, not peer-reviewed', '自行发布，未经同行评审')}
-            desc={L('Examines missing and misleading startup diagnostics in Madeira through source inspection and reproducible log replay. Includes a targeted fix and its evaluation limits.', '通过源码分析和可复现的日志回放研究 Madeira 启动诊断中的遗漏与误报，包含针对性修正及其评估局限。')} />
+          {publications[lang].map((p) => <Entry when={p.when} title={p.title} href={p.href} role={p.role} sub={p.sub} desc={p.desc} links={p.links} />)}
           {content.writing.map((w) => <Entry when={localMonth(w.date, lang)} title={w.title} href={w.url} role={w.venue} />)}
           {research.map((r) => <Entry when={r.date} title={r.title} role={r.role} bullets={r.bullets} />)}
         </div>

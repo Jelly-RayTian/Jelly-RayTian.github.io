@@ -8,7 +8,7 @@
 //   - an open PR becomes "open" or "draft"
 //   - a closed, unmerged PR keeps its curated class, otherwise becomes "closed_unverified"
 //   - a new PR gets its title as summary until a better one is written
-// Pull requests in my own repositories and in private repositories are never listed.
+// Pull requests in my own repositories (and organizations that hold my own projects) and in private repositories are never listed.
 //
 // Usage: node scripts/update-prs.mjs   (GITHUB_TOKEN, else `gh auth token`, else anonymous)
 import fs from 'node:fs';
@@ -55,12 +55,15 @@ async function resolveRepo(name) {
   return repoCache.get(key);
 }
 
-const isExcluded = (repo) => repo.private || repo.full_name.split('/')[0].toLowerCase() === USER.toLowerCase();
+// Organizations that hold my own projects (MathLab, hackathon team repos, ctxport): not external contributions.
+const OWN_ORGS = new Set(['math-eray', 'itsmyhack', 'communihacksseed', 'memoryport']);
+const isOwn = (name) => { const o = name.split('/')[0].toLowerCase(); return o === USER.toLowerCase() || OWN_ORGS.has(o); };
+const isExcluded = (repo) => repo.private || isOwn(repo.full_name);
 const prKey = (repo, number) => `${repo.toLowerCase()}#${number}`;
 const known = new Map();
 for (const p of current.prs) {
   const resolved = await resolveRepo(p.repo);
-  if (resolved && isExcluded(resolved)) continue;
+  if (isOwn(p.repo) || (resolved && isExcluded(resolved))) continue;
   const repo = resolved?.full_name ?? p.repo;
   const url = resolved ? `https://github.com/${repo}/pull/${p.number}` : p.url;
   const key = prKey(repo, p.number);
@@ -84,7 +87,7 @@ for (let page = 1; ; page++) {
 const next = new Map();
 for (const it of items) {
   const name = it.repository_url.split('/repos/')[1];
-  if (name.split('/')[0].toLowerCase() === USER.toLowerCase()) continue;
+  if (isOwn(name)) continue;
   const resolved = await resolveRepo(name);
   if (!resolved || isExcluded(resolved)) continue;
   const repo = resolved.full_name;

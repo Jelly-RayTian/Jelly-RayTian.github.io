@@ -12,12 +12,24 @@ export interface WorkEntry {
   bullets: string[];
   tags: string[];
   note: string;
+  /** Label shown next to the title for a signed role that has not started yet. */
+  upcoming?: string;
   /** Signed documents from the employer, shown as thumbnails linking to the PDF. */
   docs?: { label: string; sub: string; pdf: string; thumb: string }[];
 }
 
 export const work: Record<Lang, WorkEntry[]> = {
   en: [
+    {
+      when: 'Starting after Dec 2026',
+      title: 'Power Swytch',
+      role: 'Part-Time Analyst · remote',
+      sub: 'quantitative power-trading firm',
+      bullets: [],
+      tags: [],
+      note: 'Offer signed on 2026-12-17; the role starts after Christmas 2026, on a date still to be confirmed.',
+      upcoming: 'Incoming',
+    },
     {
       when: 'Jun – Aug 2026',
       title: 'Shinsoft Information Co., Ltd',
@@ -37,6 +49,16 @@ export const work: Record<Lang, WorkEntry[]> = {
     },
   ],
   zh: [
+    {
+      when: '2026 年 12 月后开始',
+      title: 'Power Swytch',
+      role: '兼职分析师 · 远程',
+      sub: '量化电力交易公司',
+      bullets: [],
+      tags: [],
+      note: '已于 2026-12-17 签约；圣诞节后开始，具体入职日期待定。',
+      upcoming: '即将入职',
+    },
     {
       when: '2026 年 6–8 月',
       title: '上海鑫磊信息技术有限公司（Shinsoft）',

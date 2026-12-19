@@ -15,7 +15,7 @@ export const statusMeta: Record<Status, { color: string; en: { n: string; d: str
   merged: { color: '--ok', en: { n: 'Merged', d: 'GitHub marks it merged; merge commit is on the default branch.' }, zh: { n: '已合并', d: 'GitHub 标记为已合并，合并提交在默认分支上。' } },
   squashed: { color: '--gold', en: { n: 'Squashed onto main', d: 'Closed, but the maintainer applied it to main as my commit.' }, zh: { n: '已 squash 进 main', d: 'PR 已关闭，但维护者把它以我的提交应用到了 main。' } },
   consolidated: { color: '--blue', en: { n: 'Consolidated', d: "Closed into a maintainer PR; my commits are in main's history." }, zh: { n: '已整合', d: '已关闭并并入维护者的整合 PR；我的提交在 main 的历史中。' } },
-  open: { color: '--warn', en: { n: 'Open', d: 'Under review.' }, zh: { n: '审核中', d: '审核中。' } },
+  open: { color: '--blue', en: { n: 'Open', d: 'Under review.' }, zh: { n: '审核中', d: '审核中。' } },
   draft: { color: '--muted', en: { n: 'Draft', d: 'Experimental draft; no integration claimed.' }, zh: { n: '草稿', d: '实验性草稿；不声称已整合。' } },
   retained: { color: '--muted', en: { n: 'Retained, unproven', d: '' }, zh: { n: '已保留（未证实）', d: '' } },
   closed_unverified: { color: '--muted', en: { n: 'Closed, unverified', d: '' }, zh: { n: '已关闭（未验证）', d: '' } },
