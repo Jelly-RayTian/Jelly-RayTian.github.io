@@ -156,6 +156,7 @@ main:focus{outline:none}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:48px;align-items:start}
 .hero h1{font:400 clamp(56px,8vw,96px)/.95 var(--display);letter-spacing:-.03em;margin:14px 0 18px}
 .hero .lede{font-size:clamp(17px,1.6vw,19px);line-height:1.6;color:var(--ink2);max-width:58ch}
+.hero .btns{margin-top:22px}
 .avail{display:flex;gap:12px;align-items:flex-start;margin:24px 0 26px;padding:14px 16px;border:1px solid var(--line);background:var(--card);border-radius:12px;max-width:62ch;font-size:14.5px;line-height:1.5}
 .avail .dot{margin-top:6px}
 .profile{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:22px 22px 18px}
