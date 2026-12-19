@@ -1,95 +1,78 @@
 <div align="center">
 
-# Ray Tian — Personal Portfolio
+# Hi, I'm Ray Tian
 
-**Honours Mathematics (Co-op) student at the University of Waterloo**  
-Data-driven problem solving · Product development · Open-source software
+**Honours Mathematics (Co-op) at the University of Waterloo**  
+Building practical software · Contributing to open source · Exploring data, math & systems
 
 English | [简体中文](./README.zh-CN.md)
 
-[![Live Site](https://img.shields.io/badge/Website-jelly--raytian.github.io-111827?style=flat-square)](https://jelly-raytian.github.io/)
-[![Chinese Edition](https://img.shields.io/badge/中文版-/zh/-374151?style=flat-square)](https://jelly-raytian.github.io/zh/)
-[![Deploy Site](https://github.com/Jelly-RayTian/Jelly-RayTian.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/Jelly-RayTian/Jelly-RayTian.github.io/actions/workflows/deploy.yml)
-[![Astro 5](https://img.shields.io/badge/Built%20with-Astro%205%20%2B%20TypeScript-BC52EE?style=flat-square&logo=astro&logoColor=white)](https://astro.build)
+[![Portfolio](https://img.shields.io/badge/Portfolio-jelly--raytian.github.io-111827?style=flat-square)](https://jelly-raytian.github.io/)
+[![中文主页](https://img.shields.io/badge/中文版-/zh/-374151?style=flat-square)](https://jelly-raytian.github.io/zh/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ray%20Tian-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ray-tian-604726444/)
+[![GitHub](https://img.shields.io/badge/GitHub-@Jelly--RayTian-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Jelly-RayTian)
 
 </div>
 
 ---
 
-## Overview
+## About Me
 
-This repository powers my bilingual personal website at **[jelly-raytian.github.io](https://jelly-raytian.github.io/)** (and **[jelly-raytian.github.io/zh/](https://jelly-raytian.github.io/zh/)**).  
-Every project, open-source contribution, and technical write-up on the site is backed by public repositories, pull requests, releases, or verifiable references.
+I'm a first-year Honours Mathematics (Co-op) student at the **University of Waterloo**, focused on software engineering, data analysis, and quantitative problem solving. I enjoy turning everyday friction into working tools—whether that's building a browser extension for classmates, reproducing and fixing bugs in open-source repositories, or digging into how systems work under the hood.
 
-### What's on the site
-
-| Section | English | 中文 | What you'll find |
-| :--- | :--- | :--- | :--- |
-| **Overview** | [`/`](https://jelly-raytian.github.io/) | [`/zh/`](https://jelly-raytian.github.io/zh/) | Education, work experience, hackathons, selected projects, open source, research, skills, and honours |
-| **Experience** | [`/experience/`](https://jelly-raytian.github.io/experience/) | [`/zh/experience/`](https://jelly-raytian.github.io/zh/experience/) | Software development internship, hackathons, leadership, and community work |
-| **Projects** | [`/projects/`](https://jelly-raytian.github.io/projects/) | [`/zh/projects/`](https://jelly-raytian.github.io/zh/projects/) | Independent tools & hackathon builds — **WatDesk**, **ctxport**, **QuantLab**, **Pixel Buddies**, **Dynamite**, **MathLab**, **Exodus**, **Stasis**, **DataNexus**, **CivicVerse**, **WechatSignals**, and more |
-| **Open Source** | [`/open-source/`](https://jelly-raytian.github.io/open-source/) | [`/zh/open-source/`](https://jelly-raytian.github.io/zh/open-source/) | Live-synced pull request wall and maintainer-verified contributions (**PDFCraft**, **Madeira**, **Henge**, **Sherlock**, **job-ops**) |
-| **Research** | [`/systems/`](https://jelly-raytian.github.io/systems/) | [`/zh/systems/`](https://jelly-raytian.github.io/zh/systems/) | Zenodo preprint & technical report, published articles on DEV Community & Zhihu, and systems exploration notes |
-| **Security** | [`/security/`](https://jelly-raytian.github.io/security/) | [`/zh/security/`](https://jelly-raytian.github.io/zh/security/) | Responsible disclosure advisories (GHSA) and related security write-ups |
-| **About** | [`/about/`](https://jelly-raytian.github.io/about/) | [`/zh/about/`](https://jelly-raytian.github.io/zh/about/) | Background, education, honours, creative work (Bilibili stats), and public contact links |
+Outside of math and code, I play **table tennis**, **Go (Weiqi)**, and **piano**, play rhythm games (**osu!mania**), and run a Bilibili channel (3M+ total plays).
 
 ---
 
 ## Highlights
 
-- **Bilingual by design** — Full English (`/`) and Simplified Chinese (`/zh/`) routes with paired pages, localized copy, and `hreflang` metadata.
-- **Automated data sync** — GitHub Actions periodically refreshes external pull request statuses (`src/content/data/prs.json`) and public Bilibili channel metrics (`src/content/data/bilibili.json`) before redeploying.
-- **Zero-framework bloat** — Static HTML/CSS output from **Astro 5** and **TypeScript**, with minimal vanilla client scripts for theme toggling, section highlighting, and PR filtering.
-- **Automated quality checks** — Every build runs `astro check`, `astro build`, and a custom post-build verification script (`npm run verify`) validating routes, internal links, SEO tags, and content boundaries.
+- **Hackathons (Nov 2026)**
+  - **K-Dub Hacks 2026** (48h, Waterloo, 41 projects) — **1st** in Track 3 ([Stasis](https://github.com/ItsMyHack/Stasis)), **2nd** in Track 2 ([DataNexus](https://github.com/ItsMyHack/DataNexus)), **3rd** in Track 4 ([CivicVerse](https://github.com/ItsMyHack/CivicVerse))
+  - **CIVIC Hack 2026** (Future Cities Institute, UW) — **Winner, Best Storytelling & Visualizations** ([Exodus](https://devpost.com/software/exodus-czjiq5))
+- **Competitions**
+  - **Kaggle · Santa 2026** — Team captain (`Waterloo Hackers`), **Top 10.2%** (672 / 6,611 teams)
+  - **Euclid Mathematics Contest 2025** — **83 / 100**
+- **Research & Security**
+  - **Preprints (Zenodo)** — [AI Assistant Memory Migration](https://doi.org/10.5281/zenodo.25234089) · [OEIS A340896 Proof & Lean 4 Formalization](https://doi.org/10.5281/zenodo.24671123) · [OEIS A245212 Reduction Identity & Lean 4 Formalization](https://doi.org/10.5281/zenodo.24670719)
+  - **Technical Report (Zenodo)** — [When Startup Failures Look the Same](https://doi.org/10.5281/zenodo.24096966) (Madeira diagnostics)
+  - **Security Disclosure** — Credited reporter on [`py-pdf/pypdf` GHSA-rv89-cpj4-746j](https://github.com/py-pdf/pypdf/security/advisories/GHSA-rv89-cpj4-746j)
+- **Open Source** — Maintainer-verified pull requests across **PDFCraft**, **Madeira**, **Henge**, **job-ops**, **Sherlock**, and more ([full PR wall →](https://jelly-raytian.github.io/open-source/))
 
 ---
 
-## Connect
+## Selected Projects
 
-- **Website**: [jelly-raytian.github.io](https://jelly-raytian.github.io/)
-- **GitHub**: [@Jelly-RayTian](https://github.com/Jelly-RayTian)
-- **LinkedIn**: [Ray Tian](https://www.linkedin.com/in/ray-tian-604726444/)
+| Project | What it does |
+| :--- | :--- |
+| **[WatDesk](https://github.com/Jelly-RayTian/WatDesk)** | Local-first Edge extension unifying Waterloo LEARN, Crowdmark & Odyssey deadlines with optional Google Calendar sync (TypeScript, React · live on Edge Add-ons) |
+| **[ctxport](https://github.com/Memoryport/ctxport)** | Local-first Python tool & MCP server for migrating conversation history and structured memory across AI assistants |
+| **[QuantLab](https://jelly-raytian.github.io/projects/quantlab/)** | Quantitative research and strategy experimentation workspace |
+| **[MathLab](https://jelly-raytian.github.io/projects/mathlab/)** | Interactive mathematics visualization and exploration app |
+| **[WechatSignals](https://github.com/Jelly-RayTian/WechatSignals)** | Privacy-first macOS tool for analysing one-to-one chats locally (TypeScript, Swift) |
+
+More projects, write-ups, and demos on **[jelly-raytian.github.io](https://jelly-raytian.github.io/)**.
 
 ---
 
-## Local Development
+## Experience & Education
+
+- **Power Swytch** — Incoming Part-time Analyst (quantitative power trading, remote)
+- **Shinsoft Information Co., Ltd** — Software Development Intern (Shanghai, Jun–Aug 2026)
+- **University of Waterloo** — Honours Bachelor of Mathematics, Co-op (Sep 2026 – Present · first co-op term May–Aug 2027)
+
+---
+
+<details>
+<summary><strong>About this site repository (Astro 5 + TypeScript)</strong></summary>
+
+This repository also builds and deploys **[jelly-raytian.github.io](https://jelly-raytian.github.io/)** (English at `/`, Chinese at `/zh/`) via GitHub Actions and GitHub Pages.
 
 ```bash
 npm install
-npm run dev       # Start local dev server
-npm run check     # Run Astro / TypeScript checks
-npm run build     # Build static site into dist/
-npm run verify    # Run post-build checks (pages, internal links, SEO)
+npm run dev       # Local dev server
+npm run check     # Astro / TypeScript checks
+npm run build     # Static build into dist/
+npm run verify    # Post-build link, route, and SEO checks
 ```
-
-<details>
-<summary><strong>Project Structure & Deployment Details</strong></summary>
-
-```text
-src/
-  pages/[...lang]/          Paired EN (/) and ZH (/zh/) routes
-    index.astro             Main overview page
-    experience/  projects/  open-source/  systems/  about/
-    projects/[slug].astro   Markdown-driven project detail pages
-    systems/[slug].astro    Markdown-driven research & systems articles
-  layouts/BaseLayout.astro  Shared layout, SEO, Open Graph, hreflang
-  components/               Header, Footer, Entry, WorkEntry, PrWall, PrExplorer, etc.
-  content/
-    projects/{en,zh}/*.md   Project write-ups
-    systems/{en,zh}/*.md    Systems & research articles
-    data/                   content.json, prs.json, bilibili.json, cases.json, pages.ts, work.ts
-  i18n/ui.ts                Routes and localized UI strings
-  lib/                      Data and path helpers
-  scripts/                  Lightweight client scripts (theme, nav, PR filter)
-  styles/global.css         Site styling
-public/assets/              Project screenshots and media
-scripts/                    Build verification and automated data refresh scripts
-.github/workflows/          CI/CD workflow for scheduled data sync & GitHub Pages deploy
-```
-
-- **Deployment**: `.github/workflows/deploy.yml` runs on push to `main`, on a 30-minute schedule, or via manual dispatch. It refreshes public PR/Bilibili snapshots when changed, validates the build with `astro check`, `astro build`, and `npm run verify`, and publishes `dist/` to GitHub Pages.
-- **Manual data refresh**:
-  - `node scripts/update-prs.mjs` — refresh external pull request snapshot
-  - `node scripts/update-bilibili.mjs` — refresh public Bilibili profile stats
 
 </details>

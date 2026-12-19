@@ -1,99 +1,78 @@
 <div align="center">
 
-# Ray Tian — 个人作品集网站
+# 你好，我是 Ray Tian
 
 **滑铁卢大学数学荣誉学士（Co-op）在读**  
-数据驱动的问题解决 · 产品开发 · 开源软件贡献
+做实用的软件工具 · 参与开源项目 · 探索数据、数学与底层系统
 
 [English](./README.md) | 简体中文
 
-[![访问网站](https://img.shields.io/badge/个人网站-jelly--raytian.github.io-111827?style=flat-square)](https://jelly-raytian.github.io/zh/)
-[![English Edition](https://img.shields.io/badge/English-jelly--raytian.github.io-374151?style=flat-square)](https://jelly-raytian.github.io/)
-[![Deploy Site](https://github.com/Jelly-RayTian/Jelly-RayTian.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/Jelly-RayTian/Jelly-RayTian.github.io/actions/workflows/deploy.yml)
-[![Astro 5](https://img.shields.io/badge/技术栈-Astro%205%20%2B%20TypeScript-BC52EE?style=flat-square&logo=astro&logoColor=white)](https://astro.build)
+[![个人网站](https://img.shields.io/badge/个人网站-jelly--raytian.github.io-111827?style=flat-square)](https://jelly-raytian.github.io/zh/)
+[![English Site](https://img.shields.io/badge/English-jelly--raytian.github.io-374151?style=flat-square)](https://jelly-raytian.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ray%20Tian-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ray-tian-604726444/)
+[![GitHub](https://img.shields.io/badge/GitHub-@Jelly--RayTian-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Jelly-RayTian)
 
 </div>
 
 ---
 
-## 简介
+## 关于我
 
-这是我的中英双语个人作品集网站源码仓库，部署在 GitHub Pages：
+目前在**滑铁卢大学（University of Waterloo）**读数学荣誉学士（Co-op），关注软件工程、数据分析和量化问题求解。平时喜欢把具体痛点做成能用的工具——不管是帮同学整合课程 DDL 的浏览器插件、复现并修掉开源项目里的 bug，还是折腾数据分析和底层系统。
 
-- 中文版：**[jelly-raytian.github.io/zh/](https://jelly-raytian.github.io/zh/)**
-- 英文版：**[jelly-raytian.github.io](https://jelly-raytian.github.io/)**
-
-网站上展示的项目、开源贡献和技术文章均附有公开仓库、Pull Request、发布版本或可核查的来源链接。
-
-### 网站内容导航
-
-| 页面 | 中文链接 | 英文链接 | 内容概览 |
-| :--- | :--- | :--- | :--- |
-| **概览** | [`/zh/`](https://jelly-raytian.github.io/zh/) | [`/`](https://jelly-raytian.github.io/) | 教育背景、工作经历、黑客松与竞赛、重点项目、开源贡献、研究与文章、技能与荣誉 |
-| **经历** | [`/zh/experience/`](https://jelly-raytian.github.io/zh/experience/) | [`/experience/`](https://jelly-raytian.github.io/experience/) | 软件开发实习、黑客松、领导力与社区志愿服务 |
-| **项目** | [`/zh/projects/`](https://jelly-raytian.github.io/zh/projects/) | [`/projects/`](https://jelly-raytian.github.io/projects/) | 独立项目与黑客松作品 —— **WatDesk**、**ctxport**、**QuantLab**、**像素搭子**、**Dynamite**、**MathLab**、**Exodus**、**Stasis**、**DataNexus**、**CivicVerse**、**WechatSignals** 等 |
-| **开源** | [`/zh/open-source/`](https://jelly-raytian.github.io/zh/open-source/) | [`/open-source/`](https://jelly-raytian.github.io/open-source/) | 自动同步的外部 PR 贡献墙与案例记录（**PDFCraft**、**Madeira**、**Henge**、**Sherlock**、**job-ops**） |
-| **研究** | [`/zh/systems/`](https://jelly-raytian.github.io/zh/systems/) | [`/systems/`](https://jelly-raytian.github.io/systems/) | Zenodo 预印本与技术报告、DEV Community / 知乎技术文章与系统探索笔记 |
-| **安全** | [`/zh/security/`](https://jelly-raytian.github.io/zh/security/) | [`/security/`](https://jelly-raytian.github.io/security/) | 已公开的安全公告（GHSA）与相关安全研究记录 |
-| **关于** | [`/zh/about/`](https://jelly-raytian.github.io/zh/about/) | [`/about/`](https://jelly-raytian.github.io/about/) | 个人简介、教育与录取、荣誉奖项、Bilibili 创作数据与公开联系方式 |
+学习写代码之外，平时打**乒乓球**、下**围棋**、弹**钢琴**，爱玩音游（**osu!mania**），也在 Bilibili 持续运营自媒体账号（累计播放 300 万+）。
 
 ---
 
-## 站点特点
+## 近期亮点
 
-- **原生中英双语**：英文根路径（`/`）与中文路径（`/zh/`）一一对应，自带语言切换与 `hreflang` SEO 标注。
-- **数据自动同步**：通过 GitHub Actions 定时刷新外部开源 PR 状态（`src/content/data/prs.json`）与 Bilibili 公开主页统计数据（`src/content/data/bilibili.json`）。
-- **轻量静态构建**：基于 **Astro 5** + **TypeScript** 生成纯静态页面，仅保留极少量原生客户端脚本用于主题切换、目录高亮和 PR 筛选。
-- **自动化发布校验**：每次构建都会运行 `astro check`、`astro build` 和自定义产物检查脚本（`npm run verify`），核验页面完整性、站内链接和 SEO 标签。
+- **黑客松获奖（2026 年 11 月）**
+  - **K-Dub Hacks 2026**（滑铁卢 48 小时线下赛，41 个项目）—— 赛道 3 第一名（[Stasis](https://github.com/ItsMyHack/Stasis)）、赛道 2 第二名（[DataNexus](https://github.com/ItsMyHack/DataNexus)）、赛道 4 第三名（[CivicVerse](https://github.com/ItsMyHack/CivicVerse)）
+  - **CIVIC Hack 2026**（滑铁卢大学 Future Cities Institute）—— 最佳叙事与可视化奖（[Exodus](https://devpost.com/software/exodus-czjiq5)）
+- **竞赛**
+  - **Kaggle · Santa 2026** —— 队长（`Waterloo Hackers`），公开榜**前 10.2%**（672 / 6,611 支队伍）
+  - **Euclid 数学竞赛 2025** —— **83 / 100**
+- **研究与安全披露**
+  - **Zenodo 预印本** —— [AI 助手记忆迁移研究](https://doi.org/10.5281/zenodo.25234089) · [OEIS A340896 证明与 Lean 4 形式化](https://doi.org/10.5281/zenodo.24671123) · [OEIS A245212 约化恒等式与 Lean 4 形式化](https://doi.org/10.5281/zenodo.24670719)
+  - **Zenodo 技术报告** —— [When Startup Failures Look the Same](https://doi.org/10.5281/zenodo.24096966)（Madeira 启动诊断分析）
+  - **安全公告署名** —— [`py-pdf/pypdf` GHSA-rv89-cpj4-746j](https://github.com/py-pdf/pypdf/security/advisories/GHSA-rv89-cpj4-746j)
+- **开源贡献** —— 向 **PDFCraft**、**Madeira**、**Henge**、**job-ops**、**Sherlock** 等外部项目提交并合并多项修复（[查看完整 PR 墙 →](https://jelly-raytian.github.io/zh/open-source/)）
 
 ---
 
-## 联系方式
+## 代表项目
 
-- **个人网站**：[jelly-raytian.github.io/zh/](https://jelly-raytian.github.io/zh/)
-- **GitHub**：[@Jelly-RayTian](https://github.com/Jelly-RayTian)
-- **LinkedIn**：[Ray Tian](https://www.linkedin.com/in/ray-tian-604726444/)
+| 项目 | 简介 |
+| :--- | :--- |
+| **[WatDesk](https://github.com/Jelly-RayTian/WatDesk)** | 面向滑铁卢学生的本地优先 Edge 扩展，聚合 LEARN、Crowdmark 与 Odyssey 截止日期并支持 Google 日历同步（TypeScript、React · 已上架 Edge 商店） |
+| **[ctxport](https://github.com/Memoryport/ctxport)** | 本地优先的 Python 工具与 MCP 服务，用于在不同 AI 助手之间迁移历史对话与结构化记忆 |
+| **[QuantLab](https://jelly-raytian.github.io/zh/projects/quantlab/)** | 量化研究与策略实验工作台 |
+| **[MathLab](https://jelly-raytian.github.io/zh/projects/mathlab/)** | 交互式数学可视化与探索应用 |
+| **[WechatSignals](https://github.com/Jelly-RayTian/WechatSignals)** | 隐私优先的 macOS 本地单聊分析工具（TypeScript、Swift） |
+
+更多项目、文章与完整经历见个人网站：**[jelly-raytian.github.io/zh/](https://jelly-raytian.github.io/zh/)**。
 
 ---
 
-## 本地运行
+## 经历与教育
+
+- **Power Swytch** —— 兼职分析师（即将入职 · 量化电力交易 · 远程）
+- **上海鑫磊信息技术有限公司（Shinsoft）** —— 软件开发实习生（2026 年 6–8 月 · 上海）
+- **滑铁卢大学（University of Waterloo）** —— 数学荣誉学士，Co-op（2026 年 9 月入学 · 首个 Co-op 学期 2027 年 5–8 月）
+
+---
+
+<details>
+<summary><strong>关于本仓库构建（Astro 5 + TypeScript）</strong></summary>
+
+本仓库通过 GitHub Actions 自动构建并部署 **[jelly-raytian.github.io](https://jelly-raytian.github.io/zh/)**（英文 `/`、中文 `/zh/`）。
 
 ```bash
 npm install
-npm run dev       # 启动本地开发服务器
-npm run check     # 运行 Astro / TypeScript 类型检查
-npm run build     # 构建静态产物到 dist/
-npm run verify    # 运行构建后检查（页面、内部链接、SEO 等）
+npm run dev       # 本地开发预览
+npm run check     # Astro / TypeScript 检查
+npm run build     # 构建静态站点到 dist/
+npm run verify    # 构建后页面、链接与 SEO 校验
 ```
-
-<details>
-<summary><strong>目录结构与自动部署说明</strong></summary>
-
-```text
-src/
-  pages/[...lang]/          成对的英文 (/) 与中文 (/zh/) 页面路由
-    index.astro             主概览页
-    experience/  projects/  open-source/  systems/  about/
-    projects/[slug].astro   Markdown 驱动的项目详情页
-    systems/[slug].astro    Markdown 驱动的研究与系统文章页
-  layouts/BaseLayout.astro  公共布局、SEO、Open Graph、hreflang
-  components/               Header、Footer、Entry、WorkEntry、PrWall、PrExplorer 等组件
-  content/
-    projects/{en,zh}/*.md   项目详情文档
-    systems/{en,zh}/*.md    研究与系统探索文章
-    data/                   content.json、prs.json、bilibili.json、cases.json、pages.ts、work.ts
-  i18n/ui.ts                双语路由与界面文案
-  lib/                      数据与路径辅助函数
-  scripts/                  轻量客户端脚本（主题、导航高亮、PR 筛选）
-  styles/global.css         全局样式
-public/assets/              项目截图与静态资源
-scripts/                    产物校验与自动数据更新脚本
-.github/workflows/          GitHub Actions 定时刷新与 GitHub Pages 部署配置
-```
-
-- **自动部署**：`.github/workflows/deploy.yml` 在推送到 `main`、每 30 分钟定时触发或手动触发时运行；数据有更新会自动提交快照，并通过 `astro check`、`astro build` 与 `npm run verify` 校验后发布到 GitHub Pages。
-- **手动刷新数据**：
-  - `node scripts/update-prs.mjs` — 刷新外部 PR 状态快照
-  - `node scripts/update-bilibili.mjs` — 刷新 Bilibili 公开统计数据
 
 </details>
