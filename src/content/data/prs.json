@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-18",
+ "generated_on": "2026-12-19",
  "prs": [
   {
    "repo": "adaltas/node-csv",
@@ -104,6 +104,14 @@
    "title": "Add Simplified Chinese interface (work in progress)",
    "status": "merged",
    "summary": "Add Simplified Chinese interface (work in progress)"
+  },
+  {
+   "repo": "ietf-tools/datatracker",
+   "number": 12231,
+   "url": "https://github.com/ietf-tools/datatracker/pull/12231",
+   "title": "fix: sort RFCs on person profiles by RFC number",
+   "status": "open",
+   "summary": "fix: sort RFCs on person profiles by RFC number"
   },
   {
    "repo": "ItsMyHack/CivicVerse",
@@ -386,12 +394,28 @@
    "summary": "Use a single prover"
   },
   {
+   "repo": "MauriceNino/dashdot",
+   "number": 1468,
+   "url": "https://github.com/MauriceNino/dashdot/pull/1468",
+   "title": "fix(docker): start the nvidia image with drivers older than CUDA 12.9",
+   "status": "open",
+   "summary": "fix(docker): start the nvidia image with drivers older than CUDA 12.9"
+  },
+  {
    "repo": "Memoryport/ctxport",
    "number": 27,
    "url": "https://github.com/Memoryport/ctxport/pull/27",
    "title": "A-CHMD-2: evidence-grounded claims, bounded L0, verify-before-optimize, tree-DP renderer (experimental)",
    "status": "merged",
    "summary": "A-CHMD-2: evidence-grounded claims, bounded L0, verify-before-optimize, tree-DP renderer (experimental)"
+  },
+  {
+   "repo": "mozilla/multi-account-containers",
+   "number": 2965,
+   "url": "https://github.com/mozilla/multi-account-containers/pull/2965",
+   "title": "Fix #2871: keep privileged tabs when using the Reopen in Container shortcut",
+   "status": "open",
+   "summary": "Fix #2871: keep privileged tabs when using the Reopen in Container shortcut"
   },
   {
    "repo": "PDFCraftTool/pdfcraft",
@@ -954,6 +978,14 @@
    "summary": "Fixes label placement for rotated preset stamps."
   },
   {
+   "repo": "pimutils/khal",
+   "number": 1532,
+   "url": "https://github.com/pimutils/khal/pull/1532",
+   "title": "configure: fall back to 'vdirsyncer showconfig' if vdirsyncer can't be imported",
+   "status": "open",
+   "summary": "configure: fall back to 'vdirsyncer showconfig' if vdirsyncer can't be imported"
+  },
+  {
    "repo": "PrefectHQ/prefect",
    "number": 24384,
    "url": "https://github.com/PrefectHQ/prefect/pull/24384",
@@ -992,6 +1024,14 @@
    "title": "Keep CDATA content in TextOnlyScrubber instead of dropping it",
    "status": "open",
    "summary": "Keep CDATA content in TextOnlyScrubber instead of dropping it"
+  },
+  {
+   "repo": "sharkdp/pastel",
+   "number": 331,
+   "url": "https://github.com/sharkdp/pastel/pull/331",
+   "title": "Add aarch64-pc-windows-msvc release builds",
+   "status": "open",
+   "summary": "Add aarch64-pc-windows-msvc release builds"
   },
   {
    "repo": "sherlock-project/sherlock",
