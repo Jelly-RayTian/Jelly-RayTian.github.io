@@ -171,6 +171,43 @@ main:focus{outline:none}
 .stats b{display:block;font:400 36px/1.05 var(--display);letter-spacing:-.01em}
 .stats span{display:block;font-size:13.5px;color:var(--muted);margin-top:6px;line-height:1.4}
 
+/* ---------- redesigned homepage bento ---------- */
+.home-bento{padding-top:12px;padding-bottom:84px}
+.home-bento>.sec:first-child{border-top:0;padding-top:12px}
+.bento-work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.bento-proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.proof-card{display:flex;flex-direction:column;gap:12px;padding:22px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);text-decoration:none;position:relative;transition:border-color .22s ease,transform .28s cubic-bezier(.22,1,.36,1),box-shadow .28s ease}
+.proof-card:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line2));transform:translateY(-3px);box-shadow:var(--shadow)}
+.proof-num{display:flex;align-items:baseline;gap:10px}
+.proof-num b{font:400 38px/1 var(--display);letter-spacing:-.02em;color:var(--ink)}
+.proof-num span{font-size:13.5px;font-weight:600;color:var(--ok)}
+.proof-card p{font-size:14.5px;color:var(--ink2);line-height:1.58}
+.proof-cta{margin-top:auto;padding-top:6px;font-size:14px;font-weight:600;color:var(--accent);transition:transform .2s cubic-bezier(.22,1,.36,1)}
+.proof-card:hover .proof-cta{transform:translateX(4px)}
+.bento-split{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.95fr);gap:36px;align-items:start}
+.mini-timeline{display:grid}
+.mini-row{display:grid;grid-template-columns:118px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px dashed var(--line)}
+.mini-row:first-child{border-top:0;padding-top:0}
+.mini-row h3{font:600 16px/1.35 var(--sans)}
+.mini-row .entry-role{font-size:14px;color:var(--muted);margin-top:3px}
+.beyond-card{padding:22px 24px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);box-shadow:var(--shadow)}
+.beyond-bio{font-size:14.5px;color:var(--ink2);line-height:1.68;margin-bottom:16px}
+.beyond-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding-top:14px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+:root[data-theme=dark] .proof-card,
+:root[data-theme=dark] .beyond-card{
+  background:linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.01)), var(--card);
+  border-color:rgba(203,219,245,.13);
+  box-shadow:0 1px 0 rgba(255,255,255,.075) inset, 0 12px 30px -18px rgba(4,9,18,.62);
+}
+@media (max-width:960px){
+  .bento-proof{grid-template-columns:1fr}
+  .bento-split{grid-template-columns:1fr;gap:28px}
+}
+@media (max-width:720px){
+  .bento-work{grid-template-columns:1fr}
+  .mini-row{grid-template-columns:1fr;gap:2px}
+}
+
 /* ---------- résumé body: index + sections ---------- */
 .resume{display:grid;grid-template-columns:190px minmax(0,1fr);gap:56px;padding-top:28px;padding-bottom:80px}
 .index{position:sticky;top:calc(var(--nav) + 28px);align-self:start}
@@ -535,8 +572,8 @@ html.theme-anim #theme svg{animation:icon-in .5s cubic-bezier(.3,1.4,.5,1)}
 .subnav.has-ind a.on{border-bottom-color:transparent}
 /* lively cards, chips, entries, buttons & spotlight hover */
 .pcard,.repo,.honours>div,.contact-grid a,.profile,.stats>div,.cstats>div,.doc{position:relative;transition:border-color .22s ease,transform .28s cubic-bezier(.22,1,.36,1),box-shadow .28s ease,background-color .22s ease}
-.pcard::after,.repo::after,.honours>div::after,.contact-grid a::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .25s ease;background:radial-gradient(280px circle at var(--mx,50%) var(--my,50%), color-mix(in srgb,var(--accent) 18%,transparent), transparent 70%)}
-.pcard:hover::after,.repo:hover::after,.honours>div:hover::after,.contact-grid a:hover::after{opacity:1}
+.pcard::after,.repo::after,.proof-card::after,.honours>div::after,.contact-grid a::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .25s ease;background:radial-gradient(280px circle at var(--mx,50%) var(--my,50%), color-mix(in srgb,var(--accent) 18%,transparent), transparent 70%)}
+.pcard:hover::after,.repo:hover::after,.proof-card:hover::after,.honours>div:hover::after,.contact-grid a:hover::after{opacity:1}
 .pcard:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line2));transform:translateY(-4px);box-shadow:var(--shadow)}
 .honours>div:hover{border-color:color-mix(in srgb,var(--accent) 40%,var(--line2));transform:translateY(-3px);box-shadow:var(--shadow)}
 .repo:hover{border-color:color-mix(in srgb,var(--accent) 42%,var(--line2));transform:translateY(-3px);box-shadow:var(--shadow)}

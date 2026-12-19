@@ -125,7 +125,7 @@ if (!reduce && 'IntersectionObserver' in window) {
 
 // subtle pointer spotlight on interactive cards
 if (!reduce && matchMedia('(hover: hover)').matches) {
-  document.querySelectorAll<HTMLElement>('.pcard, .repo, .honours>div, .contact-grid>a').forEach((card) => {
+  document.querySelectorAll<HTMLElement>('.pcard, .repo, .proof-card, .honours>div, .contact-grid>a').forEach((card) => {
     card.addEventListener('pointermove', (e) => {
       const r = card.getBoundingClientRect();
       card.style.setProperty('--mx', `${e.clientX - r.left}px`);
