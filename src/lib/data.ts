@@ -5,7 +5,7 @@ import type { Lang } from '../i18n/ui';
 
 export { content };
 export const cases = casesData;
-export const prs = prsData.prs;
+export const prs = prsData.prs.filter((p) => p.status !== 'closed_unverified');
 export const generatedOn: string = prsData.generated_on;
 
 export type Status = 'merged' | 'squashed' | 'consolidated' | 'open' | 'draft' | 'retained' | 'closed_unverified';

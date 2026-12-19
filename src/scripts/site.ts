@@ -123,21 +123,6 @@ if (!reduce && 'IntersectionObserver' in window) {
   document.querySelectorAll<HTMLElement>('.stats b, .cstats b').forEach((el) => io.observe(el));
 }
 
-// top scroll progress bar
-if (!reduce) {
-  const bar = document.createElement('div');
-  bar.className = 'scroll-bar';
-  bar.setAttribute('aria-hidden', 'true');
-  document.body.append(bar);
-  const updateBar = () => {
-    const max = document.documentElement.scrollHeight - innerHeight;
-    bar.style.transform = `scaleX(${max > 0 ? Math.min(1, Math.max(0, scrollY / max)) : 0})`;
-  };
-  addEventListener('scroll', updateBar, { passive: true });
-  addEventListener('resize', updateBar, { passive: true });
-  updateBar();
-}
-
 // subtle pointer spotlight on interactive cards
 if (!reduce && matchMedia('(hover: hover)').matches) {
   document.querySelectorAll<HTMLElement>('.pcard, .repo, .honours>div, .contact-grid>a').forEach((card) => {
