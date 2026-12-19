@@ -1,6 +1,5 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getCollection } from 'astro:content';
 import { localePaths } from '../../lib/paths';
 import { home } from '../../content/data/pages';
 import { work } from '../../content/data/work';
@@ -14,8 +13,6 @@ const { lang } = Astro.props as { lang: Lang };
 const zh = lang === 'zh';
 const h = home[lang];
 const L = (en: string, cn: string) => (zh ? cn : en);
-const systems = (await getCollection('systems')).filter((s) => s.data.lang === lang);
-const pvz = systems.find((e) => e.data.pageSlug === 'pvz2-resource-analysis')!;
 const uw = content.education[0][lang];
 const hs = content.education[1][lang];
 
@@ -30,13 +27,23 @@ const proj = (slug: string) => route(lang, `/projects/${slug}/`);
 
 const projects = [
   {
+    name: 'MathLab Studio',
+    sub: 'TypeScript · React · SQLite · Lean 4',
+    date: L('Dec 2026', '2026 年 12 月'),
+    href: proj('mathlab'),
+    desc: L(
+      'Local-first mathematical research workbench that tracks open proof obligations, adversarial reviews, and Lean 4 formal verification.',
+      '本地优先的数学研究工作台，用来追踪待证引理、对抗审稿和 Lean 4 形式化验证。'
+    ),
+  },
+  {
     name: 'WatDesk',
     sub: L('TypeScript, React · live on Microsoft Edge Add-ons', 'TypeScript、React · 已上架 Microsoft Edge 商店'),
     date: L('Oct 2026 – present', '2026 年 10 月至今'),
     href: proj('watdesk'),
     desc: L(
-      'Local-first bilingual Edge side panel unifying Waterloo LEARN, Crowdmark and Odyssey deadlines with optional Google Calendar sync; 297 automated tests passing at v1.11.0.',
-      '面向滑铁卢学生的本地优先双语 Edge 扩展，聚合 LEARN、Crowdmark 与 Odyssey 截止日期并支持 Google 日历同步；v1.11.0 通过 297 项自动化测试。'
+      'Local-first bilingual Edge side panel unifying Waterloo LEARN, Crowdmark and Odyssey deadlines with optional Google Calendar sync.',
+      '面向滑铁卢学生的本地优先双语 Edge 扩展，聚合 LEARN、Crowdmark 与 Odyssey 截止日期并支持 Google 日历同步。'
     ),
   },
   {
@@ -59,16 +66,6 @@ const projects = [
       '量化策略实验与回测工作台。'
     ),
   },
-  {
-    name: L('PvZ2 resource-file research', 'PvZ2 资源文件研究与解码器'),
-    sub: L('Reverse engineering · DEV & Zhihu', '逆向研究 · DEV 与知乎'),
-    date: L('Nov 2026', '2026 年 11 月'),
-    href: route(lang, `/systems/${pvz.data.pageSlug}/`),
-    desc: L(
-      'Analysed RSB/RTON/Rijndael resource layers, built a verified decoder (14 passing tests), and published bilingual technical write-ups.',
-      '拆解 RSB/RTON/Rijndael 资源分层结构，编写通过 14 项测试的解码器，并在 DEV Community 与知乎发表双语技术长文。'
-    ),
-  },
 ];
 
 const ossDesc: Record<string, { name: string; d: string; b: string }> = {
@@ -80,7 +77,7 @@ const ossDesc: Record<string, { name: string; d: string; b: string }> = {
 
 const facts = [
   { v: '83/100', l: L('Euclid Mathematics Contest 2025', 'Euclid 数学竞赛 2025') },
-  { v: '297', l: L('automated tests passing in WatDesk v1.11.0', 'WatDesk v1.11.0 通过的自动化测试') },
+  { v: L('3M+', '302万+'), l: L('Bilibili channel total plays', 'Bilibili 自媒体累计播放') },
   { v: String(merged), l: L('merged pull requests', '个已合并 PR') },
   { v: '4', l: L('hackathon prizes', '项黑客松获奖') },
 ];
