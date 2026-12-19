@@ -750,7 +750,7 @@
    "number": 1532,
    "url": "https://github.com/pimutils/khal/pull/1532",
    "title": "configure: fall back to 'vdirsyncer showconfig' if vdirsyncer can't be imported",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "configure: fall back to 'vdirsyncer showconfig' if vdirsyncer can't be imported"
   },
   {
@@ -784,6 +784,14 @@
    "title": "Fix release workflow and publish with the PyPA action",
    "status": "open",
    "summary": "Fix release workflow and publish with the PyPA action"
+  },
+  {
+   "repo": "pytoolz/toolz",
+   "number": 682,
+   "url": "https://github.com/pytoolz/toolz/pull/682",
+   "title": "Fix reduceby with custom or vector initial values",
+   "status": "open",
+   "summary": "Fix reduceby with custom or vector initial values"
   },
   {
    "repo": "rails/rails",
@@ -904,6 +912,14 @@
    "title": "Reject too few values for fixed-length tuple hints in value_to_type",
    "status": "closed_unverified",
    "summary": "Reject too few values for fixed-length tuple hints in value_to_type"
+  },
+  {
+   "repo": "vslinko/obsidian-outliner",
+   "number": 682,
+   "url": "https://github.com/vslinko/obsidian-outliner/pull/682",
+   "title": "test: exercise checkbox cursor placement with real parsed coordinates",
+   "status": "open",
+   "summary": "test: exercise checkbox cursor placement with real parsed coordinates"
   },
   {
    "repo": "warpstreamlabs/bento",
