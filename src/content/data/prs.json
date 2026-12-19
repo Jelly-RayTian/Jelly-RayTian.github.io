@@ -106,6 +106,14 @@
    "summary": "Add Simplified Chinese interface (work in progress)"
   },
   {
+   "repo": "garethgeorge/backrest",
+   "number": 1526,
+   "url": "https://github.com/garethgeorge/backrest/pull/1526",
+   "title": "feat: allow restoring into an existing directory",
+   "status": "open",
+   "summary": "feat: allow restoring into an existing directory"
+  },
+  {
    "repo": "gitui-org/gitui",
    "number": 3074,
    "url": "https://github.com/gitui-org/gitui/pull/3074",
