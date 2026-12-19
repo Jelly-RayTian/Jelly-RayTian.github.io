@@ -106,6 +106,14 @@
    "summary": "Add Simplified Chinese interface (work in progress)"
   },
   {
+   "repo": "gitui-org/gitui",
+   "number": 3074,
+   "url": "https://github.com/gitui-org/gitui/pull/3074",
+   "title": "Restore a file to the version of a selected commit from file history",
+   "status": "open",
+   "summary": "Restore a file to the version of a selected commit from file history"
+  },
+  {
    "repo": "ietf-tools/datatracker",
    "number": 12231,
    "url": "https://github.com/ietf-tools/datatracker/pull/12231",
