@@ -10,8 +10,8 @@ const { lang, compact = false, headline } = Astro.props;
     <p>{t(lang, 'hoverTip')}</p>
   </div>
   <div class="wall" id="tiles">
-    {sortedPrs.map((p, i) => (
-      <a class={`tile t-${p.status}`} style={`animation-delay:${Math.round((i / Math.max(sortedPrs.length - 1, 1)) * 280)}ms`} href={p.url} data-title={p.title} data-meta={`${p.repo}#${p.number} · ${statusMeta[p.status as Status][lang].n}`} aria-label={`${p.repo}#${p.number}: ${p.title} (${statusMeta[p.status as Status][lang].n})`}></a>
+    {sortedPrs.map((p) => (
+      <a class={`tile t-${p.status}`} href={p.url} data-title={p.title} data-meta={`${p.repo}#${p.number} · ${statusMeta[p.status as Status][lang].n}`} aria-label={`${p.repo}#${p.number}: ${p.title} (${statusMeta[p.status as Status][lang].n})`}></a>
     ))}
   </div>
   <div class="legend">

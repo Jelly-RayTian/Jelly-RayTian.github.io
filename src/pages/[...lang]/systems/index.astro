@@ -4,10 +4,10 @@ import PageHead from '../../../components/PageHead.astro';
 import Entry from '../../../components/Entry.astro';
 import { getCollection } from 'astro:content';
 import { localePaths } from '../../../lib/paths';
-import { pages, systemsPoints } from '../../../content/data/pages';
+import { pages } from '../../../content/data/pages';
 import { content, localMonth } from '../../../lib/data';
 import { publications } from '../../../content/data/publications';
-import { route, t, type Lang } from '../../../i18n/ui';
+import { route, type Lang } from '../../../i18n/ui';
 export const getStaticPaths = localePaths;
 const { lang } = Astro.props as { lang: Lang };
 const zh = lang === 'zh';
@@ -29,10 +29,6 @@ const outcome = (e: (typeof items)[number]) => e.data.glance.find((g) => g.k ===
 
     <section class="sec" id="write-ups">
       <div class="sec-h"><h2>{L('Systems exploration write-ups', '系统探索记录')}</h2></div>
-      <aside class="glance points" aria-label={t(lang, 'systemsRead')} style="margin-top:0">
-        <h2>{t(lang, 'systemsRead')}</h2>
-        <ul>{systemsPoints[lang].map((x) => <li>{x}</li>)}</ul>
-      </aside>
       <div class="entries">
         {items.map((e) => {
           const o = outcome(e);
