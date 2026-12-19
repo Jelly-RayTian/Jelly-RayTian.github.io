@@ -5,11 +5,10 @@ import { localePaths } from '../../lib/paths';
 import { home } from '../../content/data/pages';
 import { work } from '../../content/data/work';
 import { publications } from '../../content/data/publications';
-import { security, securityIntro, kaggle } from '../../content/data/activities';
-import { content, entry, localMonth, prs, repos, repoStats } from '../../lib/data';
+import { security, kaggle } from '../../content/data/activities';
+import { content, prs, repos, repoStats } from '../../lib/data';
 import { route, t, type Lang } from '../../i18n/ui';
 import Entry from '../../components/Entry.astro';
-import WorkEntry from '../../components/WorkEntry.astro';
 export const getStaticPaths = localePaths;
 const { lang } = Astro.props as { lang: Lang };
 const zh = lang === 'zh';
@@ -19,70 +18,119 @@ const systems = (await getCollection('systems')).filter((s) => s.data.lang === l
 const pvz = systems.find((e) => e.data.pageSlug === 'pvz2-resource-analysis')!;
 const uw = content.education[0][lang];
 const hs = content.education[1][lang];
-// Home shows only repositories where at least one PR landed; open and closed PRs are all listed on the open-source page.
-const ossRepos = repos.filter((r) => { const st = repoStats(r); return st.merged + st.squashed + st.consolidated > 0; }).sort((a, b) => repoStats(b).total - repoStats(a).total);
-// One definition everywhere: PRs that GitHub marks merged, in any repository I don't own (same as the open-source page total).
+
+// Top 4 repositories where PRs landed (full list on /open-source/)
+const ossRepos = repos
+  .filter((r) => { const st = repoStats(r); return st.merged + st.squashed + st.consolidated > 0; })
+  .sort((a, b) => repoStats(b).total - repoStats(a).total)
+  .slice(0, 4);
 const merged = prs.filter((p) => p.status === 'merged').length;
-const mergedRepos = repos.filter((r) => repoStats(r).merged > 0).length;
+const inMainTotal = prs.filter((p) => p.status === 'squashed' || p.status === 'consolidated').length;
 const proj = (slug: string) => route(lang, `/projects/${slug}/`);
-const recentProjectSlugs = ['pixel-buddies', 'ctxport', 'dynamite', 'mathlab'];
-const recentProjects = (await getCollection('projects'))
-  .map((entry) => entry.data)
-  .filter((project) => project.lang === lang && recentProjectSlugs.includes(project.pageSlug))
-  .sort((a, b) => a.order - b.order)
-  .map((project) => ({
-    name: project.title,
-    desc: project.stack,
-    date: project.period,
-    href: proj(project.pageSlug),
-    bullets: [project.summary, project.status].filter((x): x is string => Boolean(x)),
-  }));
+
 const projects = [
-  ...recentProjects,
-  { name: 'WatDesk', desc: L('independent Edge extension for Waterloo students (TypeScript, React)', '面向滑铁卢学生的独立 Edge 扩展（TypeScript、React）'), date: L('Oct 2026 – present', '2026 年 10 月至今'), href: proj('watdesk'),
-    bullets: [
-      L('Deadlines, exams and grades are scattered across LEARN, Crowdmark and Odyssey; I built one bilingual (English / Simplified Chinese) side panel with a timeline, workload view, exam countdowns, calendar export and an optional course-outline source.', 'LEARN、Crowdmark 和 Odyssey 里的截止日期、考试和成绩很分散；我做了一个中英双语侧边栏，含时间线、工作量视图、考试倒计时、日历导出和可选的课程大纲来源。'),
-      L('Students told me they wanted deadlines and exams in Google Calendar. In response, I added optional one-way sync to a dedicated WatDesk calendar, released in v1.11.0.', '试用 WatDesk 的同学反馈，他们想在 Google Calendar 里查看截止日期和考试。根据反馈，我加入了可选的单向同步，把这些事项写入独立的 WatDesk 日历，已在 v1.11.0 发布。'),
-      L('WatDesk has no backend for academic data and never reads passwords. It is listed on Microsoft Edge Add-ons. The v1.11.0 release passed 297 automated tests.', 'WatDesk 全部学业数据仅保存在本地浏览器，不上传自有后端，也不读取密码。已在 Microsoft Edge 加载项商店上架，v1.11.0 通过 297 项自动化测试。'),
-    ] },
-  { name: L('PvZ2 resource-file research and article', 'PvZ2 资源文件研究与文章'), desc: L('self-directed study', '自主研究'), date: L('Nov 2026', '2026 年 11 月'), href: route(lang, `/systems/${pvz.data.pageSlug}/`),
-    bullets: [L('Studied how a mobile game\'s resource files are layered (RSB, RTON), wrote a small decoder (14 passing tests on synthetic data), and published the explanation on DEV Community (English) and Zhihu (Chinese).', '研究了一款手游资源文件的分层方式（RSB、RTON），写了一个小解码器（合成数据上 14 个测试通过），并把讲解发表在 DEV Community（英文）和知乎（中文）。')] },
-  { name: 'Exodus (Clear Council)', desc: L('CIVIC Hack 2026 team project · winner, Best storytelling and visualizations', 'CIVIC Hack 2026 团队项目 · 获奖：最佳叙事与可视化'), date: L('Nov 2026', '2026 年 11 月'), href: proj('exodus'),
-    bullets: [
-      L('Turns a City of Toronto council agenda item into one plain-language page, every sentence linked to the exact passage in the official record; the build refuses to publish a quote it cannot find. Four-person team.', '把多伦多市议会的一份议程事项变成一个通俗语言页面，每句话都链接到官方记录中的原文；找不到引用原文时，构建拒绝发布。团队四人。'),
-      L('My merged pull requests (11 so far): security hardening, a 3D decision map, a multilingual interface, a drive mode and a human review sign-off of all 15 explanations.', '我已合并的 pull request（目前 11 个）：安全加固、3D 决策地图、多语言界面、驾驶模式，以及对全部 15 条解释的人工复核签字。'),
-    ] },
-  { name: 'WechatSignals', desc: L('local-first macOS tool for analysing one-to-one chats (TypeScript, Swift)', '本地优先的 macOS 单聊分析工具（TypeScript、Swift）'), date: L('Oct 2026', '2026 年 10 月'), href: proj('wechatsignals'),
-    bullets: [L('Designed around privacy: read-only access, anonymised participants, API key in Keychain, data sent only when the user clicks. Beta release v0.1.0-beta.1.', '以隐私为设计前提：只读访问、参与者匿名化、API key 存在 Keychain、只有用户点击才发送数据。Beta 版本 v0.1.0-beta.1。')] },
+  {
+    name: 'WatDesk',
+    sub: L('TypeScript, React · live on Microsoft Edge Add-ons', 'TypeScript、React · 已上架 Microsoft Edge 商店'),
+    date: L('Oct 2026 – present', '2026 年 10 月至今'),
+    href: proj('watdesk'),
+    desc: L(
+      'Local-first bilingual Edge side panel unifying Waterloo LEARN, Crowdmark and Odyssey deadlines with optional Google Calendar sync; 297 automated tests passing at v1.11.0.',
+      '面向滑铁卢学生的本地优先双语 Edge 扩展，聚合 LEARN、Crowdmark 与 Odyssey 截止日期并支持 Google 日历同步；v1.11.0 通过 297 项自动化测试。'
+    ),
+  },
+  {
+    name: 'ctxport',
+    sub: L('Python, MCP · local-first', 'Python、MCP · 本地优先'),
+    date: L('Nov 2026 – present', '2026 年 11 月至今'),
+    href: proj('ctxport'),
+    desc: L(
+      'CLI and MCP server for migrating conversation history and coverage-checked structured memory across AI assistants; evaluated in a Zenodo preprint.',
+      '用于在不同 AI 助手间迁移历史对话与结构化记忆的本地工具与 MCP 服务，附 Zenodo 预印本评测。'
+    ),
+  },
+  {
+    name: 'QuantLab',
+    sub: L('Python · quantitative research', 'Python · 量化研究'),
+    date: L('Dec 2026', '2026 年 12 月'),
+    href: proj('quantlab'),
+    desc: L(
+      'Quantitative strategy experimentation and backtesting workspace.',
+      '量化策略实验与回测工作台。'
+    ),
+  },
+  {
+    name: L('PvZ2 resource-file research', 'PvZ2 资源文件研究与解码器'),
+    sub: L('Reverse engineering · DEV & Zhihu', '逆向研究 · DEV 与知乎'),
+    date: L('Nov 2026', '2026 年 11 月'),
+    href: route(lang, `/systems/${pvz.data.pageSlug}/`),
+    desc: L(
+      'Analysed RSB/RTON/Rijndael resource layers, built a verified decoder (14 passing tests), and published bilingual technical write-ups.',
+      '拆解 RSB/RTON/Rijndael 资源分层结构，编写通过 14 项测试的解码器，并在 DEV Community 与知乎发表双语技术长文。'
+    ),
+  },
 ];
-const leadership = [
-  { name: L('Peer Listening Group', '同伴倾听小组'), role: L('Founder & Organizer', '发起人与组织者'), date: L('High school', '高中'), text: L('Founded and ran a weekly group; membership grew from 8 to 22 in one semester, with guidance arranged from a school counsellor.', '发起并组织每周一次的小组；一个学期内成员从 8 人增长到 22 人，并协调学校辅导老师提供指导。') },
-  { name: L('Community Grocery Coordination', '社区采购协调'), role: L('Volunteer', '志愿者'), date: '2021', text: L('Collected grocery needs from neighbourhood families and helped coordinate supplies and donations; assisted about 25 households over roughly two months.', '收集邻里家庭的采购需求，协助协调物资和捐赠；约两个月内帮助了大约 25 户家庭。') },
-  { name: L('Peer Learning Support', '同伴学习互助'), role: L('Organizer & Volunteer Tutor', '组织者与志愿辅导'), date: L('2021 – high school', '2021 – 高中'), text: L('Organized a peer homework-help group (5 to 8 members) and tutored a classmate in English for four consecutive months.', '组织 5 到 8 人的作业互助小组，并连续四个月为一位同学辅导英语。') },
-  { name: L('Class roles', '班级职务'), role: L('Academic committee member (high school, 3 years); History representative (middle school)', '学习委员（高中三年）；历史课代表（初中）'), date: L('High school · middle school', '高中 · 初中'), text: L('Organized study groups and helped classmates; collected homework and assisted the teacher.', '组织学习小组、帮助同学；收作业并协助老师。') },
-];
+
 const ossDesc: Record<string, { name: string; d: string; b: string }> = {
-  'PDFCraftTool/pdfcraft': { name: 'PDFCraft', d: L('browser PDF toolkit', '浏览器端 PDF 工具箱'), b: L('Fixed PDF rotation dropping forms, bookmarks and links (11 regression cases failed before the fix) and Unicode page labels saved as garbled text.', '修复 PDF 旋转时丢失表单、书签和链接的问题（修复前 11 个回归用例失败），以及 Unicode 页码标签被存成乱码。') },
-  'willfaust/Madeira': { name: 'Madeira', d: L('Windows-on-iOS compatibility layer', 'iOS 上运行 Windows 的兼容层'), b: L('Fixed a startup memory overwrite for long working directories (12 of 24 test cases failed before, all 24 pass; squashed onto main by the maintainer) and two further fixes now on main.', '修复过长工作目录导致的启动内存覆盖（修复前 24 个用例中 12 个失败，现全部通过；维护者 squash 进了 main），另有两项修复已在 main 上。') },
-  'Leviidev/Henge': { name: 'Henge', d: L('emulate macOS on iOS and iPadOS', '在 iOS 和 iPadOS 上模拟 macOS'), b: L('Fixed a tool truncating its input file when source and destination were the same file, hard link or symlink, and a second tap on Install starting a duplicate install. Both merged.', '修复工具在源文件和目标文件相同（含硬链接、符号链接）时截断输入文件的问题，以及重复点击“安装”会启动第二次安装的问题。两项均已合并。') },
-  'sherlock-project/sherlock': { name: 'Sherlock', d: L('username search across social networks (Python)', '跨社交网络查找用户名（Python）'), b: L('Proposed using Chess.com\'s public API for the Chess profile check, tested with known and random usernames. The pull request is open.', '提议改用 Chess.com 公开 API 检测账号，并用真实及随机用户名完成测试（PR 审核中）。') },
-  'DaKheera47/job-ops': { name: 'job-ops', d: L('self-hosted job-search tool', '自托管求职工具'), b: L('Fixed posting dates shifting by a day across time zones and daylight saving, checked under four time zones; added client-side PDF import.', '修复发布日期在时区和夏令时下偏移一天的问题，并在四个时区下验证；新增客户端 PDF 导入。') },
+  'PDFCraftTool/pdfcraft': { name: 'PDFCraft', d: L('browser PDF toolkit', '浏览器端 PDF 工具箱'), b: L('Fixed PDF rotation dropping forms, bookmarks and links (11 regression cases) and Unicode page labels.', '修复 PDF 旋转丢失表单/书签/链接（11 项回归用例）及 Unicode 页码标签乱码。') },
+  'willfaust/Madeira': { name: 'Madeira', d: L('Windows-on-iOS compatibility layer', 'iOS 上运行 Windows 的兼容层'), b: L('Fixed a startup memory overwrite for long paths (24/24 tests passing; squashed onto main) plus further fixes.', '修复超长路径启动内存覆盖（24/24 测试通过，维护者已 squash 进 main）及多项启动修复。') },
+  'Leviidev/Henge': { name: 'Henge', d: L('macOS on iOS and iPadOS', '在 iOS / iPadOS 上模拟 macOS'), b: L('Fixed input-file truncation on same-file/hardlink/symlink paths and duplicate install on double tap.', '修复同路径/硬链接/符号链接截断输入文件，以及重复点击触发二次安装的问题。') },
+  'DaKheera47/job-ops': { name: 'job-ops', d: L('self-hosted job-search tool', '自托管求职工具'), b: L('Fixed posting dates shifting across time zones and DST; added client-side PDF import.', '修复跨时区与夏令时日期偏移一天的问题；新增客户端 PDF 导入。') },
 };
+
 const facts = [
   { v: '83/100', l: L('Euclid Mathematics Contest 2025', 'Euclid 数学竞赛 2025') },
   { v: '297', l: L('automated tests passing in WatDesk v1.11.0', 'WatDesk v1.11.0 通过的自动化测试') },
   { v: String(merged), l: L('merged pull requests', '个已合并 PR') },
   { v: '4', l: L('hackathon prizes', '项黑客松获奖') },
 ];
-const bar = (r: string) => { const st = repoStats(r); const t = st.total || 1; const inMain = st.squashed + st.consolidated; return [
-  ['merged', st.merged], ['main', inMain], ['open', st.open], ].map(([k, n]) => ({ k: String(k), w: (Number(n) / t) * 100 })).filter((x) => x.w > 0); };
-const research = ['housing-advocacy', 'ai-economics'].map((id) => entry(id)[lang]);
-const competitions = [
-  { name: 'K-Dub Hacks 2026', badge: L('1st · 2nd · 3rd', '第一 · 第二 · 第三'), desc: L('Three podium finishes in a two-person team with Jun Xi Ni: 1st in Track 3 (Audit-Ready, Faster) with Stasis, 2nd in Track 2 (Your Data, Working for You) with DataNexus, and 3rd in Track 4 (Smalltown Big Portal) with CivicVerse. 48-hour in-person hackathon in Waterloo with 41 projects.', '与 Jun Xi Ni 两人组队，三个赛道都上了领奖台：赛道 3（Audit-Ready, Faster）以 Stasis 获第一名，赛道 2（Your Data, Working for You）以 DataNexus 获第二名，赛道 4（Smalltown Big Portal）以 CivicVerse 获第三名。滑铁卢的 48 小时线下黑客松，共 41 个项目。'), date: L('Nov 2026', '2026 年 11 月'), href: 'https://kdubhacks.com/recap' },
-  { name: 'CIVIC Hack 2026', badge: L('Winner', '获奖'), desc: L('Best storytelling and visualizations, with the team project Exodus (Clear Council): one of 6 winning teams among 27 submissions on Devpost. Online hackathon run by the Future Cities Institute, University of Waterloo.', '以团队项目 Exodus（Clear Council）获得 Best storytelling and visualizations（最佳叙事与可视化）：Devpost 上 27 个提交中的 6 个获奖项目之一。Future Cities Institute / 滑铁卢大学主办的线上黑客松。'), date: L('Nov 2026', '2026 年 11 月'), href: 'https://devpost.com/software/exodus-czjiq5' },
-  { name: 'CommuniHacks 2026', badge: L('Team member', '团队成员'), desc: L('24-hour hackathon in Waterloo. Team prototype SeedFlow for Youth in Food Systems; my pull request simplifying the review and packing workflows was merged. No award.', '在滑铁卢举行的 24 小时黑客松。团队原型 SeedFlow（为 Youth in Food Systems 开发）；我简化审核与打包流程的 pull request 已合并。未获奖。'), date: L('Nov 2026', '2026 年 11 月'), href: 'https://github.com/CommunihacksSeed/Seedtrack/pull/5' },
-  { name: L('Euclid Mathematics Contest', 'Euclid 数学竞赛'), badge: '83/100', desc: L('University of Waterloo mathematics contest for Grade 12 students.', '滑铁卢大学面向 12 年级学生的数学竞赛。'), date: '2025', href: '' },
+
+const bar = (r: string) => {
+  const st = repoStats(r);
+  const total = st.total || 1;
+  const inMain = st.squashed + st.consolidated;
+  return [
+    ['merged', st.merged],
+    ['main', inMain],
+    ['open', st.open],
+  ].map(([k, n]) => ({ k: String(k), w: (Number(n) / total) * 100 })).filter((x) => x.w > 0);
+};
+
+const highlights = [
+  {
+    when: L('Nov 2026', '2026 年 11 月'),
+    title: 'K-Dub Hacks 2026',
+    badge: L('1st · 2nd · 3rd', '第一 · 第二 · 第三'),
+    win: true,
+    href: 'https://kdubhacks.com/recap',
+    desc: L('Three podium finishes in a two-person team across 41 projects: 1st (Stasis), 2nd (DataNexus), 3rd (CivicVerse).', '两人组队在 41 个项目中三赛道登台：Stasis 第一、DataNexus 第二、CivicVerse 第三。'),
+  },
+  {
+    when: L('Nov 2026', '2026 年 11 月'),
+    title: 'CIVIC Hack 2026',
+    badge: L('Winner', '获奖'),
+    win: true,
+    href: 'https://devpost.com/software/exodus-czjiq5',
+    desc: L('Best storytelling and visualizations with Exodus (Clear Council), 11 merged team PRs.', '团队项目 Exodus 获最佳叙事与可视化奖，贡献 11 个合并 PR。'),
+  },
+  {
+    when: kaggle[lang][0].when,
+    title: kaggle[lang][0].title,
+    badge: kaggle[lang][0].badge,
+    win: false,
+    href: kaggle[lang][0].href,
+    desc: L('Team captain (Waterloo Hackers); peaked at top 5.7% on the public leaderboard.', '队长（Waterloo Hackers）；公开榜最高排名曾达前 5.7%。'),
+  },
+  {
+    when: security[lang][0].when,
+    title: security[lang][0].title,
+    badge: L('Security advisory', '安全公告'),
+    win: false,
+    href: route(lang, '/security/'),
+    desc: L('Credited reporter on published advisory for high memory usage in pypdf’s ASCII85Decode filter.', '报告 pypdf ASCII85Decode 过滤器内存占用问题，获官方安全公告署名。'),
+  },
 ];
+
 const recognition = [
   [L('Study Model Student', '学习标兵'), L('school award, high school', '学校评选，高中')],
   [L('University entrance scholarship offers', '大学入学奖学金 offer'), L('University of Alberta, McMaster (2025)', '阿尔伯塔大学、麦克马斯特大学（2025）')],
@@ -92,16 +140,18 @@ const recognition = [
   [L('History Subject Representative', '历史课代表'), L('class role, middle school', '班级职务，初中')],
   [L('Xiaojiling Cup Math Olympiad', '上海小机灵杯数学竞赛'), L('1st prize · Shanghai, primary school', '一等奖 · 小学奥数')],
 ];
+
 const sections = [
   { id: 'education', label: L('Education', '教育') },
-  { id: 'work', label: L('Work experience', '工作经历') },
-  { id: 'experience', label: L('Experience', '经历') },
-  { id: 'projects', label: L('Projects', '项目') },
+  { id: 'work', label: L('Work', '工作经历') },
+  { id: 'experience', label: L('Highlights', '竞赛与安全') },
+  { id: 'projects', label: L('Projects', '重点项目') },
   { id: 'open-source', label: L('Open source', '开源') },
-  { id: 'research', label: L('Research & articles', '研究与文章') },
+  { id: 'research', label: L('Research', '研究与论文') },
   { id: 'skills', label: L('Skills', '技能') },
   { id: 'awards', label: L('Honours', '荣誉') },
 ];
+
 const profile = [
   [L('Program', '专业'), L('Honours Mathematics, Co-op', '数学荣誉学士，Co-op')],
   [L('School', '学校'), L('University of Waterloo · since Sep 2026', '滑铁卢大学 · 2026 年 9 月入学')],
@@ -145,51 +195,51 @@ const profile = [
           <Entry when={uw.date} title={uw.org} role={uw.degree} sub={uw.place}
             desc={L('Coursework: CS 135 Designing Functional Programs · MATH 135 Algebra for Honours Mathematics · MATH 137 Calculus 1 · ECON 101 Microeconomics · ENGL 119 Communications in Math & CS', '课程：CS 135 函数式程序设计 · MATH 135 荣誉代数与数学证明 · MATH 137 微积分 I · ECON 101 微观经济学导论 · ENGL 119 数学与计算机写作交流')} />
           <Entry when={hs.date} title={hs.org} role={hs.degree} sub={hs.place}
-            desc={L('Average approximately 93.3% · Calculus 12 · Statistics 12 · Computer Science 12 · Physics 12 · Economics 12', '平均分约 93.3% · Calculus 12 · Statistics 12 · Computer Science 12 · Physics 12 · Economics 12')} />
+            desc={L('Average approximately 93.3% · Calculus 12 · Statistics 12 · Computer Science 12 · Physics 12 · Economics 12', '平均分约 93.3% · 微积分 12 · 统计 12 · 计算机科学 12 · 物理 12 · 经济学 12')} />
         </div>
       </section>
 
       <section class="sec" id="work">
-        <div class="sec-h"><h2>{L('Work experience', '工作经历')}</h2></div>
+        <div class="sec-h"><h2>{L('Work experience', '工作经历')}</h2><a class="arrow-link" href={route(lang, '/experience/#work')}>{L('Letters & details', '证明与详情')} →</a></div>
         <div class="entries">
-          {work[lang].map((w) => <WorkEntry w={w} />)}
+          {work[lang].map((w) => (
+            <Entry
+              when={w.when}
+              title={w.title}
+              role={w.role}
+              sub={w.sub}
+              badge={w.upcoming}
+              desc={w.bullets[0]}
+              links={w.docs?.map((d) => ({ label: d.label, url: d.pdf }))}
+            />
+          ))}
         </div>
       </section>
 
       <section class="sec" id="experience">
-        <div class="sec-h"><h2>{L('Experience', '经历')}</h2><a class="arrow-link" href={route(lang, '/experience/')}>{L('All experience', '全部经历')} →</a></div>
-        <h3 class="sub-title">{L('Hackathons & competitions', '黑客松与竞赛')}</h3>
+        <div class="sec-h"><h2>{L('Competitions & security', '竞赛与安全研究')}</h2><a class="arrow-link" href={route(lang, '/experience/')}>{L('All experience', '全部经历')} →</a></div>
         <div class="entries">
-          {competitions.map((c) => <Entry when={c.date} title={c.name} href={c.href || undefined} badge={c.badge} win={c.badge === L('Winner', '获奖') || c.name.startsWith('K-Dub')} desc={c.desc} />)}
-          {kaggle[lang].map((a) => <Entry when={a.when} title={a.title} href={a.href} role={a.role} sub={a.sub} badge={a.badge} bullets={a.bullets} links={a.links} />)}
-        </div>
-        <div class="sec-h" style="margin-top:24px"><h3 class="sub-title" style="margin:0">{L('Security research', '安全研究')}</h3><a class="arrow-link" href={route(lang, '/security/')}>{L('Security page', '安全研究专页')} →</a></div>
-        <p class="sec-intro">{securityIntro[lang]}</p>
-        <div class="entries">
-          {security[lang].map((a) => <Entry when={a.when} title={a.title} href={a.href} role={a.role} sub={a.sub} bullets={a.bullets} links={a.links} />)}
-        </div>
-        <h3 class="sub-title">{L('Leadership & community', '领导力与社区')}</h3>
-        <div class="entries">
-          {leadership.map((e) => <Entry when={e.date} title={e.name} role={e.role} desc={e.text} />)}
+          {highlights.map((c) => <Entry when={c.when} title={c.title} href={c.href} badge={c.badge} win={c.win} desc={c.desc} />)}
         </div>
       </section>
 
       <section class="sec" id="projects">
-        <div class="sec-h"><h2>{L('Selected projects', '重点项目')}</h2><a class="arrow-link" href={route(lang, '/projects/')}>{L('All projects', '全部项目')} →</a></div>
+        <div class="sec-h"><h2>{L('Selected projects', '重点项目')}</h2><a class="arrow-link" href={route(lang, '/projects/')}>{L('All 16 projects', '全部 16 个项目')} →</a></div>
         <div class="entries">
-          {projects.filter((p) => !p.name.startsWith('Exodus')).map((p) => <Entry when={p.date} title={p.name} href={p.href} sub={p.desc} bullets={p.bullets} />)}
+          {projects.map((p) => <Entry when={p.date} title={p.name} href={p.href} sub={p.sub} desc={p.desc} />)}
         </div>
       </section>
 
       <section class="sec" id="open-source">
         <div class="sec-h"><h2>{L('Open-source contributions', '开源贡献')}</h2><a class="arrow-link" href={route(lang, '/open-source/')}>{L('Every pull request', '全部 PR')} →</a></div>
+        <p class="sec-intro">{L(`${merged} pull requests merged on GitHub, plus ${inMainTotal} applied to main by maintainers. Top 4 repositories below.`, `在 GitHub 上共合并 ${merged} 个 PR，另有 ${inMainTotal} 个由维护者整合进主分支。下方列出前 4 个核心仓库。`)}</p>
         <div class="repos">
           {ossRepos.map((r) => { const st = repoStats(r); const o = ossDesc[r] ?? { name: r, d: '', b: '' }; return (
             <a class="repo" href={`https://github.com/${r}/pulls?q=author%3AJelly-RayTian`}>
               <div class="repo-top"><b>{o.name}</b><small>{st.total} PRs</small></div>
               {o.d && <em>{o.d}</em>}
               <div class="bar" aria-hidden="true">{bar(r).map((x) => <span class={`k-${x.k}`} style={`width:${x.w}%`}></span>)}</div>
-              <small>{st.merged} {L('merged', '已合并')}{st.squashed + st.consolidated ? ` · ${st.squashed + st.consolidated} ${L('landed in main via the maintainer', '经维护者整合进 main')}` : ''} · {st.open} {L('open', '审核中')}</small>
+              <small>{st.merged} {L('merged', '已合并')}{st.squashed + st.consolidated ? ` · ${st.squashed + st.consolidated} ${L('in main via maintainer', '经维护者进入 main')}` : ''}{st.open ? ` · ${st.open} ${L('open', '审核中')}` : ''}</small>
               {o.b && <p>{o.b}</p>}
             </a>
           ); })}
@@ -197,11 +247,9 @@ const profile = [
       </section>
 
       <section class="sec" id="research">
-        <div class="sec-h"><h2>{L('Research & articles', '研究与文章')}</h2><a class="arrow-link" href={route(lang, '/systems/')}>{L('All research', '全部研究')} →</a></div>
+        <div class="sec-h"><h2>{L('Research & preprints', '研究与论文')}</h2><a class="arrow-link" href={route(lang, '/systems/')}>{L('All research', '全部研究')} →</a></div>
         <div class="entries">
-          {publications[lang].map((p) => <Entry when={p.when} title={p.title} href={p.href} role={p.role} sub={p.sub} desc={p.desc} links={p.links} />)}
-          {content.writing.map((w) => <Entry when={localMonth(w.date, lang)} title={w.title} href={w.url} role={w.venue} />)}
-          {research.map((r) => <Entry when={r.date} title={r.title} role={r.role} bullets={r.bullets} />)}
+          {publications[lang].map((p) => <Entry when={p.when} title={p.title} href={p.href} role={p.role} sub={p.sub} />)}
         </div>
       </section>
 

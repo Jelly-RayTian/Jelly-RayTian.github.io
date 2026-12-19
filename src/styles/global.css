@@ -103,7 +103,8 @@ main{min-height:60vh}
 main:focus{outline:none}
 
 /* ---------- header ---------- */
-.nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line)}
+.nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:saturate(1.4) blur(16px);-webkit-backdrop-filter:saturate(1.4) blur(16px);border-bottom:1px solid color-mix(in srgb,var(--line) 65%,transparent)}
+.nav::after{content:'';position:absolute;left:0;right:0;top:100%;height:26px;pointer-events:none;background:linear-gradient(to bottom, color-mix(in srgb,var(--bg) 92%,transparent), transparent)}
 .nav .wrap{display:flex;align-items:center;height:var(--nav);gap:28px}
 .mark{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
 .mark i{display:grid;place-items:center;width:32px;height:32px;border-radius:9px;background:var(--ink);color:var(--bg);font:italic 19px/1 var(--display)}
