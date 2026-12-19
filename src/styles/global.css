@@ -88,8 +88,8 @@
 :root[data-theme=dark] .chips li{background:rgba(148,184,235,.08);border-color:rgba(203,219,245,.15)}
 :root[data-theme=dark] footer{background:rgba(28,36,50,.82);border-top-color:rgba(203,219,245,.12)}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav) + 16px)}
-body{background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav) + 16px);overflow-x:clip}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
 a{color:inherit}
 img{max-width:100%}
 code{font:.88em var(--mono);background:color-mix(in srgb,var(--ink) 7%,transparent);padding:1px 6px;border-radius:5px}

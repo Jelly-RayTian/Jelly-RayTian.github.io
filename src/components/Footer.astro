@@ -8,7 +8,6 @@ const zh = lang === 'zh';
   <div class="wrap">
     <div>
       <p class="f-name">Ray Tian</p>
-      <p>{zh ? '滑铁卢大学数学荣誉学士（Co-op）大一学生。开源贡献均附有 PR、维护者评论或提交链接。' : 'First-year Honours Mathematics (Co-op) student at the University of Waterloo. Open-source work links to its PRs, maintainer comments and commits.'}</p>
     </div>
     <nav aria-label={zh ? '页脚' : 'Footer'}>
       {nav.map((n) => <a href={route(lang, n.path)}>{t(lang, n.key)}</a>)}
