@@ -243,9 +243,9 @@ const profile = [
       </section>
 
       <section class="sec" id="research">
-        <div class="sec-h"><h2>{L('Research & preprints', '研究与论文')}</h2><a class="arrow-link" href={route(lang, '/systems/')}>{L('All research', '全部研究')} →</a></div>
+        <div class="sec-h"><h2>{L('Research & papers', '研究与论文')}</h2><a class="arrow-link" href={route(lang, '/systems/')}>{L('All research', '全部研究')} →</a></div>
         <div class="entries">
-          {publications[lang].map((p) => <Entry when={p.when} title={p.title} href={p.href} role={p.role} sub={p.sub} />)}
+          {publications[lang].map((p) => <Entry when={p.when} title={p.title} href={p.href} role={p.role} sub={p.sub} links={p.links} />)}
         </div>
       </section>
 

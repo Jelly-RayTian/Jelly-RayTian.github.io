@@ -7,7 +7,7 @@ export const pages: Record<Lang, Record<string, { k: string; h: string; p: strin
     experience: { k: 'Experience', h: 'Work, competitions, security research, leadership and volunteering', p: 'A software development internship and an incoming analyst role, hackathons and Kaggle, responsible disclosure, research and presentations, and the groups I started or ran.' },
     projects: { k: 'Projects', h: 'Software I have built', p: 'Independent projects and course concepts. Each page says what I built, how I checked it and where it stands.' },
     openSource: { k: 'Open source', h: 'Pull requests to other people\'s projects', p: 'Every pull request I have sent to other people\'s projects, checked against GitHub and each project\'s main history.' },
-    systems: { k: 'Research', h: 'Preprints, articles and systems write-ups', p: 'Zenodo preprints and technical report, published articles, and hands-on notes on game formats, Android flashing, and iOS.' },
+    systems: { k: 'Research', h: 'Papers, articles and systems write-ups', p: 'Zenodo papers and technical report, published articles, and hands-on notes on game formats, Android flashing, and iOS.' },
     security: { k: 'Security', h: 'Security research & responsible disclosure', p: 'Published vulnerability advisories reported to open-source maintainers, along with related security and reverse-engineering write-ups.' },
   },
   zh: {
@@ -15,7 +15,7 @@ export const pages: Record<Lang, Record<string, { k: string; h: string; p: strin
     experience: { k: '经历', h: '工作、竞赛、安全研究、领导力与志愿服务', p: '软件开发实习与即将入职的分析师岗位、黑客松与 Kaggle 竞赛、安全漏洞披露、研究展示，以及我发起和组织的学生社团与志愿项目。' },
     projects: { k: '项目', h: '我做过的软件', p: '独立开发的软件工具、黑客松作品和课程项目，每页都会写清做了什么、怎么验证、目前进展到哪。' },
     openSource: { k: '开源', h: '外部开源项目贡献', p: '提交给外部开源项目的全部 Pull Request，状态均与 GitHub 仓库及主分支记录同步。' },
-    systems: { k: '研究', h: '预印本、技术文章与系统探索笔记', p: '发表在 Zenodo 的预印本与技术报告、技术博客文章，以及拆解游戏文件、Android 刷机和 iOS 系统的实践笔记。' },
+    systems: { k: '研究', h: '论文、技术文章与系统探索笔记', p: '发表在 Zenodo 的论文与技术报告、技术博客文章，以及拆解游戏文件、Android 刷机和 iOS 系统的实践笔记。' },
     security: { k: '安全研究', h: '安全研究与负责任漏洞披露', p: '向开源项目维护者报告并已公开发布的安全公告，以及相关的逆向分析与安全研究记录。' },
   },
 };

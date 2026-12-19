@@ -81,6 +81,7 @@ const ldJson = JSON.stringify(ld).replace(/</g, '\\u003c');
         d.classList.add('js');
         var th = null; try { th = localStorage.getItem('theme'); } catch (e) {}
         d.dataset.theme = th === 'dark' ? 'dark' : 'light';
+        if (!location.hash && 'scrollRestoration' in history) { history.scrollRestoration = 'manual'; scrollTo(0, 0); }
       })();
     </script>
   </head>
