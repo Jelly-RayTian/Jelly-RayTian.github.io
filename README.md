@@ -79,7 +79,7 @@ Outside of math and code, I play **table tennis**, **Go (Weiqi)**, and **piano**
     </td>
     <td width="50%" valign="top">
       <strong>🏆 Hackathons, Kaggle &amp; Security</strong><br />
-      <strong>K-Dub Hacks 2026</strong> (1st · 2nd · 3rd) · <strong>CIVIC Hack 2026</strong> Winner (<a href="https://devpost.com/software/exodus-czjiq5">Exodus</a>) · <strong>Kaggle Santa 2026</strong> Top 10.2% · <a href="https://github.com/py-pdf/pypdf/security/advisories/GHSA-rv89-cpj4-746j">pypdf GHSA-rv89-cpj4-746j</a>.
+      <strong>K-Dub Hacks 2026</strong> (1st · 2nd · 3rd) · <strong>CIVIC Hack 2026</strong> Winner (<a href="https://devpost.com/software/exodus-czjiq5">Exodus</a>) · <strong>Kaggle Santa 2026</strong> Peak Top 5.7% · <a href="https://github.com/py-pdf/pypdf/security/advisories/GHSA-rv89-cpj4-746j">pypdf GHSA-rv89-cpj4-746j</a>.
     </td>
   </tr>
 </table>
@@ -97,7 +97,7 @@ Outside of math and code, I play **table tennis**, **Go (Weiqi)**, and **piano**
 
 目前在 **滑铁卢大学（University of Waterloo）** 读数学荣誉学士（Co-op），关注软件工程、数据分析和量化问题求解。平时喜欢把具体痛点做成能用的工具——不管是帮同学整合课程 DDL 的插件、复现并修掉开源项目里的 bug，还是折腾数论形式化证明和底层系统。代码之外，打**乒乓球**、下**围棋**、弹**钢琴**，爱玩 **osu!mania**，也在 Bilibili 持续运营自媒体账号（300 万+ 播放）。
 
-- **黑客松 & 竞赛**：K-Dub Hacks 2026 三赛道获奖（第一 [Stasis](https://github.com/ItsMyHack/Stasis) · 第二 [DataNexus](https://github.com/ItsMyHack/DataNexus) · 第三 [CivicVerse](https://github.com/ItsMyHack/CivicVerse)）· CIVIC Hack 2026 获奖（[Exodus](https://devpost.com/software/exodus-czjiq5)）· Kaggle Santa 2026 **前 10.2%** · Euclid 数学竞赛 **83 / 100**
+- **黑客松 & 竞赛**：K-Dub Hacks 2026 三赛道获奖（第一 [Stasis](https://github.com/ItsMyHack/Stasis) · 第二 [DataNexus](https://github.com/ItsMyHack/DataNexus) · 第三 [CivicVerse](https://github.com/ItsMyHack/CivicVerse)）· CIVIC Hack 2026 获奖（[Exodus](https://devpost.com/software/exodus-czjiq5)）· Kaggle Santa 2026 **最高前 5.7%** · Euclid 数学竞赛 **83 / 100**
 - **研究 & 安全**：3 篇 Zenodo 预印本（AI 记忆迁移 & Lean 4 数论形式化）+ Madeira 技术报告 · [`py-pdf/pypdf` GHSA-rv89-cpj4-746j](https://github.com/py-pdf/pypdf/security/advisories/GHSA-rv89-cpj4-746j) 安全公告署名
 - **代表项目**：[WatDesk](https://github.com/Jelly-RayTian/WatDesk) · [ctxport](https://github.com/Memoryport/ctxport) · [QuantLab](https://jelly-raytian.github.io/zh/projects/quantlab/) · [MathLab](https://jelly-raytian.github.io/zh/projects/mathlab/) · [WechatSignals](https://github.com/Jelly-RayTian/WechatSignals)
 - **经历**：Power Swytch 兼职分析师（即将入职）· 上海鑫磊信息技术有限公司软件开发实习生（2026 暑期）
