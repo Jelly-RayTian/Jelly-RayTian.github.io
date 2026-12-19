@@ -20,13 +20,40 @@ English · [简体中文](#-中文简介)
 
 ---
 
-<a href="https://jelly-raytian.github.io/open-source/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/main/assets/overview-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/main/assets/overview-light.svg" />
-    <img src="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/main/assets/overview-light.svg" alt="Ray Tian open-source, milestones and languages" width="100%" />
-  </picture>
-</a>
+<p align="center">
+  <a href="https://jelly-raytian.github.io/open-source/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/main/assets/card-oss-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/main/assets/card-oss-light.svg" />
+      <img src="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/main/assets/card-oss-light.svg" alt="Open Source: 114 merged PRs" width="32%" />
+    </picture>
+  </a>
+  <a href="https://jelly-raytian.github.io/experience/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/main/assets/card-milestones-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/main/assets/card-milestones-light.svg" />
+      <img src="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/main/assets/card-milestones-light.svg" alt="Milestones and Awards" width="32%" />
+    </picture>
+  </a>
+  <a href="https://github.com/Jelly-RayTian?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/main/assets/card-langs-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/main/assets/card-langs-light.svg" />
+      <img src="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/main/assets/card-langs-light.svg" alt="Languages and Repositories" width="32%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <sub>
+    <strong>Inspect PRs directly:</strong>
+    <a href="https://github.com/PDFCraftTool/pdfcraft/pulls?q=author%3AJelly-RayTian">PDFCraft (39)</a> ·
+    <a href="https://github.com/willfaust/Madeira/pulls?q=author%3AJelly-RayTian">Madeira</a> ·
+    <a href="https://github.com/Leviidev/Henge/pulls?q=author%3AJelly-RayTian">Henge</a> ·
+    <a href="https://github.com/DaKheera47/job-ops/pulls?q=author%3AJelly-RayTian">job-ops</a> ·
+    <a href="https://jelly-raytian.github.io/open-source/">Interactive PR Wall →</a>
+  </sub>
+</p>
 
 ### About Me
 
