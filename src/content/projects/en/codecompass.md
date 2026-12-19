@@ -9,6 +9,7 @@ featured: false
 stack: "Rust · Tauri · React · SQLite"
 period: "Jun – Jul 2026"
 status: "7 tagged releases, v0.1.1 to v1.0.2."
+image: "/assets/codecompass-graph.jpg"
 links: [{"label": "Source", "url": "https://github.com/Jelly-RayTian/CodeCompass"}, {"label": "Releases", "url": "https://github.com/Jelly-RayTian/CodeCompass/releases"}]
 ---
 

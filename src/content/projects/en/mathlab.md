@@ -9,6 +9,7 @@ featured: true
 stack: "TypeScript · React · SQLite · Lean 4"
 period: "Dec 2026"
 status: "Public source code on GitHub."
+image: "/assets/mathlab-en.jpg"
 links: [{"label": "Source and setup", "url": "https://github.com/Math-Eray/mathlab-studio"}, {"label": "Muse discovery and research recovery", "url": "https://github.com/Math-Eray/mathlab-studio/pull/13"}]
 ---
 

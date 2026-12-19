@@ -14,8 +14,21 @@ export async function getStaticPaths() {
 const { entry, lang } = Astro.props;
 const d = entry.data;
 const { Content } = await render(entry);
+const repo = d.links.find((l: { url: string }) => /^https:\/\/github\.com\/[^/]+\/[^/]+\/?$/.test(l.url))?.url;
+const projectLd = {
+  '@type': repo ? 'SoftwareSourceCode' : 'CreativeWork',
+  name: d.title,
+  description: d.summary,
+  url: new URL(route(lang, `/projects/${d.pageSlug}/`), Astro.site!).href,
+  ...(d.image ? { image: new URL(d.image, Astro.site!).href } : {}),
+  ...(repo ? { codeRepository: repo } : {}),
+  ...(d.stack ? { keywords: d.stack.split(/\s*·\s*/).join(', ') } : {}),
+  ...(d.award ? { award: d.award.label } : {}),
+  // Hackathon projects are team work: list me as a contributor, not the sole creator.
+  [d.kind === 'hackathon' ? 'contributor' : 'creator']: { '@id': new URL('/#person', Astro.site!).href },
+};
 ---
-<BaseLayout lang={lang} path={`/projects/${d.pageSlug}/`} title={d.title} description={d.summary} ogImage={d.image ?? '/assets/watdesk.jpg'} type="article">
+<BaseLayout lang={lang} path={`/projects/${d.pageSlug}/`} title={d.title} description={d.summary} ogImage={d.image ?? '/assets/watdesk.jpg'} type="article" jsonLd={[projectLd]}>
   <div class="wrap narrow">
     <p class="crumb"><a href={route(lang, '/projects/')}>← {t(lang, 'backTo')} {t(lang, 'projects')}</a></p>
     <header class="detail-head">

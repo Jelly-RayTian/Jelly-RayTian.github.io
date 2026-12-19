@@ -9,6 +9,7 @@ featured: false
 stack: "Rust · TypeScript · local desktop app"
 period: "Jun – Jul 2026"
 status: "6 tagged releases, v1.0.0-rc.1 to v2.0.0."
+image: "/assets/chronicle-timeline.jpg"
 links: [{"label": "Source", "url": "https://github.com/Jelly-RayTian/Chronicle"}, {"label": "Releases", "url": "https://github.com/Jelly-RayTian/Chronicle/releases"}]
 ---
 

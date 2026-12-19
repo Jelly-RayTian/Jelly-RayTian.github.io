@@ -9,6 +9,7 @@ featured: false
 stack: "C · Vulkan · MoltenVK"
 period: "2026 年 10 月"
 status: "实验性"
+image: "/assets/madeira-experimental-scene.jpg"
 links: [{"label": "源码", "url": "https://github.com/Jelly-RayTian/Madeira-Experimental"}]
 ---
 

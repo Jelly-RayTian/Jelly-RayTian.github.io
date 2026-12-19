@@ -9,6 +9,7 @@ featured: false
 stack: "Rust · TypeScript · 本地桌面应用"
 period: "2026 年 6–7 月"
 status: "6 个正式发布版，v1.0.0-rc.1 至 v2.0.0。"
+image: "/assets/chronicle-timeline.jpg"
 links: [{"label": "源码", "url": "https://github.com/Jelly-RayTian/Chronicle"}, {"label": "发布版", "url": "https://github.com/Jelly-RayTian/Chronicle/releases"}]
 ---
 

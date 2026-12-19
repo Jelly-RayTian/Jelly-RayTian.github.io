@@ -13,12 +13,42 @@ interface Props {
   ogImage?: string;
   type?: 'website' | 'article';
   noindex?: boolean;
+  /** Extra schema.org nodes for this page (the Person and WebSite nodes are always included). */
+  jsonLd?: Record<string, unknown>[];
 }
-const { lang, path, title, description, ogImage = '/assets/watdesk.jpg', type = 'website', noindex = false } = Astro.props;
+const { lang, path, title, description, ogImage = '/assets/watdesk.jpg', type = 'website', noindex = false, jsonLd = [] } = Astro.props;
 const site = Astro.site!;
 const canonical = new URL(route(lang, path), site).href;
 const fullTitle = path === '/' ? `${t(lang, 'siteTitle')} — ${title}` : `${title} · ${t(lang, 'siteTitle')}`;
 const og = new URL(ogImage, site).href;
+const home = new URL('/', site).href;
+const person = {
+  '@type': 'Person',
+  '@id': `${home}#person`,
+  name: 'Ray Tian',
+  url: home,
+  jobTitle: lang === 'zh' ? '数学荣誉学士（Co-op）本科生' : 'Honours Mathematics (Co-op) student',
+  affiliation: { '@type': 'CollegeOrUniversity', name: 'University of Waterloo', url: 'https://uwaterloo.ca/' },
+  alumniOf: { '@type': 'HighSchool', name: 'Shanghai Nanyang Model Private High School' },
+  sameAs: ['https://github.com/Jelly-RayTian', 'https://www.linkedin.com/in/ray-tian-604726444/'],
+  knowsAbout: ['Mathematics', 'Software engineering', 'TypeScript', 'Open-source software', 'Hackathons'],
+  award: [
+    'K-Dub Hacks 2026 — 1st place, Track 3 (Stasis)',
+    'K-Dub Hacks 2026 — 2nd place, Track 2 (DataNexus)',
+    'K-Dub Hacks 2026 — 3rd place, Track 4 (CivicVerse)',
+    'CIVIC Hack 2026 — Winner, Best storytelling and visualizations (Exodus)',
+  ],
+};
+const ld = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    person,
+    { '@type': 'WebSite', '@id': `${home}#website`, url: home, name: 'Ray Tian', inLanguage: htmlLang[lang], author: { '@id': `${home}#person` } },
+    { '@type': type === 'article' ? 'WebPage' : path === '/' ? 'ProfilePage' : 'WebPage', '@id': `${canonical}#page`, url: canonical, name: fullTitle, description, inLanguage: htmlLang[lang], isPartOf: { '@id': `${home}#website` }, ...(path === '/' || path === '/about/' ? { mainEntity: { '@id': `${home}#person` } } : {}) },
+    ...jsonLd,
+  ],
+};
+const ldJson = JSON.stringify(ld).replace(/</g, '\\u003c');
 ---
 <!doctype html>
 <html lang={htmlLang[lang]} data-theme="light" data-lang={lang}>
@@ -39,6 +69,7 @@ const og = new URL(ogImage, site).href;
     <meta property="og:locale" content={lang === 'zh' ? 'zh_CN' : 'en_CA'} />
     <meta name="twitter:card" content="summary_large_image" />
     {noindex && <meta name="robots" content="noindex" />}
+    <script type="application/ld+json" set:html={ldJson} />
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2316181d'/><text x='16' y='23' font-size='21' text-anchor='middle' fill='%23ffffff' font-family='Georgia,serif' font-style='italic'>R</text></svg>" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

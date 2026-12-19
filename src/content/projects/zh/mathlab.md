@@ -9,6 +9,7 @@ featured: true
 stack: "TypeScript · React · SQLite · Lean 4"
 period: "2026 年 12 月"
 status: "源码已在 GitHub 公开。"
+image: "/assets/mathlab-zh.jpg"
 links: [{"label": "源码与安装说明", "url": "https://github.com/Math-Eray/mathlab-studio"}, {"label": "Muse 选题和研究恢复", "url": "https://github.com/Math-Eray/mathlab-studio/pull/13"}]
 ---
 

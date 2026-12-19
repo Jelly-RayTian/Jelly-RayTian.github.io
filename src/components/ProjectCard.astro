@@ -9,7 +9,7 @@ const contain = Boolean(d.cover);
 const tags: string[] = (d.stack ?? '').split(/\s*·\s*/).filter(Boolean);
 ---
 <a class={small ? 'pcard sm' : 'pcard'} href={route(lang, `/projects/${d.pageSlug}/`)}>
-  {!small && (
+  {(img || !small) && (
     img ? (
       <div class={contain ? 'pcard-img contain' : 'pcard-img'}>
         {contain
