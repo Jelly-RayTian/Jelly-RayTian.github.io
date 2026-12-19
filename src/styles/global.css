@@ -150,7 +150,9 @@ main:focus{outline:none}
 .fine{font-size:13px;color:var(--muted)}
 
 /* ---------- hero (home) ---------- */
-.hero{padding:64px 0 28px}
+.hero{padding:64px 0 28px;position:relative;overflow-x:clip}
+.hero::before{content:'';position:absolute;inset:-40px -10% auto;height:360px;pointer-events:none;z-index:-1;background:radial-gradient(520px 240px at 18% 35%, color-mix(in srgb,var(--accent) 12%,transparent), transparent 70%),radial-gradient(460px 220px at 82% 28%, color-mix(in srgb,var(--ok) 9%,transparent), transparent 70%);filter:blur(24px);animation:aurora-drift 14s ease-in-out infinite alternate}
+@keyframes aurora-drift{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(24px,-12px,0) scale(1.05)}}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:48px;align-items:start}
 .hero h1{font:400 clamp(56px,8vw,96px)/.95 var(--display);letter-spacing:-.03em;margin:14px 0 18px}
 .hero .lede{font-size:clamp(17px,1.6vw,19px);line-height:1.6;color:var(--ink2);max-width:58ch}
@@ -530,28 +532,44 @@ html.theme-anim #theme svg{animation:icon-in .5s cubic-bezier(.3,1.4,.5,1)}
 .subnav .wrap{position:relative}
 .subnav .spy-ind{left:0;bottom:0;height:2px}
 .subnav.has-ind a.on{border-bottom-color:transparent}
-/* lively cards, chips, links & spotlight hover */
-.pcard,.repo,.honours>div,.contact-grid a,.profile,.stats>div,.cstats>div{position:relative;transition:border-color .2s ease,transform .24s cubic-bezier(.22,1,.36,1),box-shadow .24s ease,background-color .2s ease}
-.pcard::after,.repo::after,.honours>div::after,.contact-grid a::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .25s ease;background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%), color-mix(in srgb,var(--accent) 13%,transparent), transparent 70%)}
+/* lively cards, chips, entries, buttons & spotlight hover */
+.pcard,.repo,.honours>div,.contact-grid a,.profile,.stats>div,.cstats>div,.doc{position:relative;transition:border-color .22s ease,transform .28s cubic-bezier(.22,1,.36,1),box-shadow .28s ease,background-color .22s ease}
+.pcard::after,.repo::after,.honours>div::after,.contact-grid a::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .25s ease;background:radial-gradient(280px circle at var(--mx,50%) var(--my,50%), color-mix(in srgb,var(--accent) 18%,transparent), transparent 70%)}
 .pcard:hover::after,.repo:hover::after,.honours>div:hover::after,.contact-grid a:hover::after{opacity:1}
-.honours>div:hover{border-color:var(--line2);transform:translateY(-2px);box-shadow:var(--shadow)}
-.repo:hover{border-color:var(--line2);transform:translateY(-2px);box-shadow:var(--shadow)}
-.contact-grid a:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:var(--shadow)}
-.chips li,.tag{transition:transform .18s cubic-bezier(.22,1,.36,1),border-color .18s ease,background-color .18s ease}
-.chips li:hover,.tag:hover{transform:translateY(-1px);border-color:var(--line2)}
-.arrow-link{transition:color .15s,gap .2s cubic-bezier(.22,1,.36,1)}
-.arrow-link:hover{gap:9px}
-.pcard-img img{transition:transform .5s cubic-bezier(.22,1,.36,1)}
-.pcard:hover .pcard-img:not(.contain) img{transform:scale(1.035)}
-.pcard:hover .pcard-img.contain img{transform:translateY(-4px)}
+.pcard:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line2));transform:translateY(-4px);box-shadow:var(--shadow)}
+.honours>div:hover{border-color:color-mix(in srgb,var(--accent) 40%,var(--line2));transform:translateY(-3px);box-shadow:var(--shadow)}
+.repo:hover{border-color:color-mix(in srgb,var(--accent) 42%,var(--line2));transform:translateY(-3px);box-shadow:var(--shadow)}
+.contact-grid a:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:var(--shadow)}
+.profile:hover{border-color:var(--line2);transform:translateY(-2px)}
+.stats>div:hover,.cstats>div:hover{background:color-mix(in srgb,var(--accent) 6%,var(--card))}
+.stats>div b,.cstats>div b{transition:transform .28s cubic-bezier(.22,1,.36,1),color .2s ease;transform-origin:left center}
+.stats>div:hover b,.cstats>div:hover b{transform:scale(1.04);color:var(--accent)}
+.entry{transition:background-color .2s ease}
+.entry-head h3 a{transition:color .18s ease}
+.entry:hover .entry-when{color:var(--ink2);transition:color .2s ease}
+.btn{position:relative;overflow:hidden}
+.btn.primary::after{content:'';position:absolute;inset:0;transform:translateX(-110%) skewX(-18deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.32),transparent);transition:transform .55s cubic-bezier(.22,1,.36,1);pointer-events:none}
+.btn.primary:hover::after{transform:translateX(115%) skewX(-18deg)}
+.dot{animation:pulse-ring 2.6s ease-in-out infinite}
+@keyframes pulse-ring{0%,100%{box-shadow:0 0 0 3px color-mix(in srgb,var(--ok) 22%,transparent)}50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--ok) 8%,transparent)}}
+.tile{animation:tile-pop .38s cubic-bezier(.22,1,.36,1) both}
+@keyframes tile-pop{from{opacity:0;transform:scale(.72)}to{opacity:1;transform:scale(1)}}
+.chips li,.tag,.badge{transition:transform .2s cubic-bezier(.22,1,.36,1),border-color .2s ease,background-color .2s ease}
+.chips li:hover,.tag:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line2))}
+.badge:hover{transform:scale(1.04)}
+.arrow-link{transition:color .15s,gap .22s cubic-bezier(.22,1,.36,1)}
+.arrow-link:hover{gap:10px}
+.pcard-img img{transition:transform .55s cubic-bezier(.22,1,.36,1)}
+.pcard:hover .pcard-img:not(.contain) img{transform:scale(1.04)}
+.pcard:hover .pcard-img.contain img{transform:translateY(-5px)}
 .pcard-meta span:last-child{transition:transform .22s cubic-bezier(.22,1,.36,1),color .2s}
-.pcard:hover .pcard-meta span:last-child{transform:translateX(4px);color:var(--ink)}
+.pcard:hover .pcard-meta span:last-child{transform:translateX(5px);color:var(--accent)}
 .btn:active{transform:translateY(0) scale(.97)}
-.icon-btn{transition:border-color .15s,background-color .15s,transform .18s cubic-bezier(.22,1,.36,1)}
-.icon-btn:hover{transform:translateY(-1px)}
-.icon-btn:active{transform:scale(.96)}
-.repo:hover .bar span,.repo .bar span{transition:filter .2s}
-.repo:hover .bar span{filter:saturate(1.3)}
+.icon-btn{transition:border-color .15s,background-color .15s,transform .2s cubic-bezier(.22,1,.36,1)}
+.icon-btn:hover{transform:translateY(-1.5px)}
+.icon-btn:active{transform:scale(.95)}
+.repo:hover .bar span,.repo .bar span{transition:filter .2s,transform .25s ease}
+.repo:hover .bar span{filter:saturate(1.35)}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
   @view-transition{navigation:none}
