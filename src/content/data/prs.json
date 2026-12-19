@@ -18,12 +18,28 @@
    "summary": "fix(stream-transform): accept a sync handler which ignores the params argument"
   },
   {
+   "repo": "adaltas/node-csv",
+   "number": 590,
+   "url": "https://github.com/adaltas/node-csv/pull/590",
+   "title": "fix(csv-generate): report column function errors instead of crashing or hanging",
+   "status": "open",
+   "summary": "fix(csv-generate): report column function errors instead of crashing or hanging"
+  },
+  {
    "repo": "BerriAI/litellm",
    "number": 58248,
    "url": "https://github.com/BerriAI/litellm/pull/58248",
    "title": "fix(router): import redis lazily so Router() works without the proxy extras",
    "status": "merged",
    "summary": "fix(router): import redis lazily so Router() works without the proxy extras"
+  },
+  {
+   "repo": "cdgriffith/Box",
+   "number": 395,
+   "url": "https://github.com/cdgriffith/Box/pull/395",
+   "title": "Raise BoxError for empty or missing CSV input instead of IndexError/TypeError",
+   "status": "open",
+   "summary": "Raise BoxError for empty or missing CSV input instead of IndexError/TypeError"
   },
   {
    "repo": "DaKheera47/job-ops",
@@ -146,6 +162,14 @@
    "summary": "fix: sort RFCs on person profiles by RFC number"
   },
   {
+   "repo": "krisk/Fuse",
+   "number": 880,
+   "url": "https://github.com/krisk/Fuse/pull/880",
+   "title": "fix(search): allow standalone $path leaf in logical queries",
+   "status": "open",
+   "summary": "fix(search): allow standalone $path leaf in logical queries"
+  },
+  {
    "repo": "Leviidev/Henge",
    "number": 36,
    "url": "https://github.com/Leviidev/Henge/pull/36",
@@ -176,6 +200,14 @@
    "title": "fix(docker): start the nvidia image with drivers older than CUDA 12.9",
    "status": "open",
    "summary": "fix(docker): start the nvidia image with drivers older than CUDA 12.9"
+  },
+  {
+   "repo": "mholt/PapaParse",
+   "number": 1239,
+   "url": "https://github.com/mholt/PapaParse/pull/1239",
+   "title": "Fix StringStreamer prototype inheritance",
+   "status": "open",
+   "summary": "Fix StringStreamer prototype inheritance"
   },
   {
    "repo": "mozilla/multi-account-containers",
@@ -794,6 +826,14 @@
    "summary": "Fix reduceby with custom or vector initial values"
   },
   {
+   "repo": "r1chardj0n3s/parse",
+   "number": 324,
+   "url": "https://github.com/r1chardj0n3s/parse/pull/324",
+   "title": "Allow date-only input for the ts type",
+   "status": "open",
+   "summary": "Allow date-only input for the ts type"
+  },
+  {
    "repo": "rails/rails",
    "number": 60626,
    "url": "https://github.com/rails/rails/pull/60626",
@@ -848,6 +888,14 @@
    "title": "zip_values()/zip_dicts() yield common keys in first-dict order",
    "status": "open",
    "summary": "zip_values()/zip_dicts() yield common keys in first-dict order"
+  },
+  {
+   "repo": "Suor/funcy",
+   "number": 253,
+   "url": "https://github.com/Suor/funcy/pull/253",
+   "title": "join_with()/merge_with() return the input dict itself for a single dict",
+   "status": "open",
+   "summary": "join_with()/merge_with() return the input dict itself for a single dict"
   },
   {
    "repo": "svg/svgo",
