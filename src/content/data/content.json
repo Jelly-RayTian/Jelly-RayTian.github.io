@@ -518,6 +518,20 @@
       }
     },
     {
+      "id": "music-theory",
+      "section": "achievements",
+      "en": {
+        "title": "Advanced Music Theory",
+        "role": "Passed with Distinction",
+        "tags": "Music"
+      },
+      "zh": {
+        "title": "高级乐理",
+        "role": "优秀通过",
+        "tags": "音乐"
+      }
+    },
+    {
       "id": "study-model",
       "section": "achievements",
       "en": {
