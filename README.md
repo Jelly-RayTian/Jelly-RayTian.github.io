@@ -37,7 +37,7 @@ Outside of math and code, I play **table tennis**, **Go (Weiqi)**, and **piano**
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>🧩 <a href="https://github.com/Jelly-RayTian/WatDesk">WatDesk</a></strong> &nbsp;<img src="https://img.shields.io/github/stars/Jelly-RayTian/WatDesk?style=flat-square&label=%E2%98%85&color=f59e0b" alt="WatDesk stars" /><br />
+      <strong>🧩 <a href="https://github.com/Jelly-RayTian/WatDesk">WatDesk</a></strong><br />
       Local-first Edge extension unifying Waterloo LEARN, Crowdmark &amp; Odyssey deadlines with optional Google Calendar sync (live on Edge Add-ons).
     </td>
     <td width="50%" valign="top">
