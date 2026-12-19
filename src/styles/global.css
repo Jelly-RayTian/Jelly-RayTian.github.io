@@ -162,7 +162,7 @@ main:focus{outline:none}
 .repo p{font-size:14px;color:var(--ink2);line-height:1.5}
 .bar{display:flex;height:6px;border-radius:99px;overflow:hidden;background:var(--line)}
 .bar span{display:block;height:100%}
-.k-merged{background:var(--ok)} .k-main{background:var(--gold)} .k-open{background:var(--blue);opacity:.55}
+.k-merged{background:var(--ok)} .k-main{background:color-mix(in srgb,var(--ok) 42%,var(--card))} .k-open{background:var(--blue);opacity:.55}
 
 /* honours grid */
 .honours{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
@@ -302,7 +302,7 @@ main:focus{outline:none}
 .wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(26px,1fr));gap:5px}
 .tile{aspect-ratio:1;border-radius:5px;display:block;transition:transform .15s,box-shadow .15s}
 .tile:hover,.tile:focus-visible{outline:none;transform:scale(1.15);box-shadow:0 0 0 2px var(--card),0 0 0 3.5px var(--ink)}
-.t-merged{background:var(--ok)} .t-squashed{background:var(--gold)} .t-consolidated{background:var(--blue)}
+.t-merged{background:var(--ok)} .t-squashed,.t-consolidated{background:color-mix(in srgb,var(--ok) 42%,var(--card))}
 .t-open{background:var(--blue);opacity:.55} .t-draft,.t-retained,.t-closed_unverified{background:var(--line2)}
 .legend{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:20px;font-size:13.5px}
 .leg{display:flex;gap:9px;align-items:flex-start;max-width:280px}

@@ -186,7 +186,7 @@ const profile = [
               <div class="repo-top"><b>{o.name}</b><small>{st.total} PRs</small></div>
               {o.d && <em>{o.d}</em>}
               <div class="bar" aria-hidden="true">{bar(r).map((x) => <span class={`k-${x.k}`} style={`width:${x.w}%`}></span>)}</div>
-              <small>{st.merged} {L('merged', '已合并')}{st.squashed + st.consolidated ? ` · ${st.squashed + st.consolidated} ${L('in main via maintainer', '经维护者进入 main')}` : ''} · {st.open} {L('open', '审核中')}</small>
+              <small>{st.merged} {L('merged', '已合并')}{st.squashed + st.consolidated ? ` · ${st.squashed + st.consolidated} ${L('landed in main via the maintainer', '经维护者整合进 main')}` : ''} · {st.open} {L('open', '审核中')}</small>
               {o.b && <p>{o.b}</p>}
             </a>
           ); })}
