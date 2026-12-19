@@ -1,45 +1,47 @@
-<div align="center">
-
 <a href="https://jelly-raytian.github.io/">
-  <img src="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/main/assets/hero.svg" alt="Ray Tian — Honours Mathematics (Co-op) at the University of Waterloo" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/main/assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/main/assets/hero-light.svg" />
+    <img src="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/main/assets/hero-light.svg" alt="Ray Tian — Honours Mathematics (Co-op) at the University of Waterloo" width="100%" />
+  </picture>
 </a>
 
-<br />
+<div align="center">
 
-English · [简体中文](#-中文简介)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-jelly--raytian.github.io-1e293b?style=flat-square&logo=astro&logoColor=7cc4ff)](https://jelly-raytian.github.io/)
-[![中文主页](https://img.shields.io/badge/中文网站-/zh/-1e293b?style=flat-square)](https://jelly-raytian.github.io/zh/)
-[![Security](https://img.shields.io/badge/Security-GHSA%20Advisories-14532d?style=flat-square)](https://jelly-raytian.github.io/security/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-jelly--raytian.github.io-1d4ed8?style=flat-square)](https://jelly-raytian.github.io/)
+[![中文主页](https://img.shields.io/badge/中文网站-/zh/-475569?style=flat-square)](https://jelly-raytian.github.io/zh/)
+[![Security](https://img.shields.io/badge/Security-GHSA%20Advisories-0d7a52?style=flat-square)](https://jelly-raytian.github.io/security/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ray%20Tian-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ray-tian-604726444/)
 [![GitHub](https://img.shields.io/badge/GitHub-@Jelly--RayTian-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Jelly-RayTian)
 
+English · [简体中文](#-中文简介)
+
 </div>
 
 ---
 
-<div align="center">
-  <a href="https://jelly-raytian.github.io/open-source/">
-    <img src="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/main/assets/overview.svg" alt="Ray Tian open-source, milestones and languages" width="100%" />
-  </a>
-</div>
-
----
+<a href="https://jelly-raytian.github.io/open-source/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/main/assets/overview-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/main/assets/overview-light.svg" />
+    <img src="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/main/assets/overview-light.svg" alt="Ray Tian open-source, milestones and languages" width="100%" />
+  </picture>
+</a>
 
 ### About Me
 
-I'm a first-year Honours Mathematics (Co-op) student at the **University of Waterloo**, focused on software engineering, data analysis, and quantitative problem solving. I like turning everyday friction into working software—building tools for classmates, tracking down bugs in open-source projects, and exploring math and systems under the hood.
+I'm a first-year Honours Mathematics (Co-op) student at the **University of Waterloo**, focused on software engineering, data analysis, and quantitative problem solving. I enjoy turning everyday friction into working tools—building extensions for classmates, tracking down bugs in open-source projects, and exploring math and systems under the hood.
 
 Outside of math and code, I play **table tennis**, **Go (Weiqi)**, and **piano**, play **osu!mania**, and run a Bilibili channel (3M+ plays).
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>🧩 <a href="https://github.com/Jelly-RayTian/WatDesk">WatDesk</a></strong> &nbsp;<img src="https://img.shields.io/github/stars/Jelly-RayTian/WatDesk?style=flat-square&label=%E2%98%85&color=fbbf24" alt="WatDesk stars" /><br />
+      <strong>🧩 <a href="https://github.com/Jelly-RayTian/WatDesk">WatDesk</a></strong> &nbsp;<img src="https://img.shields.io/github/stars/Jelly-RayTian/WatDesk?style=flat-square&label=%E2%98%85&color=f59e0b" alt="WatDesk stars" /><br />
       Local-first Edge extension unifying Waterloo LEARN, Crowdmark &amp; Odyssey deadlines with optional Google Calendar sync (live on Edge Add-ons).
     </td>
     <td width="50%" valign="top">
-      <strong>🧠 <a href="https://github.com/Memoryport/ctxport">ctxport</a></strong> &nbsp;<img src="https://img.shields.io/github/stars/Memoryport/ctxport?style=flat-square&label=%E2%98%85&color=fbbf24" alt="ctxport stars" /><br />
+      <strong>🧠 <a href="https://github.com/Memoryport/ctxport">ctxport</a></strong><br />
       Local-first Python CLI &amp; MCP server for migrating conversation history and coverage-checked structured memory across AI assistants.
     </td>
   </tr>
@@ -56,7 +58,7 @@ Outside of math and code, I play **table tennis**, **Go (Weiqi)**, and **piano**
 </table>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,py,c,cpp,swift,rust,astro,vite,git,github,githubactions,sqlite,linux&perline=15" height="34" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,py,c,cpp,swift,rust,astro,vite,git,github,githubactions,sqlite,linux&perline=15" height="32" alt="Tech Stack" />
 </p>
 
 - **Experience**: Incoming Part-time Analyst at **Power Swytch** · Software Development Intern at **Shinsoft Information Co., Ltd** (Summer 2026)
