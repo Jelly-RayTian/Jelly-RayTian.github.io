@@ -1,14 +1,16 @@
 <div align="center">
 
-# Hi, I'm Ray Tian
+<a href="https://jelly-raytian.github.io/">
+  <img src="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/main/assets/hero.svg" alt="Ray Tian — Honours Mathematics (Co-op) at the University of Waterloo" width="100%" />
+</a>
 
-**Honours Mathematics (Co-op) at the University of Waterloo**  
-Building practical software · Contributing to open source · Exploring data, math & systems
+<br />
 
-English | [简体中文](./README.zh-CN.md)
+English · [简体中文](#-中文简介)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-jelly--raytian.github.io-111827?style=flat-square)](https://jelly-raytian.github.io/)
-[![中文主页](https://img.shields.io/badge/中文版-/zh/-374151?style=flat-square)](https://jelly-raytian.github.io/zh/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-jelly--raytian.github.io-1e293b?style=flat-square&logo=astro&logoColor=7cc4ff)](https://jelly-raytian.github.io/)
+[![中文主页](https://img.shields.io/badge/中文网站-/zh/-1e293b?style=flat-square)](https://jelly-raytian.github.io/zh/)
+[![Security](https://img.shields.io/badge/Security-GHSA%20Advisories-14532d?style=flat-square)](https://jelly-raytian.github.io/security/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ray%20Tian-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ray-tian-604726444/)
 [![GitHub](https://img.shields.io/badge/GitHub-@Jelly--RayTian-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Jelly-RayTian)
 
@@ -16,56 +18,67 @@ English | [简体中文](./README.zh-CN.md)
 
 ---
 
-## About Me
-
-I'm a first-year Honours Mathematics (Co-op) student at the **University of Waterloo**, focused on software engineering, data analysis, and quantitative problem solving. I enjoy turning everyday friction into working tools—whether that's building a browser extension for classmates, reproducing and fixing bugs in open-source repositories, or digging into how systems work under the hood.
-
-Outside of math and code, I play **table tennis**, **Go (Weiqi)**, and **piano**, play rhythm games (**osu!mania**), and run a Bilibili channel (3M+ total plays).
-
----
-
-## Highlights
-
-- **Hackathons (Nov 2026)**
-  - **K-Dub Hacks 2026** (48h, Waterloo, 41 projects) — **1st** in Track 3 ([Stasis](https://github.com/ItsMyHack/Stasis)), **2nd** in Track 2 ([DataNexus](https://github.com/ItsMyHack/DataNexus)), **3rd** in Track 4 ([CivicVerse](https://github.com/ItsMyHack/CivicVerse))
-  - **CIVIC Hack 2026** (Future Cities Institute, UW) — **Winner, Best Storytelling & Visualizations** ([Exodus](https://devpost.com/software/exodus-czjiq5))
-- **Competitions**
-  - **Kaggle · Santa 2026** — Team captain (`Waterloo Hackers`), **Top 10.2%** (672 / 6,611 teams)
-  - **Euclid Mathematics Contest 2025** — **83 / 100**
-- **Research & Security**
-  - **Preprints (Zenodo)** — [AI Assistant Memory Migration](https://doi.org/10.5281/zenodo.25234089) · [OEIS A340896 Proof & Lean 4 Formalization](https://doi.org/10.5281/zenodo.24671123) · [OEIS A245212 Reduction Identity & Lean 4 Formalization](https://doi.org/10.5281/zenodo.24670719)
-  - **Technical Report (Zenodo)** — [When Startup Failures Look the Same](https://doi.org/10.5281/zenodo.24096966) (Madeira diagnostics)
-  - **Security Disclosure** — Credited reporter on [`py-pdf/pypdf` GHSA-rv89-cpj4-746j](https://github.com/py-pdf/pypdf/security/advisories/GHSA-rv89-cpj4-746j)
-- **Open Source** — Maintainer-verified pull requests across **PDFCraft**, **Madeira**, **Henge**, **job-ops**, **Sherlock**, and more ([full PR wall →](https://jelly-raytian.github.io/open-source/))
+<div align="center">
+  <a href="https://jelly-raytian.github.io/open-source/">
+    <img src="https://raw.githubusercontent.com/Jelly-RayTian/Jelly-RayTian/main/assets/overview.svg" alt="Ray Tian open-source, milestones and languages" width="100%" />
+  </a>
+</div>
 
 ---
 
-## Selected Projects
+### About Me
 
-| Project | What it does |
-| :--- | :--- |
-| **[WatDesk](https://github.com/Jelly-RayTian/WatDesk)** | Local-first Edge extension unifying Waterloo LEARN, Crowdmark & Odyssey deadlines with optional Google Calendar sync (TypeScript, React · live on Edge Add-ons) |
-| **[ctxport](https://github.com/Memoryport/ctxport)** | Local-first Python tool & MCP server for migrating conversation history and structured memory across AI assistants |
-| **[QuantLab](https://jelly-raytian.github.io/projects/quantlab/)** | Quantitative research and strategy experimentation workspace |
-| **[MathLab](https://jelly-raytian.github.io/projects/mathlab/)** | Interactive mathematics visualization and exploration app |
-| **[WechatSignals](https://github.com/Jelly-RayTian/WechatSignals)** | Privacy-first macOS tool for analysing one-to-one chats locally (TypeScript, Swift) |
+I'm a first-year Honours Mathematics (Co-op) student at the **University of Waterloo**, focused on software engineering, data analysis, and quantitative problem solving. I like turning everyday friction into working software—building tools for classmates, tracking down bugs in open-source projects, and exploring math and systems under the hood.
 
-More projects, write-ups, and demos on **[jelly-raytian.github.io](https://jelly-raytian.github.io/)**.
+Outside of math and code, I play **table tennis**, **Go (Weiqi)**, and **piano**, play **osu!mania**, and run a Bilibili channel (3M+ plays).
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>🧩 <a href="https://github.com/Jelly-RayTian/WatDesk">WatDesk</a></strong> &nbsp;<img src="https://img.shields.io/github/stars/Jelly-RayTian/WatDesk?style=flat-square&label=%E2%98%85&color=fbbf24" alt="WatDesk stars" /><br />
+      Local-first Edge extension unifying Waterloo LEARN, Crowdmark &amp; Odyssey deadlines with optional Google Calendar sync (live on Edge Add-ons).
+    </td>
+    <td width="50%" valign="top">
+      <strong>🧠 <a href="https://github.com/Memoryport/ctxport">ctxport</a></strong> &nbsp;<img src="https://img.shields.io/github/stars/Memoryport/ctxport?style=flat-square&label=%E2%98%85&color=fbbf24" alt="ctxport stars" /><br />
+      Local-first Python CLI &amp; MCP server for migrating conversation history and coverage-checked structured memory across AI assistants.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>📐 Research &amp; Formal Verification</strong><br />
+      Zenodo preprints with Lean 4 formalizations (<a href="https://doi.org/10.5281/zenodo.24671123">OEIS A340896</a>, <a href="https://doi.org/10.5281/zenodo.24670719">OEIS A245212</a>), <a href="https://doi.org/10.5281/zenodo.25234089">AI Memory Migration</a>, and <a href="https://doi.org/10.5281/zenodo.24096966">Madeira Diagnostics</a>.
+    </td>
+    <td width="50%" valign="top">
+      <strong>🏆 Hackathons, Kaggle &amp; Security</strong><br />
+      <strong>K-Dub Hacks 2026</strong> (1st · 2nd · 3rd) · <strong>CIVIC Hack 2026</strong> Winner (<a href="https://devpost.com/software/exodus-czjiq5">Exodus</a>) · <strong>Kaggle Santa 2026</strong> Top 10.2% · <a href="https://github.com/py-pdf/pypdf/security/advisories/GHSA-rv89-cpj4-746j">pypdf GHSA-rv89-cpj4-746j</a>.
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,py,c,cpp,swift,rust,astro,vite,git,github,githubactions,sqlite,linux&perline=15" height="34" alt="Tech Stack" />
+</p>
+
+- **Experience**: Incoming Part-time Analyst at **Power Swytch** · Software Development Intern at **Shinsoft Information Co., Ltd** (Summer 2026)
+- **Education**: **University of Waterloo**, Honours Bachelor of Mathematics, Co-op (first Co-op term May–Aug 2027)
 
 ---
 
-## Experience & Education
+### 🇨🇳 中文简介
 
-- **Power Swytch** — Incoming Part-time Analyst (quantitative power trading, remote)
-- **Shinsoft Information Co., Ltd** — Software Development Intern (Shanghai, Jun–Aug 2026)
-- **University of Waterloo** — Honours Bachelor of Mathematics, Co-op (Sep 2026 – Present · first co-op term May–Aug 2027)
+目前在 **滑铁卢大学（University of Waterloo）** 读数学荣誉学士（Co-op），关注软件工程、数据分析和量化问题求解。平时喜欢把具体痛点做成能用的工具——不管是帮同学整合课程 DDL 的插件、复现并修掉开源项目里的 bug，还是折腾数论形式化证明和底层系统。代码之外，打**乒乓球**、下**围棋**、弹**钢琴**，爱玩 **osu!mania**，也在 Bilibili 持续运营自媒体账号（300 万+ 播放）。
+
+- **黑客松 & 竞赛**：K-Dub Hacks 2026 三赛道获奖（第一 [Stasis](https://github.com/ItsMyHack/Stasis) · 第二 [DataNexus](https://github.com/ItsMyHack/DataNexus) · 第三 [CivicVerse](https://github.com/ItsMyHack/CivicVerse)）· CIVIC Hack 2026 获奖（[Exodus](https://devpost.com/software/exodus-czjiq5)）· Kaggle Santa 2026 **前 10.2%** · Euclid 数学竞赛 **83 / 100**
+- **研究 & 安全**：3 篇 Zenodo 预印本（AI 记忆迁移 & Lean 4 数论形式化）+ Madeira 技术报告 · [`py-pdf/pypdf` GHSA-rv89-cpj4-746j](https://github.com/py-pdf/pypdf/security/advisories/GHSA-rv89-cpj4-746j) 安全公告署名
+- **代表项目**：[WatDesk](https://github.com/Jelly-RayTian/WatDesk) · [ctxport](https://github.com/Memoryport/ctxport) · [QuantLab](https://jelly-raytian.github.io/zh/projects/quantlab/) · [MathLab](https://jelly-raytian.github.io/zh/projects/mathlab/) · [WechatSignals](https://github.com/Jelly-RayTian/WechatSignals)
+- **经历**：Power Swytch 兼职分析师（即将入职）· 上海鑫磊信息技术有限公司软件开发实习生（2026 暑期）
+
+完整作品集、开源 PR 墙与文章见：**[jelly-raytian.github.io/zh/](https://jelly-raytian.github.io/zh/)**
 
 ---
 
 <details>
-<summary><strong>About this site repository (Astro 5 + TypeScript)</strong></summary>
-
-This repository also builds and deploys **[jelly-raytian.github.io](https://jelly-raytian.github.io/)** (English at `/`, Chinese at `/zh/`) via GitHub Actions and GitHub Pages.
+<summary><strong>Site Build &amp; Local Development (Astro 5 + TypeScript)</strong></summary>
 
 ```bash
 npm install
