@@ -150,9 +150,10 @@ main:focus{outline:none}
 .fine{font-size:13px;color:var(--muted)}
 
 /* ---------- hero (home) ---------- */
-.hero{padding:64px 0 28px;position:relative;overflow-x:clip}
-.hero::before{content:'';position:absolute;inset:-40px -10% auto;height:360px;pointer-events:none;z-index:-1;background:radial-gradient(520px 240px at 18% 35%, color-mix(in srgb,var(--accent) 12%,transparent), transparent 70%),radial-gradient(460px 220px at 82% 28%, color-mix(in srgb,var(--ok) 9%,transparent), transparent 70%);filter:blur(24px);animation:aurora-drift 14s ease-in-out infinite alternate}
-@keyframes aurora-drift{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(24px,-12px,0) scale(1.05)}}
+.hero{padding:64px 0 28px;position:relative}
+.hero::before{content:'';position:absolute;top:-64px;left:0;right:0;height:460px;pointer-events:none;z-index:-1;background:radial-gradient(600px 260px at 20% 28%, color-mix(in srgb,var(--accent) 6%,transparent), transparent 68%),radial-gradient(520px 240px at 80% 24%, color-mix(in srgb,var(--ok) 4.5%,transparent), transparent 68%);animation:aurora-drift 16s ease-in-out infinite alternate}
+:root[data-theme=dark] .hero::before{background:radial-gradient(640px 280px at 20% 28%, rgba(96,165,250,.14), transparent 68%),radial-gradient(540px 260px at 80% 24%, rgba(52,211,153,.09), transparent 68%)}
+@keyframes aurora-drift{0%{transform:translate3d(0,0,0)}100%{transform:translate3d(16px,-8px,0)}}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:48px;align-items:start}
 .hero h1{font:400 clamp(56px,8vw,96px)/.95 var(--display);letter-spacing:-.03em;margin:14px 0 18px}
 .hero .lede{font-size:clamp(17px,1.6vw,19px);line-height:1.6;color:var(--ink2);max-width:58ch}
