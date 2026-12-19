@@ -31,9 +31,9 @@ const profile = [
 
 const facts = [
   { v: '83/100', l: L('Euclid Mathematics Contest 2025', 'Euclid 数学竞赛 2025') },
-  { v: '297', l: L('automated tests passing in WatDesk v1.11.0', 'WatDesk v1.11.0 自动化测试通过') },
-  { v: String(merged), l: L(`merged pull requests across ${mergedRepos} repositories`, `个已合并 PR，覆盖 ${mergedRepos} 个外部仓库`) },
-  { v: '4', l: L('hackathon prizes in Nov 2026 (K-Dub & CIVIC)', '项黑客松获奖（K-Dub 三赛道 & CIVIC）') },
+  { v: '297', l: L('automated tests in WatDesk v1.11.0', 'WatDesk v1.11.0 自动化测试通过') },
+  { v: String(merged), l: L('merged pull requests', '个已合并 PR') },
+  { v: '4', l: L('hackathon prizes', '项黑客松获奖') },
 ];
 
 const featured = [
@@ -46,8 +46,6 @@ const featured = [
       '面向滑铁卢学生的本地优先 Edge 扩展，聚合 LEARN、Crowdmark 与 Odyssey 截止日期并支持 Google 日历同步，通过 297 项自动化测试。'
     ),
     href: route(lang, '/projects/watdesk/'),
-    imgL: '/assets/watdesk.jpg',
-    imgD: '/assets/watdesk-dark.jpg',
   },
   {
     title: 'ctxport',
@@ -58,8 +56,6 @@ const featured = [
       '本地优先的 Python 工具与 MCP 服务，用于在不同 AI 助手之间迁移历史对话与经过覆盖率检查的结构化记忆。'
     ),
     href: route(lang, '/projects/ctxport/'),
-    imgL: zh ? '/assets/ctxport-app.jpg' : '/assets/ctxport-app-en.jpg',
-    imgD: zh ? '/assets/ctxport-app-dark.jpg' : '/assets/ctxport-app-en-dark.jpg',
   },
   {
     title: 'Exodus (Clear Council)',
@@ -70,7 +66,6 @@ const featured = [
       '把多伦多市议会议程转化为通俗页面，每句话严格锚定官方记录原文；找不到引用原文时构建拒绝发布。'
     ),
     href: route(lang, '/projects/exodus/'),
-    imgL: '/assets/exodus-map.jpg',
   },
   {
     title: L('K-Dub Hacks 2026 · Triple Podium', 'K-Dub Hacks 2026 · 三赛道获奖'),
@@ -81,7 +76,6 @@ const featured = [
       '滑铁卢 48 小时线下黑客松（41 个项目）：以 Stasis 获赛道 3 第一、DataNexus 获赛道 2 第二、CivicVerse 获赛道 4 第三。'
     ),
     href: route(lang, '/projects/stasis/'),
-    imgL: '/assets/kdub-stasis.jpg',
   },
 ];
 
@@ -147,16 +141,6 @@ const skillPills = [
       <div class="bento-work">
         {featured.map((p) => (
           <a class="pcard" href={p.href}>
-            <div class="pcard-img">
-              {p.imgD ? (
-                <>
-                  <img class="l" src={p.imgL} alt={p.title} loading="lazy" />
-                  <img class="d" src={p.imgD} alt={p.title} loading="lazy" />
-                </>
-              ) : (
-                <img src={p.imgL} alt={p.title} loading="lazy" />
-              )}
-            </div>
             <div class="pcard-body">
               <div class="pcard-meta"><span>{p.tag}</span><span>↗</span></div>
               <h3>{p.title}</h3>
