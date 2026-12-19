@@ -43,7 +43,7 @@ const projects = [
     bullets: [
       L('Deadlines, exams and grades are scattered across LEARN, Crowdmark and Odyssey; I built one bilingual (English / Simplified Chinese) side panel with a timeline, workload view, exam countdowns, calendar export and an optional course-outline source.', 'LEARN、Crowdmark 和 Odyssey 里的截止日期、考试和成绩很分散；我做了一个中英双语侧边栏，含时间线、工作量视图、考试倒计时、日历导出和可选的课程大纲来源。'),
       L('Students told me they wanted deadlines and exams in Google Calendar. In response, I added optional one-way sync to a dedicated WatDesk calendar, released in v1.11.0.', '试用 WatDesk 的同学反馈，他们想在 Google Calendar 里查看截止日期和考试。根据反馈，我加入了可选的单向同步，把这些事项写入独立的 WatDesk 日历，已在 v1.11.0 发布。'),
-      L('WatDesk has no backend for academic data and never reads passwords. It is listed on Microsoft Edge Add-ons. The v1.11.0 release passed 297 automated tests.', 'WatDesk 不把学业数据传到自己的后端，也不读取密码。已在 Microsoft Edge 加载项商店上架，v1.11.0 通过 297 项自动化测试。'),
+      L('WatDesk has no backend for academic data and never reads passwords. It is listed on Microsoft Edge Add-ons. The v1.11.0 release passed 297 automated tests.', 'WatDesk 全部学业数据仅保存在本地浏览器，不上传自有后端，也不读取密码。已在 Microsoft Edge 加载项商店上架，v1.11.0 通过 297 项自动化测试。'),
     ] },
   { name: L('PvZ2 resource-file research and article', 'PvZ2 资源文件研究与文章'), desc: L('self-directed study', '自主研究'), date: L('Nov 2026', '2026 年 11 月'), href: route(lang, `/systems/${pvz.data.pageSlug}/`),
     bullets: [L('Studied how a mobile game\'s resource files are layered (RSB, RTON), wrote a small decoder (14 passing tests on synthetic data), and published the explanation on DEV Community (English) and Zhihu (Chinese).', '研究了一款手游资源文件的分层方式（RSB、RTON），写了一个小解码器（合成数据上 14 个测试通过），并把讲解发表在 DEV Community（英文）和知乎（中文）。')] },
@@ -65,7 +65,7 @@ const ossDesc: Record<string, { name: string; d: string; b: string }> = {
   'PDFCraftTool/pdfcraft': { name: 'PDFCraft', d: L('browser PDF toolkit', '浏览器端 PDF 工具箱'), b: L('Fixed PDF rotation dropping forms, bookmarks and links (11 regression cases failed before the fix) and Unicode page labels saved as garbled text.', '修复 PDF 旋转时丢失表单、书签和链接的问题（修复前 11 个回归用例失败），以及 Unicode 页码标签被存成乱码。') },
   'willfaust/Madeira': { name: 'Madeira', d: L('Windows-on-iOS compatibility layer', 'iOS 上运行 Windows 的兼容层'), b: L('Fixed a startup memory overwrite for long working directories (12 of 24 test cases failed before, all 24 pass; squashed onto main by the maintainer) and two further fixes now on main.', '修复过长工作目录导致的启动内存覆盖（修复前 24 个用例中 12 个失败，现全部通过；维护者 squash 进了 main），另有两项修复已在 main 上。') },
   'Leviidev/Henge': { name: 'Henge', d: L('emulate macOS on iOS and iPadOS', '在 iOS 和 iPadOS 上模拟 macOS'), b: L('Fixed a tool truncating its input file when source and destination were the same file, hard link or symlink, and a second tap on Install starting a duplicate install. Both merged.', '修复工具在源文件和目标文件相同（含硬链接、符号链接）时截断输入文件的问题，以及重复点击“安装”会启动第二次安装的问题。两项均已合并。') },
-  'sherlock-project/sherlock': { name: 'Sherlock', d: L('username search across social networks (Python)', '跨社交网络查找用户名（Python）'), b: L('Proposed using Chess.com\'s public API for the Chess profile check, tested with known and random usernames. The pull request is open.', '提议用 Chess.com 的公开 API 来检测 Chess 账号，并用已知和随机用户名测试过。该 PR 审核中。') },
+  'sherlock-project/sherlock': { name: 'Sherlock', d: L('username search across social networks (Python)', '跨社交网络查找用户名（Python）'), b: L('Proposed using Chess.com\'s public API for the Chess profile check, tested with known and random usernames. The pull request is open.', '提议改用 Chess.com 公开 API 检测账号，并用真实及随机用户名完成测试（PR 审核中）。') },
   'DaKheera47/job-ops': { name: 'job-ops', d: L('self-hosted job-search tool', '自托管求职工具'), b: L('Fixed posting dates shifting by a day across time zones and daylight saving, checked under four time zones; added client-side PDF import.', '修复发布日期在时区和夏令时下偏移一天的问题，并在四个时区下验证；新增客户端 PDF 导入。') },
 };
 const facts = [
@@ -88,6 +88,9 @@ const recognition = [
   [L('University entrance scholarship offers', '大学入学奖学金 offer'), L('University of Alberta, McMaster (2025)', '阿尔伯塔大学、麦克马斯特大学（2025）')],
   ['IELTS Academic', L('overall band 7.0', '总分 7.0')],
   [L('Piano Level 10', '钢琴十级'), L('primary school', '小学')],
+  [L('Academic Committee Member', '学习委员'), L('class role, high school (3 years)', '班级职务，高中三年')],
+  [L('History Subject Representative', '历史课代表'), L('class role, middle school', '班级职务，初中')],
+  [L('Xiaojiling Cup Math Olympiad', '上海小机灵杯数学竞赛'), L('1st prize · Shanghai, primary school', '一等奖 · 小学奥数')],
 ];
 const sections = [
   { id: 'education', label: L('Education', '教育') },
@@ -140,7 +143,7 @@ const profile = [
         <div class="sec-h"><h2>{L('Education', '教育')}</h2><a class="arrow-link" href={route(lang, '/about/#education')}>{L('Details', '详情')} →</a></div>
         <div class="entries">
           <Entry when={uw.date} title={uw.org} role={uw.degree} sub={uw.place}
-            desc={L('Coursework: CS 135 Designing Functional Programs · MATH 135 Algebra · MATH 137 Calculus 1 · ECON 101 Introductory Microeconomics · ENGL 119 Communications in Mathematics and Computer Science', '课程：CS 135 函数式程序设计 · MATH 135 代数 · MATH 137 微积分 1 · ECON 101 微观经济学入门 · ENGL 119 数学与计算机科学写作与交流')} />
+            desc={L('Coursework: CS 135 Designing Functional Programs · MATH 135 Algebra for Honours Mathematics · MATH 137 Calculus 1 · ECON 101 Microeconomics · ENGL 119 Communications in Math & CS', '课程：CS 135 函数式程序设计 · MATH 135 荣誉代数与数学证明 · MATH 137 微积分 I · ECON 101 微观经济学导论 · ENGL 119 数学与计算机写作交流')} />
           <Entry when={hs.date} title={hs.org} role={hs.degree} sub={hs.place}
             desc={L('Average approximately 93.3% · Calculus 12 · Statistics 12 · Computer Science 12 · Physics 12 · Economics 12', '平均分约 93.3% · Calculus 12 · Statistics 12 · Computer Science 12 · Physics 12 · Economics 12')} />
         </div>
@@ -158,9 +161,9 @@ const profile = [
         <h3 class="sub-title">{L('Hackathons & competitions', '黑客松与竞赛')}</h3>
         <div class="entries">
           {competitions.map((c) => <Entry when={c.date} title={c.name} href={c.href || undefined} badge={c.badge} win={c.badge === L('Winner', '获奖') || c.name.startsWith('K-Dub')} desc={c.desc} />)}
-          {kaggle[lang].map((a) => <Entry when={a.when} title={a.title} href={a.href} role={a.role} sub={a.sub} bullets={a.bullets} links={a.links} />)}
+          {kaggle[lang].map((a) => <Entry when={a.when} title={a.title} href={a.href} role={a.role} sub={a.sub} badge={a.badge} bullets={a.bullets} links={a.links} />)}
         </div>
-        <h3 class="sub-title">{L('Security research', '安全研究')}</h3>
+        <div class="sec-h" style="margin-top:24px"><h3 class="sub-title" style="margin:0">{L('Security research', '安全研究')}</h3><a class="arrow-link" href={route(lang, '/security/')}>{L('Security page', '安全研究专页')} →</a></div>
         <p class="sec-intro">{securityIntro[lang]}</p>
         <div class="entries">
           {security[lang].map((a) => <Entry when={a.when} title={a.title} href={a.href} role={a.role} sub={a.sub} bullets={a.bullets} links={a.links} />)}

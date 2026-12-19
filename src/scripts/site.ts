@@ -102,7 +102,7 @@ const countUp = (el: HTMLElement) => {
   requestAnimationFrame(step);
 };
 
-// gentle reveal for rows and cards below the fold
+// snappy settle for cards below the fold (pre-triggered early, never hides text at opacity 0)
 if (!reduce && 'IntersectionObserver' in window) {
   const io = new IntersectionObserver((entries) => {
     for (const e of entries) {
@@ -111,19 +111,42 @@ if (!reduce && 'IntersectionObserver' in window) {
       io.unobserve(el);
       if (el.matches('.stats b, .cstats b')) { countUp(el); continue; }
       el.classList.add('in');
-      setTimeout(() => { el.classList.remove('rv', 'in'); el.style.transitionDelay = ''; }, 900);
+      setTimeout(() => { el.classList.remove('rv', 'in'); }, 400);
     }
-  }, { rootMargin: '0px 0px -2% 0px' });
-  const sel = '.entry, .pcard, .repo, .honours>div, .contact-grid>a, .cstats>div, .case, .wallbox, .rtable, .bio';
+  }, { rootMargin: '160px 0px 140px 0px' });
+  const sel = '.pcard, .repo, .honours>div, .contact-grid>a, .case, .wallbox';
   document.querySelectorAll<HTMLElement>(sel).forEach((el) => {
-    if (el.getBoundingClientRect().top < innerHeight * 0.92) return;
-    const sibs = el.parentElement ? [...el.parentElement.children] : [];
-    const i = sibs.indexOf(el);
-    if (el.parentElement && getComputedStyle(el.parentElement).display === 'grid') el.style.transitionDelay = `${(i % 3) * 70}ms`;
+    if (el.getBoundingClientRect().top < innerHeight * 1.05) return;
     el.classList.add('rv');
     io.observe(el);
   });
   document.querySelectorAll<HTMLElement>('.stats b, .cstats b').forEach((el) => io.observe(el));
+}
+
+// top scroll progress bar
+if (!reduce) {
+  const bar = document.createElement('div');
+  bar.className = 'scroll-bar';
+  bar.setAttribute('aria-hidden', 'true');
+  document.body.append(bar);
+  const updateBar = () => {
+    const max = document.documentElement.scrollHeight - innerHeight;
+    bar.style.transform = `scaleX(${max > 0 ? Math.min(1, Math.max(0, scrollY / max)) : 0})`;
+  };
+  addEventListener('scroll', updateBar, { passive: true });
+  addEventListener('resize', updateBar, { passive: true });
+  updateBar();
+}
+
+// subtle pointer spotlight on interactive cards
+if (!reduce && matchMedia('(hover: hover)').matches) {
+  document.querySelectorAll<HTMLElement>('.pcard, .repo, .honours>div, .contact-grid>a').forEach((card) => {
+    card.addEventListener('pointermove', (e) => {
+      const r = card.getBoundingClientRect();
+      card.style.setProperty('--mx', `${e.clientX - r.left}px`);
+      card.style.setProperty('--my', `${e.clientY - r.top}px`);
+    }, { passive: true });
+  });
 }
 
 // PR wall tooltip

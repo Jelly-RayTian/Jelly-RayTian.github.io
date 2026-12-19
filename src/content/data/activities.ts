@@ -44,7 +44,8 @@ export const kaggle: Record<Lang, Activity[]> = {
       href: 'https://www.kaggle.com/competitions/santa-2026',
       role: 'Team captain · Waterloo Hackers',
       sub: 'competition ends 2027-01-28',
-      bullets: ['Best score 124,216 steps; public leaderboard rank 672 of 6,611 teams when checked on 2026-12-19. The standing changes until the competition closes.'],
+      badge: 'Top 10.2%',
+      bullets: ['Best score 124,216 steps; public leaderboard rank 672 of 6,611 teams (top 10.2%) as of 2026-12-19. Standings change until the competition closes.'],
       links: [{ label: 'Competition', url: 'https://www.kaggle.com/competitions/santa-2026' }],
     },
     {
@@ -63,7 +64,8 @@ export const kaggle: Record<Lang, Activity[]> = {
       href: 'https://www.kaggle.com/competitions/santa-2026',
       role: '队长 · Waterloo Hackers',
       sub: '比赛 2027-01-28 结束',
-      bullets: ['最好成绩 124,216 步；2026-12-19 核对时公开榜排名 6,611 支队伍中第 672 名。比赛结束前名次会变化。'],
+      badge: '前 10.2%',
+      bullets: ['最好成绩 124,216 步；截至 2026-12-19 公开榜排名第 672 / 6,611 支队伍（前 10.2%）。比赛结束前名次会持续变化。'],
       links: [{ label: '比赛页面', url: 'https://www.kaggle.com/competitions/santa-2026' }],
     },
     {

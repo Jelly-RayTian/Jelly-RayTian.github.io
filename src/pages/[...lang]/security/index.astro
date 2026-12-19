@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PageHead from '../../../components/PageHead.astro';
+import Entry from '../../../components/Entry.astro';
+import { getCollection } from 'astro:content';
+import { localePaths } from '../../../lib/paths';
+import { pages } from '../../../content/data/pages';
+import { security, securityIntro } from '../../../content/data/activities';
+import { route, type Lang } from '../../../i18n/ui';
+export const getStaticPaths = localePaths;
+const { lang } = Astro.props as { lang: Lang };
+const zh = lang === 'zh';
+const L = (en: string, cn: string) => (zh ? cn : en);
+const pg = pages[lang].security;
+const systems = (await getCollection('systems')).filter((s) => s.data.lang === lang);
+const pvz = systems.find((e) => e.data.pageSlug === 'pvz2-resource-analysis');
+---
+<BaseLayout lang={lang} path="/security/" title={pg.k} description={pg.p.slice(0, 200)}>
+  <PageHead k={pg.k} h={pg.h} p={pg.p} />
+  <div class="wrap page-body" style="padding-top:32px">
+    <section class="sec" id="advisories">
+      <div class="sec-h"><h2>{L('Published advisories', '已公开安全公告')}</h2></div>
+      <p class="sec-intro">{securityIntro[lang]}</p>
+      <div class="entries">
+        {security[lang].map((a) => <Entry when={a.when} title={a.title} href={a.href} role={a.role} sub={a.sub} bullets={a.bullets} links={a.links} />)}
+      </div>
+    </section>
+
+    {pvz && (
+      <section class="sec" id="related">
+        <div class="sec-h"><h2>{L('Related write-ups', '相关研究文章')}</h2><a class="arrow-link" href={route(lang, '/systems/')}>{L('All research', '全部研究')} →</a></div>
+        <div class="entries">
+          <Entry when={pvz.data.updated} title={pvz.data.title} href={route(lang, `/systems/${pvz.data.pageSlug}/`)} sub={pvz.data.subtitle} desc={pvz.data.summary} />
+        </div>
+      </section>
+    )}
+  </div>
+</BaseLayout>

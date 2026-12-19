@@ -16,18 +16,17 @@ const L = (en: string, cn: string) => (zh ? cn : en);
 const pg = pages[lang].about;
 const C = content.creative;
 const n = (v: number) => v.toLocaleString('en-US');
-const auto = L(`public profile, auto-updated · ${bili.date}`, `公开主页自动更新 · ${bili.date}`);
 const biliStats = [
-  { value: n(bili.followers), label: L('followers', '粉丝'), src: auto },
-  { value: n(bili.likes), label: L('total likes', '累计获赞'), src: auto },
-  { value: C.plays.value, label: L('total plays', '累计播放'), src: C.plays.src[lang] },
-  { value: n(bili.videos), label: L('videos', '视频'), src: auto },
+  { value: n(bili.followers), label: L('followers', '粉丝') },
+  { value: n(bili.likes), label: L('total likes', '累计获赞') },
+  { value: C.plays.value, label: L('total plays', '累计播放') },
+  { value: C.comments, label: L('comments', '累计评论') },
 ];
 const items = [
   { id: 'profile', label: L('Profile', '简介') },
   { id: 'education', label: L('Education', '教育') },
   { id: 'honours', label: L('Honours', '荣誉') },
-  { id: 'creative', label: L('Creative work', '创作') },
+  { id: 'creative', label: L('Media & creative', '自媒体运营与创作') },
   { id: 'contact', label: L('Contact', '联系') },
 ];
 ---
@@ -75,22 +74,21 @@ const items = [
         <div><b>CIVIC Hack 2026</b><span>{L('Winner · Best storytelling and visualizations', '获奖 · 最佳叙事与可视化')}</span></div>
         {entriesFor('achievements').map((e) => <div><b>{e[lang].title}</b><span>{e[lang].role}</span></div>)}
         <div><b>IELTS Academic</b><span>{L('Overall band 7.0', '总分 7.0')}</span></div>
+        {['academic-committee', 'history-rep'].map((id) => { const e = entry(id)[lang]; return <div><b>{e.title}</b><span>{e.role}</span></div>; })}
       </div>
     </section>
 
     <section class="sec" id="creative">
       <div class="sec-h"><h2>{items[3].label}</h2><a class="arrow-link" href={C.profile}>{L('Bilibili profile', 'Bilibili 个人主页')} ↗</a></div>
-      <p class="sec-intro">{L('A video channel with game experiments, modification effects and other creative videos, plus a short-film project.', '一个发布游戏实验、修改效果和其他创作视频的账号，以及一个短片项目。')}</p>
-      <div class="cstats">
-        {biliStats.map((s) => <div><b>{s.value}</b><span>{s.label}</span><small>{s.src}</small></div>)}
+      <p class="sec-intro">{L('Independent Bilibili channel operated for 5+ years — content planning, video editing, and channel operations across game experiments and creative videos — plus a cross-cultural short-film project.', '持续运营 5 年以上的 Bilibili 自媒体账号，涵盖游戏实验、修改效果与创意视频的选题策划、剪辑与频道运营，以及一个跨文化短片项目。')}</p>
+      <div class="cstats" style="margin-bottom:24px">
+        {biliStats.map((s) => <div><b>{s.value}</b><span>{s.label}</span></div>)}
       </div>
-      <p class="fine" style="margin:10px 0 24px">{C.note[lang]}</p>
       <div class="entries"><ContentEntry e={entry('film')} lang={lang} /></div>
     </section>
 
     <section class="sec" id="contact">
       <div class="sec-h"><h2>{items[4].label}</h2></div>
-      <p class="sec-intro">{L('I keep personal email and phone off this public site. Message me on LinkedIn or open an issue on GitHub; I share contact details in applications.', '公开网站不放个人邮箱和电话。可以通过 LinkedIn 联系我，或在 GitHub 上留言；申请材料中会提供联系方式。')}</p>
       <div class="contact-grid">
         <a href="https://www.linkedin.com/in/ray-tian-604726444/"><b>LinkedIn ↗</b><span>{L('Best way to reach me', '最方便的联系方式')}</span></a>
         <a href="https://github.com/Jelly-RayTian"><b>GitHub ↗</b><span>@Jelly-RayTian</span></a>

@@ -6,7 +6,7 @@ const read = (f) => fs.readFileSync(path.join(dist, f), 'utf8');
 const exists = (f) => fs.existsSync(path.join(dist, f));
 
 const redirects = ['education/', 'volunteering/', 'creative/', 'contact/'];
-const pages = ['', 'about/', 'experience/', 'projects/', 'open-source/', 'systems/', ...redirects,
+const pages = ['', 'about/', 'experience/', 'projects/', 'open-source/', 'systems/', 'security/', ...redirects,
   'projects/pixel-buddies/', 'projects/ctxport/',
   'projects/watdesk/', 'projects/wechatsignals/', 'projects/codecompass/', 'projects/chronicle/', 'projects/madeira-experimental/', 'projects/easytrip/', 'projects/teachflow/',
   'systems/pvz2-resource-analysis/', 'systems/android-device-customization/', 'systems/ios-jailbreaking/'];

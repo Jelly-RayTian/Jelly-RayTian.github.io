@@ -1,58 +1,95 @@
-# Ray Tian — portfolio
+<div align="center">
 
-Multi-page static site built with [Astro](https://astro.build) (TypeScript, static output), deployed to GitHub Pages at <https://jelly-raytian.github.io/>.
+# Ray Tian — Personal Portfolio
+
+**Honours Mathematics (Co-op) student at the University of Waterloo**  
+Data-driven problem solving · Product development · Open-source software
+
+English | [简体中文](./README.zh-CN.md)
+
+[![Live Site](https://img.shields.io/badge/Website-jelly--raytian.github.io-111827?style=flat-square)](https://jelly-raytian.github.io/)
+[![Chinese Edition](https://img.shields.io/badge/中文版-/zh/-374151?style=flat-square)](https://jelly-raytian.github.io/zh/)
+[![Deploy Site](https://github.com/Jelly-RayTian/Jelly-RayTian.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/Jelly-RayTian/Jelly-RayTian.github.io/actions/workflows/deploy.yml)
+[![Astro 5](https://img.shields.io/badge/Built%20with-Astro%205%20%2B%20TypeScript-BC52EE?style=flat-square&logo=astro&logoColor=white)](https://astro.build)
+
+</div>
+
+---
+
+## Overview
+
+This repository powers my bilingual personal website at **[jelly-raytian.github.io](https://jelly-raytian.github.io/)** (and **[jelly-raytian.github.io/zh/](https://jelly-raytian.github.io/zh/)**).  
+Every project, open-source contribution, and technical write-up on the site is backed by public repositories, pull requests, releases, or verifiable references.
+
+### What's on the site
+
+| Section | English | 中文 | What you'll find |
+| :--- | :--- | :--- | :--- |
+| **Overview** | [`/`](https://jelly-raytian.github.io/) | [`/zh/`](https://jelly-raytian.github.io/zh/) | Education, work experience, hackathons, selected projects, open source, research, skills, and honours |
+| **Experience** | [`/experience/`](https://jelly-raytian.github.io/experience/) | [`/zh/experience/`](https://jelly-raytian.github.io/zh/experience/) | Software development internship, hackathons, leadership, and community work |
+| **Projects** | [`/projects/`](https://jelly-raytian.github.io/projects/) | [`/zh/projects/`](https://jelly-raytian.github.io/zh/projects/) | Independent tools & hackathon builds — **WatDesk**, **ctxport**, **QuantLab**, **Pixel Buddies**, **Dynamite**, **MathLab**, **Exodus**, **Stasis**, **DataNexus**, **CivicVerse**, **WechatSignals**, and more |
+| **Open Source** | [`/open-source/`](https://jelly-raytian.github.io/open-source/) | [`/zh/open-source/`](https://jelly-raytian.github.io/zh/open-source/) | Live-synced pull request wall and maintainer-verified contributions (**PDFCraft**, **Madeira**, **Henge**, **Sherlock**, **job-ops**) |
+| **Research** | [`/systems/`](https://jelly-raytian.github.io/systems/) | [`/zh/systems/`](https://jelly-raytian.github.io/zh/systems/) | Zenodo preprint & technical report, published articles on DEV Community & Zhihu, and systems exploration notes |
+| **Security** | [`/security/`](https://jelly-raytian.github.io/security/) | [`/zh/security/`](https://jelly-raytian.github.io/zh/security/) | Responsible disclosure advisories (GHSA) and related security write-ups |
+| **About** | [`/about/`](https://jelly-raytian.github.io/about/) | [`/zh/about/`](https://jelly-raytian.github.io/zh/about/) | Background, education, honours, creative work (Bilibili stats), and public contact links |
+
+---
+
+## Highlights
+
+- **Bilingual by design** — Full English (`/`) and Simplified Chinese (`/zh/`) routes with paired pages, localized copy, and `hreflang` metadata.
+- **Automated data sync** — GitHub Actions periodically refreshes external pull request statuses (`src/content/data/prs.json`) and public Bilibili channel metrics (`src/content/data/bilibili.json`) before redeploying.
+- **Zero-framework bloat** — Static HTML/CSS output from **Astro 5** and **TypeScript**, with minimal vanilla client scripts for theme toggling, section highlighting, and PR filtering.
+- **Automated quality checks** — Every build runs `astro check`, `astro build`, and a custom post-build verification script (`npm run verify`) validating routes, internal links, SEO tags, and content boundaries.
+
+---
+
+## Connect
+
+- **Website**: [jelly-raytian.github.io](https://jelly-raytian.github.io/)
+- **GitHub**: [@Jelly-RayTian](https://github.com/Jelly-RayTian)
+- **LinkedIn**: [Ray Tian](https://www.linkedin.com/in/ray-tian-604726444/)
+
+---
+
+## Local Development
 
 ```bash
 npm install
-npm run dev       # local dev server
-npm run build     # static build into dist/
-npm run check     # type check
-npm run verify    # post-build checks (pages, links, SEO, removed content)
+npm run dev       # Start local dev server
+npm run check     # Run Astro / TypeScript checks
+npm run build     # Build static site into dist/
+npm run verify    # Run post-build checks (pages, internal links, SEO)
 ```
 
-## Structure
+<details>
+<summary><strong>Project Structure & Deployment Details</strong></summary>
 
-```
+```text
 src/
-  pages/[...lang]/     one file per page; serves / (English) and /zh/ (Chinese)
-    index.astro          résumé-style overview (education, experience, projects, open source, skills, honours)
-    experience/  projects/  open-source/  systems/ (shown as "Writing")  about/ (profile, education, honours, creative, contact)
-    education/  volunteering/  creative/  contact/   redirects to the merged sections
-    projects/[slug].astro   systems/[slug].astro   detail pages from Markdown
-  layouts/BaseLayout.astro   head, SEO, Open Graph, hreflang, header, footer
-  components/                Header, Footer, Entry (résumé row), SubNav, ProjectCard, PrWall, PrExplorer, CaseStudies
+  pages/[...lang]/          Paired EN (/) and ZH (/zh/) routes
+    index.astro             Main overview page
+    experience/  projects/  open-source/  systems/  about/
+    projects/[slug].astro   Markdown-driven project detail pages
+    systems/[slug].astro    Markdown-driven research & systems articles
+  layouts/BaseLayout.astro  Shared layout, SEO, Open Graph, hreflang
+  components/               Header, Footer, Entry, WorkEntry, PrWall, PrExplorer, etc.
   content/
-    projects/{en,zh}/*.md    one Markdown file per project and language
-    systems/{en,zh}/*.md     systems articles (text, code blocks, images, references)
-    data/                    content.json (experience, education, honours), prs.json, bilibili.json, cases.json, pages.ts, work.ts
-  i18n/ui.ts                 routes and interface strings (EN/ZH)
-  lib/                       data helpers
-  scripts/                   theme/menu, section highlighting, PR filter (small client scripts)
-  styles/global.css
-public/assets/               screenshots
-scripts/verify-dist.mjs      build verification
+    projects/{en,zh}/*.md   Project write-ups
+    systems/{en,zh}/*.md    Systems & research articles
+    data/                   content.json, prs.json, bilibili.json, cases.json, pages.ts, work.ts
+  i18n/ui.ts                Routes and localized UI strings
+  lib/                      Data and path helpers
+  scripts/                  Lightweight client scripts (theme, nav, PR filter)
+  styles/global.css         Site styling
+public/assets/              Project screenshots and media
+scripts/                    Build verification and automated data refresh scripts
+.github/workflows/          CI/CD workflow for scheduled data sync & GitHub Pages deploy
 ```
 
-## Adding things
-- **A project page:** add `src/content/projects/en/<name>.md` and `zh/<name>.md` (same `pageSlug`). It appears at `/projects/<name>/`.
-- **A systems article:** add `src/content/systems/{en,zh}/<name>.md`. Code blocks, images in `public/`, inline SVG diagrams and a `references` list in the front matter are supported. Write only what you can stand behind.
-- **Experience, education, honours:** edit `src/content/data/content.json` (English and Chinese side by side).
-- **Bilibili videos:** none are listed because none have been verified. Add them to `content.json` under `creative` once the title, link and numbers are checked on the video page.
-- **PR statuses:** `src/content/data/prs.json` is the snapshot refreshed by this site's Deploy site workflow.
+- **Deployment**: `.github/workflows/deploy.yml` runs on push to `main`, on a 30-minute schedule, or via manual dispatch. It refreshes public PR/Bilibili snapshots when changed, validates the build with `astro check`, `astro build`, and `npm run verify`, and publishes `dist/` to GitHub Pages.
+- **Manual data refresh**:
+  - `node scripts/update-prs.mjs` — refresh external pull request snapshot
+  - `node scripts/update-bilibili.mjs` — refresh public Bilibili profile stats
 
-## Deployment
-`.github/workflows/deploy.yml` runs `astro check`, `astro build` and `npm run verify`, then publishes `dist/` with the official GitHub Pages actions. In the repository settings, Pages → Source must be **GitHub Actions**.
-
-### Pull-request data
-`src/content/data/prs.json` feeds the PR wall and counts. The workflow is scheduled **every 30 minutes** and can run on demand under Actions → Deploy site → Run workflow. The refresh script reads PRs authored by `Jelly-RayTian` from the GitHub API. When the data changes, the workflow commits the snapshot and redeploys.
-
-- Merged, open and draft statuses for external PRs update on the next successful refresh. GitHub Actions can delay scheduled runs.
-- Hand-checked facts are kept: each PR's `summary`, and the closed-but-integrated classes (`squashed`, `consolidated`, `retained`). A new PR gets its title as summary; edit it in `prs.json` to improve it. A PR that is closed without being merged shows as `closed_unverified` until classified by hand.
-- Own-repository and private-repository PRs are never listed. Run locally with `node scripts/update-prs.mjs`.
-
-`src/content/data/bilibili.json` holds the Bilibili followers, likes and video count shown on About. The same workflow refreshes it from Bilibili's public, no-login endpoints (`node scripts/update-bilibili.mjs`) and rewrites it at most once a day unless a number changes; a blocked request keeps the last values. Total plays need a logged-in session, so `creative.plays` in `content.json` is updated by hand from the creator dashboard.
-
-## Notes
-- Personal email and phone are intentionally not on the site.
-- The site has no résumé page or download.
-- Languages: English at the root, Chinese under `/zh/`. Each page links to its counterpart and declares `hreflang`.
+</details>

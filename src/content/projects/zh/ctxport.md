@@ -25,7 +25,7 @@ ctxport 是开源项目（MIT 许可证），在 Memoryport 组织下开发。�
 - **桌面应用**：带引导的本地网页，按“收集 → 提炼 → 检查 → 导入”四步走；可以选模型、推理程度和并行数，显示 token 预估和进度；额度用完时会换另一个 Agent 接着跑，或者等额度恢复后自动继续。
 
 ## 论文
-[Where Personal Memory Is Lost When Moving Between AI Assistants, and a Structured Memory That Loses Less](https://doi.org/10.5281/zenodo.25234089)（Zenodo 预印本，2026 年 12 月，未经同行评审）把迁移中的信息损失拆成「从未被提取」「为满足长度限制被删掉」「存在但被读错」三类，并在预先登记的留出数据集上，把改进后的覆盖率检查提炼方法与 LLM 摘要进行对比。
+[Where Personal Memory Is Lost When Moving Between AI Assistants, and a Structured Memory That Loses Less](https://doi.org/10.5281/zenodo.25234089)（Zenodo 预印本，2026 年 12 月）把迁移中的信息损失拆成「从未被提取」「为满足长度限制被删掉」「存在但被读错」三类，并在预先登记的留出数据集上，把改进后的覆盖率检查提炼方法与 LLM 摘要进行对比。
 
 ## 隐私设计
 全部数据保存在本机的 SQLite 里，没有遥测。只有你明确开始提炼时，才会把对话发给你自己选的 AI。写入别的工具的指令文件前会先备份，并且只改 ctxport 自己那一块。导出时会遮蔽密钥和账号类信息，导出的项目记忆只写文件夹名，不带本地完整路径。

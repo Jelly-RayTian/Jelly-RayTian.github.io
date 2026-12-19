@@ -15,12 +15,58 @@
   color-scheme:light;
 }
 :root[data-theme=dark]{
-  --bg:#0f1114; --bg2:#14171b; --card:#171a1f; --ink:#ecebe6; --ink2:#d3d3cf; --muted:#9499a3; --line:#262a31; --line2:#343944;
-  --accent:#8fb0ff; --accent-soft:#1a2440; --on-accent:#0b1020;
-  --gold:#f0bf4c; --ok:#5fd4a3; --blue:#8fb0ff; --warn:#ff9466; --on-gold:#17120a;
-  --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px -14px rgba(0,0,0,.6);
+  --bg:#090b10; --bg2:#0f131b; --card:#121722; --ink:#f2f4f8; --ink2:#c8d0de; --muted:#8c96a8; --line:rgba(255,255,255,.085); --line2:rgba(255,255,255,.17);
+  --accent:#7ca8ff; --accent-soft:rgba(124,168,255,.14); --on-accent:#080d1a;
+  --gold:#f5c451; --ok:#4ade9a; --blue:#7ca8ff; --warn:#ff9466; --on-gold:#17120a;
+  --shadow:0 1px 0 rgba(255,255,255,.05) inset,0 12px 34px -16px rgba(0,0,0,.78);
   color-scheme:dark;
 }
+:root[data-theme=dark] body{
+  background:
+    radial-gradient(960px 440px at 14% -6%, rgba(100,145,255,.13), transparent 62%),
+    radial-gradient(680px 360px at 88% 0%, rgba(74,222,154,.07), transparent 58%),
+    var(--bg);
+  background-attachment:fixed;
+}
+:root[data-theme=dark] .profile,
+:root[data-theme=dark] .pcard,
+:root[data-theme=dark] .repo,
+:root[data-theme=dark] .honours>div,
+:root[data-theme=dark] .contact-grid a,
+:root[data-theme=dark] .callout,
+:root[data-theme=dark] .wallbox,
+:root[data-theme=dark] .glance,
+:root[data-theme=dark] .case{
+  background:linear-gradient(180deg, rgba(255,255,255,.032), rgba(255,255,255,.008)), var(--card);
+  box-shadow:0 1px 0 rgba(255,255,255,.055) inset, 0 10px 28px -18px rgba(0,0,0,.8);
+}
+:root[data-theme=dark] .stats,
+:root[data-theme=dark] .cstats{
+  box-shadow:0 1px 0 rgba(255,255,255,.05) inset, 0 14px 36px -20px rgba(0,0,0,.85);
+}
+:root[data-theme=dark] .stats>div,
+:root[data-theme=dark] .cstats>div{
+  background:linear-gradient(180deg, rgba(255,255,255,.026), transparent), var(--card);
+}
+:root[data-theme=dark] .stats b,
+:root[data-theme=dark] .cstats b{color:#ffffff}
+:root[data-theme=dark] .nav{
+  background:rgba(9,11,16,.76);
+  border-bottom-color:rgba(255,255,255,.08);
+}
+:root[data-theme=dark] .btn.primary{
+  background:linear-gradient(180deg, #ffffff, #e8edf7);
+  border-color:rgba(255,255,255,.85);
+  color:#090b10;
+}
+:root[data-theme=dark] .btn.primary:hover{
+  box-shadow:0 0 0 1px rgba(124,168,255,.35), 0 10px 26px -10px rgba(124,168,255,.45);
+}
+:root[data-theme=dark] .icon-btn{background:rgba(255,255,255,.04)}
+:root[data-theme=dark] .icon-btn:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.22)}
+:root[data-theme=dark] .tag{background:rgba(255,255,255,.045);border-color:rgba(255,255,255,.09)}
+:root[data-theme=dark] .chips li{background:rgba(255,255,255,.035);border-color:rgba(255,255,255,.1)}
+:root[data-theme=dark] footer{background:rgba(15,19,27,.82)}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav) + 16px)}
 body{background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
@@ -444,33 +490,48 @@ html.theme-anim #theme svg{animation:icon-in .5s cubic-bezier(.3,1.4,.5,1)}
 /* logo tilts a little */
 .mark i{transition:transform .35s cubic-bezier(.3,1.5,.5,1)}
 .mark:hover i{transform:rotate(-8deg) scale(1.06)}
-/* home hero: one short staggered entrance */
-.hero-grid>div>*,.hero .profile,.hero .stats{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
-.hero-grid>div>:nth-child(2){animation-delay:.06s}
-.hero-grid>div>:nth-child(3){animation-delay:.12s}
-.hero-grid>div>:nth-child(4){animation-delay:.18s}
-.hero-grid>div>:nth-child(5){animation-delay:.24s}
-.hero .profile{animation-delay:.16s}
-.hero .stats{animation-delay:.3s}
-@keyframes rise{from{opacity:0;transform:translateY(14px)}}
-/* scroll reveal (classes are added by site.ts, so content shows without JS) */
-.rv{opacity:0;transform:translateY(16px)}
-.rv.in{opacity:1;transform:none;transition:opacity .6s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+/* home hero: crisp staggered entrance */
+.hero-grid>div>*,.hero .profile,.hero .stats{animation:rise .52s cubic-bezier(.22,1,.36,1) both}
+.hero-grid>div>:nth-child(2){animation-delay:.04s}
+.hero-grid>div>:nth-child(3){animation-delay:.08s}
+.hero-grid>div>:nth-child(4){animation-delay:.12s}
+.hero-grid>div>:nth-child(5){animation-delay:.16s}
+.hero .profile{animation-delay:.1s}
+.hero .stats{animation-delay:.18s}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+/* scroll motion: never hide text at opacity 0 — subtle spring settle so fast scrolling stays instant */
+.rv{opacity:.92;transform:translateY(8px) scale(.994);will-change:transform}
+.rv.in{opacity:1;transform:none;transition:opacity .24s ease-out,transform .32s cubic-bezier(.22,1,.36,1)}
+/* top scroll progress bar */
+.scroll-bar{position:fixed;top:0;left:0;height:2px;width:100%;z-index:50;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--accent),var(--ok));pointer-events:none;opacity:.85;transition:opacity .2s}
 /* sliding indicator for the section indexes */
-.spy-ind{position:absolute;background:var(--ink);border-radius:2px;pointer-events:none;opacity:0;transition:transform .35s cubic-bezier(.3,.8,.2,1),width .35s cubic-bezier(.3,.8,.2,1),height .35s cubic-bezier(.3,.8,.2,1),opacity .2s}
+.spy-ind{position:absolute;background:var(--accent);border-radius:2px;pointer-events:none;opacity:0;transition:transform .28s cubic-bezier(.22,1,.36,1),width .28s cubic-bezier(.22,1,.36,1),height .28s cubic-bezier(.22,1,.36,1),opacity .2s}
 .index ol{position:relative}
 .index .spy-ind{left:-1px;top:0;width:2px}
 .index.has-ind a.on{border-left-color:transparent}
 .subnav .wrap{position:relative}
 .subnav .spy-ind{left:0;bottom:0;height:2px}
 .subnav.has-ind a.on{border-bottom-color:transparent}
-/* cards and links */
-.pcard-img img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-.pcard:hover .pcard-img:not(.contain) img{transform:scale(1.03)}
+/* lively cards, chips, links & spotlight hover */
+.pcard,.repo,.honours>div,.contact-grid a,.profile,.stats>div,.cstats>div{position:relative;transition:border-color .2s ease,transform .24s cubic-bezier(.22,1,.36,1),box-shadow .24s ease,background-color .2s ease}
+.pcard::after,.repo::after,.honours>div::after,.contact-grid a::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .25s ease;background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%), color-mix(in srgb,var(--accent) 13%,transparent), transparent 70%)}
+.pcard:hover::after,.repo:hover::after,.honours>div:hover::after,.contact-grid a:hover::after{opacity:1}
+.honours>div:hover{border-color:var(--line2);transform:translateY(-2px);box-shadow:var(--shadow)}
+.repo:hover{border-color:var(--line2);transform:translateY(-2px);box-shadow:var(--shadow)}
+.contact-grid a:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:var(--shadow)}
+.chips li,.tag{transition:transform .18s cubic-bezier(.22,1,.36,1),border-color .18s ease,background-color .18s ease}
+.chips li:hover,.tag:hover{transform:translateY(-1px);border-color:var(--line2)}
+.arrow-link{transition:color .15s,gap .2s cubic-bezier(.22,1,.36,1)}
+.arrow-link:hover{gap:9px}
+.pcard-img img{transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.pcard:hover .pcard-img:not(.contain) img{transform:scale(1.035)}
 .pcard:hover .pcard-img.contain img{transform:translateY(-4px)}
-.pcard-meta span:last-child{transition:transform .25s cubic-bezier(.3,.8,.2,1)}
+.pcard-meta span:last-child{transition:transform .22s cubic-bezier(.22,1,.36,1),color .2s}
 .pcard:hover .pcard-meta span:last-child{transform:translateX(4px);color:var(--ink)}
-.btn:active{transform:translateY(0) scale(.98)}
+.btn:active{transform:translateY(0) scale(.97)}
+.icon-btn{transition:border-color .15s,background-color .15s,transform .18s cubic-bezier(.22,1,.36,1)}
+.icon-btn:hover{transform:translateY(-1px)}
+.icon-btn:active{transform:scale(.96)}
 .repo:hover .bar span,.repo .bar span{transition:filter .2s}
 .repo:hover .bar span{filter:saturate(1.3)}
 @media (prefers-reduced-motion:reduce){

@@ -25,7 +25,7 @@ ctxport is open source (MIT), developed under the Memoryport organization. I am 
 - **Desktop app:** a guided local page, collect → distill → review → import, with a choice of model, reasoning effort and parallel batches, token estimates and progress; when one agent's quota runs out it can continue with the other or wait for the reset.
 
 ## Paper
-[Where Personal Memory Is Lost When Moving Between AI Assistants, and a Structured Memory That Loses Less](https://doi.org/10.5281/zenodo.25234089) (Zenodo preprint, December 2026, not peer-reviewed) splits migration loss into facts never extracted, facts cut to fit the length budget, and facts present but misread, and compares the improved coverage-checked distillation against an LLM summary on pre-registered held-out sets.
+[Where Personal Memory Is Lost When Moving Between AI Assistants, and a Structured Memory That Loses Less](https://doi.org/10.5281/zenodo.25234089) (Zenodo preprint, December 2026) splits migration loss into facts never extracted, facts cut to fit the length budget, and facts present but misread, and compares the improved coverage-checked distillation against an LLM summary on pre-registered held-out sets.
 
 ## Privacy
 Everything stays in a local SQLite database, with no telemetry. Conversations go to the AI you chose only when you start a distillation. Instruction files of other tools are backed up before the first write, and only ctxport's own block is changed. Exports mask keys and account identifiers, and project memories name the folder, not its local path.
