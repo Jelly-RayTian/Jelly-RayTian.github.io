@@ -51,7 +51,7 @@ const nav = lang === 'zh'
   : [{ id: 'overview', label: 'Overview' }, { id: 'recent', label: 'Recent contributions' }, { id: 'cases', label: 'Case studies' }, { id: 'all-prs', label: 'Every pull request' }];
 ---
 <BaseLayout lang={lang} path="/open-source/" title={pg.k} description={pg.p}>
-  <PageHead k={pg.k} h={pg.h} p={pg.p} />
+  <PageHead k={pg.k} h={pg.h} />
   <SubNav items={nav} label={pg.k} />
   <div class="wrap page-body">
     <section class="sec" id="overview">
@@ -81,7 +81,6 @@ const nav = lang === 'zh'
 
     <section class="sec" id="cases">
       <div class="sec-h"><h2>{nav[2].label}</h2></div>
-      <p class="sec-intro">{lang === 'zh' ? '左侧是我的 PR 里的结果；右侧是维护者随后做了什么。' : 'Left: the results from my PR. Right: what the maintainers did with it.'}</p>
       <CaseStudies lang={lang} />
     </section>
 

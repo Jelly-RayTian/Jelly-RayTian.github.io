@@ -5,7 +5,7 @@ import Entry from '../../../components/Entry.astro';
 import { getCollection } from 'astro:content';
 import { localePaths } from '../../../lib/paths';
 import { pages } from '../../../content/data/pages';
-import { security, securityIntro } from '../../../content/data/activities';
+import { security } from '../../../content/data/activities';
 import { route, type Lang } from '../../../i18n/ui';
 export const getStaticPaths = localePaths;
 const { lang } = Astro.props as { lang: Lang };
@@ -16,11 +16,10 @@ const systems = (await getCollection('systems')).filter((s) => s.data.lang === l
 const pvz = systems.find((e) => e.data.pageSlug === 'pvz2-resource-analysis');
 ---
 <BaseLayout lang={lang} path="/security/" title={pg.k} description={pg.p.slice(0, 200)}>
-  <PageHead k={pg.k} h={pg.h} p={pg.p} />
+  <PageHead k={pg.k} h={pg.h} />
   <div class="wrap page-body" style="padding-top:32px">
     <section class="sec" id="advisories">
       <div class="sec-h"><h2>{L('Published advisories', '已公开安全公告')}</h2></div>
-      <p class="sec-intro">{securityIntro[lang]}</p>
       <div class="entries">
         {security[lang].map((a) => <Entry when={a.when} title={a.title} href={a.href} role={a.role} sub={a.sub} bullets={a.bullets} links={a.links} />)}
       </div>

@@ -24,7 +24,7 @@ const items = [
 ];
 ---
 <BaseLayout lang={lang} path="/projects/" title={pg.k} description={pg.p}>
-  <PageHead k={pg.k} h={pg.h} p={pg.p} />
+  <PageHead k={pg.k} h={pg.h} />
   <SubNav items={items} label={pg.k} />
   <div class="wrap page-body">
     <section class="sec" id="featured">
@@ -33,7 +33,6 @@ const items = [
     </section>
     <section class="sec" id="hackathons">
       <div class="sec-h"><h2>{items[1].label}</h2></div>
-      <p class="sec-intro">{zh ? '在黑客松上和团队一起做的项目，写明了我负责的部分。' : 'Team projects built at hackathons, with my part stated on each page.'}</p>
       <div class="pgrid">{hackathon.map((p) => <ProjectCard p={p} lang={lang} />)}</div>
     </section>
     <section class="sec" id="more">
@@ -42,7 +41,6 @@ const items = [
     </section>
     <section class="sec" id="course">
       <div class="sec-h"><h2>{items[3].label}</h2></div>
-      <p class="sec-intro">{zh ? '为课程完成的团队构想。' : 'Team concepts written for courses.'}</p>
       <div class="pgrid">{course.map((p) => <ProjectCard p={p} lang={lang} small />)}</div>
     </section>
   </div>

@@ -251,7 +251,6 @@ const profile = [
 
       <section class="sec" id="skills">
         <div class="sec-h"><h2>{L('Skills', '技能')}</h2></div>
-        <p class="sec-intro">{h.skillsP}</p>
         <dl class="skills">
           {content.skills.map((s) => <div><dt>{s.label[lang]}</dt><dd>{s.items[lang]}</dd></div>)}
           <div><dt>{t(lang, 'languagesLabel')}</dt><dd>{content.languages[lang]}</dd></div>

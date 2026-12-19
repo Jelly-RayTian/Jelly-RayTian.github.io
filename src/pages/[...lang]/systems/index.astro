@@ -17,7 +17,7 @@ const items = (await getCollection('systems')).filter((e) => e.data.lang === lan
 const outcome = (e: (typeof items)[number]) => e.data.glance.find((g) => g.k === 'Outcome' || g.k === '结果');
 ---
 <BaseLayout lang={lang} path="/systems/" title={pg.k} description={pg.p.slice(0, 200)}>
-  <PageHead k={pg.k} h={pg.h} p={pg.p} />
+  <PageHead k={pg.k} h={pg.h} />
   <div class="wrap page-body" style="padding-top:32px">
     <section class="sec" id="published">
       <div class="sec-h"><h2>{L('Published', '已发表')}</h2></div>
