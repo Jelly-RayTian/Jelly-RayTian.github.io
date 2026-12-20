@@ -942,7 +942,7 @@
    "number": 3204,
    "url": "https://github.com/sherlock-project/sherlock/pull/3204",
    "title": "Use Chess.com public API for profile detection",
-   "status": "open",
+   "status": "merged",
    "summary": "Use Chess.com public API for profile detection"
   },
   {
