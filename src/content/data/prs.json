@@ -278,7 +278,7 @@
    "number": 349,
    "url": "https://github.com/pallets-eco/croniter/pull/349",
    "title": "fix: reject invalid ret_type in croniter_range",
-   "status": "open",
+   "status": "merged",
    "summary": "fix: reject invalid ret_type in croniter_range"
   },
   {
