@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-19",
+ "generated_on": "2026-12-20",
  "prs": [
   {
    "repo": "adaltas/node-csv",
@@ -170,6 +170,14 @@
    "summary": "Restore a file to the version of a selected commit from file history"
   },
   {
+   "repo": "ics-py/ics-py",
+   "number": 447,
+   "url": "https://github.com/ics-py/ics-py/pull/447",
+   "title": "Fix Event.transparent serialization to TRANSP",
+   "status": "open",
+   "summary": "Fix Event.transparent serialization to TRANSP"
+  },
+  {
    "repo": "ietf-tools/datatracker",
    "number": 12231,
    "url": "https://github.com/ietf-tools/datatracker/pull/12231",
@@ -184,6 +192,14 @@
    "title": "Handle ordinal and comma-grouped strings in number_to_words threshold (fixes #316)",
    "status": "open",
    "summary": "Handle ordinal and comma-grouped strings in number_to_words threshold (fixes #316)"
+  },
+  {
+   "repo": "jawah/charset_normalizer",
+   "number": 858,
+   "url": "https://github.com/jawah/charset_normalizer/pull/858",
+   "title": "fix: validate steps and chunk_size in from_bytes",
+   "status": "open",
+   "summary": "fix: validate steps and chunk_size in from_bytes"
   },
   {
    "repo": "krisk/Fuse",
@@ -256,6 +272,14 @@
    "title": "test(backend): add DictVectorizer conformance cases",
    "status": "open",
    "summary": "test(backend): add DictVectorizer conformance cases"
+  },
+  {
+   "repo": "pallets-eco/croniter",
+   "number": 349,
+   "url": "https://github.com/pallets-eco/croniter/pull/349",
+   "title": "fix: reject invalid ret_type in croniter_range",
+   "status": "open",
+   "summary": "fix: reject invalid ret_type in croniter_range"
   },
   {
    "repo": "PDFCraftTool/pdfcraft",
