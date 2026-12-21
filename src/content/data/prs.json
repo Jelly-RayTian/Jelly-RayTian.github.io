@@ -130,6 +130,14 @@
    "summary": "feat(desktop): add a native macOS Settings menu item"
   },
   {
+   "repo": "encode/httpx",
+   "number": 3973,
+   "url": "https://github.com/encode/httpx/pull/3973",
+   "title": "Decode IDNA host labels in any position, not just the leading label",
+   "status": "open",
+   "summary": "Decode IDNA host labels in any position, not just the leading label"
+  },
+  {
    "repo": "estellathy06/coursepack-ai",
    "number": 1,
    "url": "https://github.com/estellathy06/coursepack-ai/pull/1",
@@ -210,6 +218,14 @@
    "summary": "fix: validate steps and chunk_size in from_bytes"
   },
   {
+   "repo": "jshttp/cookie",
+   "number": 302,
+   "url": "https://github.com/jshttp/cookie/pull/302",
+   "title": "fix: parse a lone \"=\" as an empty-name, empty-value cookie",
+   "status": "open",
+   "summary": "fix: parse a lone \"=\" as an empty-name, empty-value cookie"
+  },
+  {
    "repo": "krisk/Fuse",
    "number": 880,
    "url": "https://github.com/krisk/Fuse/pull/880",
@@ -240,6 +256,22 @@
    "title": "Block duplicate macOS installs during preflight",
    "status": "merged",
    "summary": "Ignores a second tap on Install while the first install is still preparing, so two installs cannot start."
+  },
+  {
+   "repo": "markedjs/marked",
+   "number": 4488,
+   "url": "https://github.com/markedjs/marked/pull/4488",
+   "title": "fix: do not treat an escaped backtick as a code span in link labels",
+   "status": "open",
+   "summary": "fix: do not treat an escaped backtick as a code span in link labels"
+  },
+  {
+   "repo": "marshmallow-code/marshmallow",
+   "number": 3153,
+   "url": "https://github.com/marshmallow-code/marshmallow/pull/3153",
+   "title": "Keep empty valid_data from failed List/Nested fields",
+   "status": "closed_unverified",
+   "summary": "Keep empty valid_data from failed List/Nested fields"
   },
   {
    "repo": "martinblech/xmltodict",
@@ -1048,6 +1080,14 @@
    "title": "Reject too few values for fixed-length tuple hints in value_to_type",
    "status": "closed_unverified",
    "summary": "Reject too few values for fixed-length tuple hints in value_to_type"
+  },
+  {
+   "repo": "unjs/destr",
+   "number": 192,
+   "url": "https://github.com/unjs/destr/pull/192",
+   "title": "fix: validate quoted strings in strict mode",
+   "status": "open",
+   "summary": "fix: validate quoted strings in strict mode"
   },
   {
    "repo": "vslinko/obsidian-outliner",
