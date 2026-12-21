@@ -130,6 +130,14 @@
    "summary": "feat(desktop): add a native macOS Settings menu item"
   },
   {
+   "repo": "EmuKit/emukit",
+   "number": 500,
+   "url": "https://github.com/EmuKit/emukit/pull/500",
+   "title": "Fix mean-gradient shape for multi-output GPy models",
+   "status": "open",
+   "summary": "Fix mean-gradient shape for multi-output GPy models"
+  },
+  {
    "repo": "encode/httpx",
    "number": 3973,
    "url": "https://github.com/encode/httpx/pull/3973",
@@ -298,12 +306,28 @@
    "summary": "Fix StringStreamer prototype inheritance"
   },
   {
+   "repo": "mirumee/ariadne",
+   "number": 1350,
+   "url": "https://github.com/mirumee/ariadne/pull/1350",
+   "title": "fix: return HTTP 200 for Flask field execution errors",
+   "status": "open",
+   "summary": "fix: return HTTP 200 for Flask field execution errors"
+  },
+  {
    "repo": "mozilla/multi-account-containers",
    "number": 2965,
    "url": "https://github.com/mozilla/multi-account-containers/pull/2965",
    "title": "Fix #2871: keep privileged tabs when using the Reopen in Container shortcut",
    "status": "open",
    "summary": "Fix #2871: keep privileged tabs when using the Reopen in Container shortcut"
+  },
+  {
+   "repo": "octanejs/octane",
+   "number": 3812,
+   "url": "https://github.com/octanejs/octane/pull/3812",
+   "title": "fix(data): retain the latest queued value across failed refreshes",
+   "status": "open",
+   "summary": "fix(data): retain the latest queued value across failed refreshes"
   },
   {
    "repo": "onnx/onnx",
@@ -978,6 +1002,22 @@
    "summary": "Keep CDATA content in TextOnlyScrubber instead of dropping it"
   },
   {
+   "repo": "rasbt/mlxtend",
+   "number": 1360,
+   "url": "https://github.com/rasbt/mlxtend/pull/1360",
+   "title": "Report progress during parallel exhaustive feature selection",
+   "status": "open",
+   "summary": "Report progress during parallel exhaustive feature selection"
+  },
+  {
+   "repo": "realdennis/md2pdf",
+   "number": 129,
+   "url": "https://github.com/realdennis/md2pdf/pull/129",
+   "title": "fix: preserve horizontal rules in printed PDFs",
+   "status": "open",
+   "summary": "fix: preserve horizontal rules in printed PDFs"
+  },
+  {
    "repo": "restic/rest-server",
    "number": 431,
    "url": "https://github.com/restic/rest-server/pull/431",
@@ -1082,11 +1122,19 @@
    "summary": "Reject too few values for fixed-length tuple hints in value_to_type"
   },
   {
+   "repo": "typicode/husky",
+   "number": 1656,
+   "url": "https://github.com/typicode/husky/pull/1656",
+   "title": "fix: handle help and version flags without installing hooks",
+   "status": "open",
+   "summary": "fix: handle help and version flags without installing hooks"
+  },
+  {
    "repo": "unjs/destr",
    "number": 192,
    "url": "https://github.com/unjs/destr/pull/192",
    "title": "fix: validate quoted strings in strict mode",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "fix: validate quoted strings in strict mode"
   },
   {
@@ -1104,6 +1152,14 @@
    "title": "feat(nats_object_store): add ignore_deletes and meta_only to the input",
    "status": "open",
    "summary": "feat(nats_object_store): add ignore_deletes and meta_only to the input"
+  },
+  {
+   "repo": "web-scrobbler/web-scrobbler",
+   "number": 6418,
+   "url": "https://github.com/web-scrobbler/web-scrobbler/pull/6418",
+   "title": "fix(cache): report cached scrobble batch results",
+   "status": "open",
+   "summary": "fix(cache): report cached scrobble batch results"
   },
   {
    "repo": "willfaust/Madeira",
@@ -1232,6 +1288,14 @@
    "title": "fix(zb_io): add the formula shim helpers openssl@3 needs to build from source",
    "status": "open",
    "summary": "fix(zb_io): add the formula shim helpers openssl@3 needs to build from source"
+  },
+  {
+   "repo": "zsh-users/zsh-autosuggestions",
+   "number": 874,
+   "url": "https://github.com/zsh-users/zsh-autosuggestions/pull/874",
+   "title": "Forward arguments to wrapped built-in widgets",
+   "status": "open",
+   "summary": "Forward arguments to wrapped built-in widgets"
   }
  ]
 }
