@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "prs": [
   {
    "repo": "adaltas/node-csv",
@@ -152,6 +152,14 @@
    "title": "Fix `get_bool` ignoring boolean strings with surrounding whitespace",
    "status": "open",
    "summary": "Fix `get_bool` ignoring boolean strings with surrounding whitespace"
+  },
+  {
+   "repo": "fb55/htmlparser2",
+   "number": 2621,
+   "url": "https://github.com/fb55/htmlparser2/pull/2621",
+   "title": "fix(parser): implicitly close <caption> when table content opens",
+   "status": "open",
+   "summary": "fix(parser): implicitly close <caption> when table content opens"
   },
   {
    "repo": "garethgeorge/backrest",
@@ -872,6 +880,22 @@
    "title": "Don't extend the prompt frame to the bottom of the screen",
    "status": "open",
    "summary": "Don't extend the prompt frame to the bottom of the screen"
+  },
+  {
+   "repo": "pyparsing/pyparsing",
+   "number": 788,
+   "url": "https://github.com/pyparsing/pyparsing/pull/788",
+   "title": "Fix one_of(as_keyword=True) boundaries for symbols with non-word edges",
+   "status": "open",
+   "summary": "Fix one_of(as_keyword=True) boundaries for symbols with non-word edges"
+  },
+  {
+   "repo": "pyparsing/pyparsing",
+   "number": 789,
+   "url": "https://github.com/pyparsing/pyparsing/pull/789",
+   "title": "Fail to match a counted_array with a negative count instead of raising ValueError",
+   "status": "open",
+   "summary": "Fail to match a counted_array with a negative count instead of raising ValueError"
   },
   {
    "repo": "python-lsp/python-lsp-server",
