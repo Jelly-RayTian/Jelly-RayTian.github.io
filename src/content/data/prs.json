@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "prs": [
   {
    "repo": "adaltas/node-csv",
@@ -210,6 +210,14 @@
    "summary": "fix: sort RFCs on person profiles by RFC number"
   },
   {
+   "repo": "inikulin/parse5",
+   "number": 1991,
+   "url": "https://github.com/inikulin/parse5/pull/1991",
+   "title": "fix(serializer): keep a leading newline in pre, textarea and listing",
+   "status": "open",
+   "summary": "fix(serializer): keep a leading newline in pre, textarea and listing"
+  },
+  {
    "repo": "jaraco/inflect",
    "number": 340,
    "url": "https://github.com/jaraco/inflect/pull/340",
@@ -240,6 +248,14 @@
    "title": "fix(search): allow standalone $path leaf in logical queries",
    "status": "open",
    "summary": "fix(search): allow standalone $path leaf in logical queries"
+  },
+  {
+   "repo": "lepture/mistune",
+   "number": 591,
+   "url": "https://github.com/lepture/mistune/pull/591",
+   "title": "fix(url): do not include trailing ! ? * _ ~ in bare URLs",
+   "status": "open",
+   "summary": "fix(url): do not include trailing ! ? * _ ~ in bare URLs"
   },
   {
    "repo": "Leviidev/Henge",
@@ -320,6 +336,14 @@
    "title": "Fix #2871: keep privileged tabs when using the Reopen in Container shortcut",
    "status": "open",
    "summary": "Fix #2871: keep privileged tabs when using the Reopen in Container shortcut"
+  },
+  {
+   "repo": "neilotoole/sq",
+   "number": 2116,
+   "url": "https://github.com/neilotoole/sq/pull/2116",
+   "title": "Complete CSV delimiter names in sq config set",
+   "status": "open",
+   "summary": "Complete CSV delimiter names in sq config set"
   },
   {
    "repo": "octanejs/octane",
@@ -918,7 +942,7 @@
    "number": 24384,
    "url": "https://github.com/PrefectHQ/prefect/pull/24384",
    "title": "End the OpenTelemetry span of a sync task run that times out",
-   "status": "open",
+   "status": "merged",
    "summary": "End the OpenTelemetry span of a sync task run that times out"
   },
   {
@@ -926,7 +950,7 @@
    "number": 24385,
    "url": "https://github.com/PrefectHQ/prefect/pull/24385",
    "title": "Retry the hosted API server health check after a request timeout",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "Retry the hosted API server health check after a request timeout"
   },
   {
@@ -952,6 +976,14 @@
    "title": "Fail to match a counted_array with a negative count instead of raising ValueError",
    "status": "open",
    "summary": "Fail to match a counted_array with a negative count instead of raising ValueError"
+  },
+  {
+   "repo": "python-babel/babel",
+   "number": 1627,
+   "url": "https://github.com/python-babel/babel/pull/1627",
+   "title": "Normalize locale names in localedata.load() like exists() does",
+   "status": "open",
+   "summary": "Normalize locale names in localedata.load() like exists() does"
   },
   {
    "repo": "python-lsp/python-lsp-server",
