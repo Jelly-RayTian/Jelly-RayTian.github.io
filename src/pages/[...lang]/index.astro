@@ -24,6 +24,7 @@ const ossRepos = repos
   .slice(0, 4);
 const merged = prs.filter((p) => p.status === 'merged').length;
 const inMainTotal = prs.filter((p) => p.status === 'squashed' || p.status === 'consolidated').length;
+const landed = merged + inMainTotal;
 const projectCount = (await getCollection('projects')).filter((p) => p.data.lang === lang).length;
 const proj = (slug: string) => route(lang, `/projects/${slug}/`);
 
@@ -80,7 +81,7 @@ const ossDesc: Record<string, { name: string; d: string; b: string }> = {
 const facts = [
   { v: String(publications[lang].length), l: L('Zenodo DOI papers & reports', '篇 DOI 论文与技术报告') },
   { v: L('3M+', '302万+'), l: L('Bilibili channel total plays', 'Bilibili 自媒体累计播放') },
-  { v: String(merged), l: L('merged pull requests', '个已合并 PR') },
+  { v: String(landed), l: L('external PRs landed in main', '个外部 PR 合入主分支') },
   { v: '4', l: L('hackathon prizes', '项黑客松获奖') },
 ];
 
@@ -230,7 +231,7 @@ const profile = [
 
       <section class="sec" id="open-source">
         <div class="sec-h"><h2>{L('Open-source contributions', '开源贡献')}</h2><a class="arrow-link" href={route(lang, '/open-source/')}>{L('Every pull request', '全部 PR')} →</a></div>
-        <p class="sec-intro">{L(`${merged} pull requests merged on GitHub, plus ${inMainTotal} applied to main by maintainers. Top 4 repositories below.`, `在 GitHub 上共合并 ${merged} 个 PR，另有 ${inMainTotal} 个由维护者整合进主分支。下方列出前 4 个核心仓库。`)}</p>
+        <p class="sec-intro">{L(`${landed} external PRs landed in main (${merged} merged on GitHub, ${inMainTotal} applied to main by maintainers). Top 4 repositories below.`, `共 ${landed} 个外部 PR 已合入主分支（${merged} 个直接合并，${inMainTotal} 个由维护者整合进 main）。下方列出前 4 个核心仓库。`)}</p>
         <div class="repos">
           {ossRepos.map((r) => { const st = repoStats(r); const o = ossDesc[r] ?? { name: r, d: '', b: '' }; return (
             <a class="repo" href={`https://github.com/${r}/pulls?q=author%3AJelly-RayTian`}>
