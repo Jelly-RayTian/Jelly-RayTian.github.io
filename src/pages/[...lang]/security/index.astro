@@ -6,6 +6,7 @@ import { getCollection } from 'astro:content';
 import { localePaths } from '../../../lib/paths';
 import { pages } from '../../../content/data/pages';
 import { security } from '../../../content/data/activities';
+import { localMonth } from '../../../lib/data';
 import { route, type Lang } from '../../../i18n/ui';
 export const getStaticPaths = localePaths;
 const { lang } = Astro.props as { lang: Lang };
@@ -29,7 +30,7 @@ const pvz = systems.find((e) => e.data.pageSlug === 'pvz2-resource-analysis');
       <section class="sec" id="related">
         <div class="sec-h"><h2>{L('Related write-ups', '相关研究文章')}</h2><a class="arrow-link" href={route(lang, '/systems/')}>{L('All research', '全部研究')} →</a></div>
         <div class="entries">
-          <Entry when={pvz.data.updated} title={pvz.data.title} href={route(lang, `/systems/${pvz.data.pageSlug}/`)} sub={pvz.data.subtitle} desc={pvz.data.summary} />
+          <Entry when={pvz.data.updated ? localMonth(pvz.data.updated, lang) : undefined} title={pvz.data.title} href={route(lang, `/systems/${pvz.data.pageSlug}/`)} sub={pvz.data.subtitle} desc={pvz.data.summary} />
         </div>
       </section>
     )}

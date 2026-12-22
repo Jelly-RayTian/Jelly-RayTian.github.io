@@ -15,6 +15,7 @@ const L = (en: string, cn: string) => (zh ? cn : en);
 const pg = pages[lang].systems;
 const items = (await getCollection('systems')).filter((e) => e.data.lang === lang).sort((a, b) => a.data.order - b.data.order);
 const outcome = (e: (typeof items)[number]) => e.data.glance.find((g) => g.k === 'Outcome' || g.k === '结果');
+const whenFor = (e: (typeof items)[number]) => e.data.glance.find((g) => g.k === 'Period' || g.k === '时期')?.v ?? (e.data.updated ? localMonth(e.data.updated, lang) : undefined);
 ---
 <BaseLayout lang={lang} path="/systems/" title={pg.k} description={pg.p.slice(0, 200)}>
   <PageHead k={pg.k} h={pg.h} />
@@ -32,7 +33,7 @@ const outcome = (e: (typeof items)[number]) => e.data.glance.find((g) => g.k ===
       <div class="entries">
         {items.map((e) => {
           const o = outcome(e);
-          return <Entry title={e.data.title} href={route(lang, `/systems/${e.data.pageSlug}/`)} sub={e.data.subtitle} desc={e.data.summary} note={o ? `${o.k}: ${o.v}` : undefined} when={e.data.updated} />;
+          return <Entry title={e.data.title} href={route(lang, `/systems/${e.data.pageSlug}/`)} sub={e.data.subtitle} desc={e.data.summary} note={o ? `${o.k}: ${o.v}` : undefined} when={whenFor(e)} />;
         })}
       </div>
     </section>
