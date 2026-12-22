@@ -342,8 +342,16 @@
    "number": 2116,
    "url": "https://github.com/neilotoole/sq/pull/2116",
    "title": "Complete CSV delimiter names in sq config set",
-   "status": "open",
+   "status": "merged",
    "summary": "Complete CSV delimiter names in sq config set"
+  },
+  {
+   "repo": "neilotoole/sq",
+   "number": 2172,
+   "url": "https://github.com/neilotoole/sq/pull/2172",
+   "title": "Unify SQL and SLQ insert error prefixes",
+   "status": "open",
+   "summary": "Unify SQL and SLQ insert error prefixes"
   },
   {
    "repo": "octanejs/octane",
@@ -982,7 +990,7 @@
    "number": 1627,
    "url": "https://github.com/python-babel/babel/pull/1627",
    "title": "Normalize locale names in localedata.load() like exists() does",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "Normalize locale names in localedata.load() like exists() does"
   },
   {
@@ -1174,7 +1182,7 @@
    "number": 682,
    "url": "https://github.com/vslinko/obsidian-outliner/pull/682",
    "title": "test: exercise checkbox cursor placement with real parsed coordinates",
-   "status": "open",
+   "status": "merged",
    "summary": "test: exercise checkbox cursor placement with real parsed coordinates"
   },
   {
