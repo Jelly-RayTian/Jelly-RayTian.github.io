@@ -8,6 +8,7 @@ order: 6.5
 featured: false
 stack: "Python · SQLite · WebSocket"
 period: "2026 年 11 月至今"
+image: "/assets/quantlab-dashboard.png"
 status: "个人研究工具；只做模拟交易，不使用交易所密钥或真实资金。"
 links: [{"label": "源码", "url": "https://github.com/Jelly-RayTian/QuantLab"}]
 ---

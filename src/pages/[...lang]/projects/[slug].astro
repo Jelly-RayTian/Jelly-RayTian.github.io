@@ -38,7 +38,6 @@ const projectLd = {
       <p>{d.summary}</p>
       {d.stack && <div class="tags">{d.stack.split(/\s*·\s*/).map((x) => <span class="tag">{x}</span>)}</div>}
     </header>
-    {d.status && <p class="statusline"><span class="dot" aria-hidden="true"></span><span>{d.status}</span></p>}
     {d.links.length > 0 && (
       <div class="btns" style="margin:18px 0 4px">{d.links.map((l, i) => <a class={i === 0 ? 'btn primary' : 'btn'} href={l.url}>{l.label} ↗</a>)}</div>
     )}

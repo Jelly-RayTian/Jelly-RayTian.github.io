@@ -8,6 +8,7 @@ order: 6.5
 featured: false
 stack: "Python · SQLite · WebSocket"
 period: "Nov 2026 – present"
+image: "/assets/quantlab-dashboard.png"
 status: "Personal research tooling; paper trading only, no exchange keys or real funds."
 links: [{"label": "Source", "url": "https://github.com/Jelly-RayTian/QuantLab"}]
 ---
