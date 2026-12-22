@@ -50,6 +50,14 @@
    "summary": "Raise BoxError for empty or missing CSV input instead of IndexError/TypeError"
   },
   {
+   "repo": "cloudtools/troposphere",
+   "number": 2389,
+   "url": "https://github.com/cloudtools/troposphere/pull/2389",
+   "title": "Fix Template.to_json indent type annotation",
+   "status": "open",
+   "summary": "Fix Template.to_json indent type annotation"
+  },
+  {
    "repo": "DaKheera47/job-ops",
    "number": 787,
    "url": "https://github.com/DaKheera47/job-ops/pull/787",
@@ -1190,7 +1198,7 @@
    "number": 1243,
    "url": "https://github.com/warpstreamlabs/bento/pull/1243",
    "title": "feat(nats_object_store): add ignore_deletes and meta_only to the input",
-   "status": "open",
+   "status": "merged",
    "summary": "feat(nats_object_store): add ignore_deletes and meta_only to the input"
   },
   {
