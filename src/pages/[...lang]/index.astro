@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
 import { localePaths } from '../../lib/paths';
 import { home } from '../../content/data/pages';
 import { work } from '../../content/data/work';
@@ -23,6 +24,7 @@ const ossRepos = repos
   .slice(0, 4);
 const merged = prs.filter((p) => p.status === 'merged').length;
 const inMainTotal = prs.filter((p) => p.status === 'squashed' || p.status === 'consolidated').length;
+const projectCount = (await getCollection('projects')).filter((p) => p.data.lang === lang).length;
 const proj = (slug: string) => route(lang, `/projects/${slug}/`);
 
 const projects = [
@@ -220,7 +222,7 @@ const profile = [
       </section>
 
       <section class="sec" id="projects">
-        <div class="sec-h"><h2>{L('Selected projects', '重点项目')}</h2><a class="arrow-link" href={route(lang, '/projects/')}>{L('All 16 projects', '全部 16 个项目')} →</a></div>
+        <div class="sec-h"><h2>{L('Selected projects', '重点项目')}</h2><a class="arrow-link" href={route(lang, '/projects/')}>{L(`All ${projectCount} projects`, `全部 ${projectCount} 个项目`)} →</a></div>
         <div class="entries">
           {projects.map((p) => <Entry when={p.date} title={p.name} href={p.href} sub={p.sub} desc={p.desc} />)}
         </div>
