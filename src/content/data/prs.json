@@ -54,7 +54,7 @@
    "number": 2389,
    "url": "https://github.com/cloudtools/troposphere/pull/2389",
    "title": "Fix Template.to_json indent type annotation",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "Fix Template.to_json indent type annotation"
   },
   {
@@ -1168,6 +1168,14 @@
    "title": "Reject too few values for fixed-length tuple hints in value_to_type",
    "status": "closed_unverified",
    "summary": "Reject too few values for fixed-length tuple hints in value_to_type"
+  },
+  {
+   "repo": "tomerfiliba/plumbum",
+   "number": 888,
+   "url": "https://github.com/tomerfiliba/plumbum/pull/888",
+   "title": "Fix Pyright override diagnostics for Application.main",
+   "status": "open",
+   "summary": "Fix Pyright override diagnostics for Application.main"
   },
   {
    "repo": "typicode/husky",
