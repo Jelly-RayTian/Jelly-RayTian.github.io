@@ -1246,7 +1246,7 @@
    "number": 2391,
    "url": "https://github.com/websockets/ws/pull/2391",
    "title": "[fix] Finish the stream if the websocket is terminated",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "[fix] Finish the stream if the websocket is terminated"
   },
   {
