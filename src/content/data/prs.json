@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-22",
+ "generated_on": "2026-12-23",
  "prs": [
   {
    "repo": "adaltas/node-csv",
@@ -248,6 +248,14 @@
    "title": "fix: parse a lone \"=\" as an empty-name, empty-value cookie",
    "status": "open",
    "summary": "fix: parse a lone \"=\" as an empty-name, empty-value cookie"
+  },
+  {
+   "repo": "jsvine/pdfplumber",
+   "number": 1484,
+   "url": "https://github.com/jsvine/pdfplumber/pull/1484",
+   "title": "Fix to_csv() dropping attributes that appear only on later objects",
+   "status": "open",
+   "summary": "Fix to_csv() dropping attributes that appear only on later objects"
   },
   {
    "repo": "krisk/Fuse",
@@ -978,6 +986,14 @@
    "summary": "Don't extend the prompt frame to the bottom of the screen"
   },
   {
+   "repo": "pygments/pygments",
+   "number": 3659,
+   "url": "https://github.com/pygments/pygments/pull/3659",
+   "title": "Groovy: lex `/` after an operand as division, not a slashy string",
+   "status": "open",
+   "summary": "Groovy: lex `/` after an operand as division, not a slashy string"
+  },
+  {
    "repo": "pyparsing/pyparsing",
    "number": 788,
    "url": "https://github.com/pyparsing/pyparsing/pull/788",
@@ -1194,6 +1210,14 @@
    "summary": "fix: validate quoted strings in strict mode"
   },
   {
+   "repo": "version-fox/vfox",
+   "number": 1117,
+   "url": "https://github.com/version-fox/vfox/pull/1117",
+   "title": "fix(upgrade): use published archive names on 32-bit platforms",
+   "status": "open",
+   "summary": "fix(upgrade): use published archive names on 32-bit platforms"
+  },
+  {
    "repo": "vslinko/obsidian-outliner",
    "number": 682,
    "url": "https://github.com/vslinko/obsidian-outliner/pull/682",
@@ -1216,6 +1240,14 @@
    "title": "fix(cache): report cached scrobble batch results",
    "status": "open",
    "summary": "fix(cache): report cached scrobble batch results"
+  },
+  {
+   "repo": "websockets/ws",
+   "number": 2391,
+   "url": "https://github.com/websockets/ws/pull/2391",
+   "title": "[fix] Finish the stream if the websocket is terminated",
+   "status": "open",
+   "summary": "[fix] Finish the stream if the websocket is terminated"
   },
   {
    "repo": "willfaust/Madeira",
