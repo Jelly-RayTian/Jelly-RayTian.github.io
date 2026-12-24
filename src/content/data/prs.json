@@ -62,7 +62,7 @@
    "number": 491,
    "url": "https://github.com/chardet/chardet/pull/491",
    "title": "Reject a bare encoding name passed as include/exclude_encodings",
-   "status": "open",
+   "status": "merged",
    "summary": "Reject a bare encoding name passed as include/exclude_encodings"
   },
   {
@@ -70,7 +70,7 @@
    "number": 492,
    "url": "https://github.com/chardet/chardet/pull/492",
    "title": "Exit quietly when the output pipe closes early",
-   "status": "open",
+   "status": "merged",
    "summary": "Exit quietly when the output pipe closes early"
   },
   {
