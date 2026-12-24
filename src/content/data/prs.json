@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-23",
+ "generated_on": "2026-12-24",
  "prs": [
   {
    "repo": "adaltas/node-csv",
@@ -34,6 +34,14 @@
    "summary": "Honor an explicit max_valid=0 in SomeOf"
   },
   {
+   "repo": "AMAP-ML/LongHorizon-Harness",
+   "number": 112,
+   "url": "https://github.com/AMAP-ML/LongHorizon-Harness/pull/112",
+   "title": "fix(web): mark roles not invoked in terminal runs as skipped",
+   "status": "open",
+   "summary": "fix(web): mark roles not invoked in terminal runs as skipped"
+  },
+  {
    "repo": "BerriAI/litellm",
    "number": 58248,
    "url": "https://github.com/BerriAI/litellm/pull/58248",
@@ -46,7 +54,7 @@
    "number": 395,
    "url": "https://github.com/cdgriffith/Box/pull/395",
    "title": "Raise BoxError for empty or missing CSV input instead of IndexError/TypeError",
-   "status": "open",
+   "status": "merged",
    "summary": "Raise BoxError for empty or missing CSV input instead of IndexError/TypeError"
   },
   {
@@ -224,6 +232,14 @@
    "title": "fix(serializer): keep a leading newline in pre, textarea and listing",
    "status": "open",
    "summary": "fix(serializer): keep a leading newline in pre, textarea and listing"
+  },
+  {
+   "repo": "ipython/traitlets",
+   "number": 1024,
+   "url": "https://github.com/ipython/traitlets/pull/1024",
+   "title": "Avoid exponential growth when merging lazy config values 🤖🤖",
+   "status": "open",
+   "summary": "Avoid exponential growth when merging lazy config values 🤖🤖"
   },
   {
    "repo": "jaraco/inflect",
@@ -1024,6 +1040,14 @@
    "title": "Fix release workflow and publish with the PyPA action",
    "status": "open",
    "summary": "Fix release workflow and publish with the PyPA action"
+  },
+  {
+   "repo": "python-zeroconf/python-zeroconf",
+   "number": 1966,
+   "url": "https://github.com/python-zeroconf/python-zeroconf/pull/1966",
+   "title": "fix: keep startup future alive when a waiter is cancelled",
+   "status": "open",
+   "summary": "fix: keep startup future alive when a waiter is cancelled"
   },
   {
    "repo": "pytoolz/toolz",
