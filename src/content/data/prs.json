@@ -58,6 +58,30 @@
    "summary": "Raise BoxError for empty or missing CSV input instead of IndexError/TypeError"
   },
   {
+   "repo": "chardet/chardet",
+   "number": 491,
+   "url": "https://github.com/chardet/chardet/pull/491",
+   "title": "Reject a bare encoding name passed as include/exclude_encodings",
+   "status": "open",
+   "summary": "Reject a bare encoding name passed as include/exclude_encodings"
+  },
+  {
+   "repo": "chardet/chardet",
+   "number": 492,
+   "url": "https://github.com/chardet/chardet/pull/492",
+   "title": "Exit quietly when the output pipe closes early",
+   "status": "open",
+   "summary": "Exit quietly when the output pipe closes early"
+  },
+  {
+   "repo": "cheeriojs/cheerio",
+   "number": 5931,
+   "url": "https://github.com/cheeriojs/cheerio/pull/5931",
+   "title": "fix(forms): include controls associated via the form attribute in serializeArray()",
+   "status": "open",
+   "summary": "fix(forms): include controls associated via the form attribute in serializeArray()"
+  },
+  {
    "repo": "cloudtools/troposphere",
    "number": 2389,
    "url": "https://github.com/cloudtools/troposphere/pull/2389",
@@ -138,6 +162,22 @@
    "summary": ""
   },
   {
+   "repo": "debug-js/debug",
+   "number": 1074,
+   "url": "https://github.com/debug-js/debug/pull/1074",
+   "title": "fix: keep the fractional part of %d in the browser",
+   "status": "open",
+   "summary": "fix: keep the fractional part of %d in the browser"
+  },
+  {
+   "repo": "django-commons/django-model-utils",
+   "number": 689,
+   "url": "https://github.com/django-commons/django-model-utils/pull/689",
+   "title": "Preserve identifiers and subclass type in Choices.__add__",
+   "status": "open",
+   "summary": "Preserve identifiers and subclass type in Choices.__add__"
+  },
+  {
    "repo": "dongdongbh/Mindwtr",
    "number": 1610,
    "url": "https://github.com/dongdongbh/Mindwtr/pull/1610",
@@ -186,6 +226,14 @@
    "summary": "Fix `get_bool` ignoring boolean strings with surrounding whitespace"
   },
   {
+   "repo": "fastapi/typer",
+   "number": 2064,
+   "url": "https://github.com/fastapi/typer/pull/2064",
+   "title": "Raise AnnotatedParamWithDefaultValueError for Option(None) in Annotated",
+   "status": "open",
+   "summary": "Raise AnnotatedParamWithDefaultValueError for Option(None) in Annotated"
+  },
+  {
    "repo": "fb55/htmlparser2",
    "number": 2621,
    "url": "https://github.com/fb55/htmlparser2/pull/2621",
@@ -210,6 +258,14 @@
    "summary": "Restore a file to the version of a selected commit from file history"
   },
   {
+   "repo": "guessit-io/guessit",
+   "number": 1107,
+   "url": "https://github.com/guessit-io/guessit/pull/1107",
+   "title": "fix(episodes): stop deriving seasons from release years",
+   "status": "open",
+   "summary": "fix(episodes): stop deriving seasons from release years"
+  },
+  {
    "repo": "ics-py/ics-py",
    "number": 447,
    "url": "https://github.com/ics-py/ics-py/pull/447",
@@ -226,6 +282,14 @@
    "summary": "fix: sort RFCs on person profiles by RFC number"
   },
   {
+   "repo": "imageio/imageio",
+   "number": 1308,
+   "url": "https://github.com/imageio/imageio/pull/1308",
+   "title": "BUG: Report Pillow metadata shape as (height, width)",
+   "status": "open",
+   "summary": "BUG: Report Pillow metadata shape as (height, width)"
+  },
+  {
    "repo": "inikulin/parse5",
    "number": 1991,
    "url": "https://github.com/inikulin/parse5/pull/1991",
@@ -240,6 +304,14 @@
    "title": "Avoid exponential growth when merging lazy config values 🤖🤖",
    "status": "open",
    "summary": "Avoid exponential growth when merging lazy config values 🤖🤖"
+  },
+  {
+   "repo": "jab/bidict",
+   "number": 441,
+   "url": "https://github.com/jab/bidict/pull/441",
+   "title": "Give bidict views a .mapping attribute, like dict views",
+   "status": "open",
+   "summary": "Give bidict views a .mapping attribute, like dict views"
   },
   {
    "repo": "jaraco/inflect",
@@ -272,6 +344,14 @@
    "title": "Fix to_csv() dropping attributes that appear only on later objects",
    "status": "open",
    "summary": "Fix to_csv() dropping attributes that appear only on later objects"
+  },
+  {
+   "repo": "koajs/koa",
+   "number": 2135,
+   "url": "https://github.com/koajs/koa/pull/2135",
+   "title": "fix(response): do not send \"Invalid Date\" for an invalid lastModified",
+   "status": "open",
+   "summary": "fix(response): do not send \"Invalid Date\" for an invalid lastModified"
   },
   {
    "repo": "krisk/Fuse",
@@ -312,6 +392,14 @@
    "title": "Block duplicate macOS installs during preflight",
    "status": "merged",
    "summary": "Ignores a second tap on Install while the first install is still preparing, so two installs cannot start."
+  },
+  {
+   "repo": "lucaong/minisearch",
+   "number": 331,
+   "url": "https://github.com/lucaong/minisearch/pull/331",
+   "title": "fix: register the wildcard symbol in the global symbol registry",
+   "status": "open",
+   "summary": "fix: register the wildcard symbol in the global symbol registry"
   },
   {
    "repo": "markedjs/marked",
@@ -370,6 +458,14 @@
    "summary": "Fix #2871: keep privileged tabs when using the Reopen in Container shortcut"
   },
   {
+   "repo": "mpmath/mpmath",
+   "number": 1308,
+   "url": "https://github.com/mpmath/mpmath/pull/1308",
+   "title": "Raise IndexError for out-of-range row/column in matrix slice indexing",
+   "status": "open",
+   "summary": "Raise IndexError for out-of-range row/column in matrix slice indexing"
+  },
+  {
    "repo": "neilotoole/sq",
    "number": 2116,
    "url": "https://github.com/neilotoole/sq/pull/2116",
@@ -384,6 +480,14 @@
    "title": "Unify SQL and SLQ insert error prefixes",
    "status": "open",
    "summary": "Unify SQL and SLQ insert error prefixes"
+  },
+  {
+   "repo": "NiklasRosenstein/pydoc-markdown",
+   "number": 401,
+   "url": "https://github.com/NiklasRosenstein/pydoc-markdown/pull/401",
+   "title": "Fix Google docstring formatting for extended entries",
+   "status": "open",
+   "summary": "Fix Google docstring formatting for extended entries"
   },
   {
    "repo": "octanejs/octane",
@@ -970,6 +1074,22 @@
    "summary": "Fixes label placement for rotated preset stamps."
   },
   {
+   "repo": "pdfminer/pdfminer.six",
+   "number": 1376,
+   "url": "https://github.com/pdfminer/pdfminer.six/pull/1376",
+   "title": "Fix Plane.find missing objects at negative fractional coordinates",
+   "status": "open",
+   "summary": "Fix Plane.find missing objects at negative fractional coordinates"
+  },
+  {
+   "repo": "pgaskin/kepubify",
+   "number": 126,
+   "url": "https://github.com/pgaskin/kepubify/pull/126",
+   "title": "Preserve the declared EPUB3 cover image",
+   "status": "open",
+   "summary": "Preserve the declared EPUB3 cover image"
+  },
+  {
    "repo": "pimutils/khal",
    "number": 1532,
    "url": "https://github.com/pimutils/khal/pull/1532",
@@ -1002,12 +1122,36 @@
    "summary": "Don't extend the prompt frame to the bottom of the screen"
   },
   {
+   "repo": "py-pdf/fpdf2",
+   "number": 2331,
+   "url": "https://github.com/py-pdf/fpdf2/pull/2331",
+   "title": "Write non-hex PDFString as escaped UTF-16BE instead of unescaped UTF-16LE",
+   "status": "open",
+   "summary": "Write non-hex PDFString as escaped UTF-16BE instead of unescaped UTF-16LE"
+  },
+  {
+   "repo": "PyCQA/isort",
+   "number": 2916,
+   "url": "https://github.com/PyCQA/isort/pull/2916",
+   "title": "identify: do not drop the statement after a bare yield",
+   "status": "open",
+   "summary": "identify: do not drop the statement after a bare yield"
+  },
+  {
    "repo": "pygments/pygments",
    "number": 3659,
    "url": "https://github.com/pygments/pygments/pull/3659",
    "title": "Groovy: lex `/` after an operand as division, not a slashy string",
-   "status": "open",
+   "status": "merged",
    "summary": "Groovy: lex `/` after an operand as division, not a slashy string"
+  },
+  {
+   "repo": "pypa/build",
+   "number": 1340,
+   "url": "https://github.com/pypa/build/pull/1340",
+   "title": "fix: only point the failure hint at --sdist-extract-dir when an sdist is extracted",
+   "status": "open",
+   "summary": "fix: only point the failure hint at --sdist-extract-dir when an sdist is extracted"
   },
   {
    "repo": "pyparsing/pyparsing",
@@ -1040,6 +1184,14 @@
    "title": "Fix release workflow and publish with the PyPA action",
    "status": "open",
    "summary": "Fix release workflow and publish with the PyPA action"
+  },
+  {
+   "repo": "python-validators/validators",
+   "number": 636,
+   "url": "https://github.com/python-validators/validators/pull/636",
+   "title": "Reject base32/base64 encodings with nonzero pad bits",
+   "status": "open",
+   "summary": "Reject base32/base64 encodings with nonzero pad bits"
   },
   {
    "repo": "python-zeroconf/python-zeroconf",
@@ -1114,6 +1266,14 @@
    "summary": "Publish Docker images to the GitHub Container Registry"
   },
   {
+   "repo": "scrapy/parsel",
+   "number": 408,
+   "url": "https://github.com/scrapy/parsel/pull/408",
+   "title": "Return empty attrib and no-op remove_namespaces for non-element selectors",
+   "status": "open",
+   "summary": "Return empty attrib and no-op remove_namespaces for non-element selectors"
+  },
+  {
    "repo": "sharkdp/pastel",
    "number": 331,
    "url": "https://github.com/sharkdp/pastel/pull/331",
@@ -1128,6 +1288,14 @@
    "title": "Use Chess.com public API for profile detection",
    "status": "merged",
    "summary": "Use Chess.com public API for profile detection"
+  },
+  {
+   "repo": "srod/node-minify",
+   "number": 3026,
+   "url": "https://github.com/srod/node-minify/pull/3026",
+   "title": "fix(core): accept inline options for general compressors",
+   "status": "merged",
+   "summary": "fix(core): accept inline options for general compressors"
   },
   {
    "repo": "Suor/funcy",
@@ -1218,6 +1386,14 @@
    "summary": "Fix Pyright override diagnostics for Application.main"
   },
   {
+   "repo": "topydo/topydo",
+   "number": 352,
+   "url": "https://github.com/topydo/topydo/pull/352",
+   "title": "Preserve text IDs in dependency helpers when adding a todo",
+   "status": "open",
+   "summary": "Preserve text IDs in dependency helpers when adding a todo"
+  },
+  {
    "repo": "typicode/husky",
    "number": 1656,
    "url": "https://github.com/typicode/husky/pull/1656",
@@ -1226,12 +1402,28 @@
    "summary": "fix: handle help and version flags without installing hooks"
   },
   {
+   "repo": "unifiedjs/unified",
+   "number": 277,
+   "url": "https://github.com/unifiedjs/unified/pull/277",
+   "title": "fix: do not mutate plugin options of the processor a copy was made from",
+   "status": "open",
+   "summary": "fix: do not mutate plugin options of the processor a copy was made from"
+  },
+  {
    "repo": "unjs/destr",
    "number": 192,
    "url": "https://github.com/unjs/destr/pull/192",
    "title": "fix: validate quoted strings in strict mode",
    "status": "closed_unverified",
    "summary": "fix: validate quoted strings in strict mode"
+  },
+  {
+   "repo": "urllib3/urllib3",
+   "number": 5500,
+   "url": "https://github.com/urllib3/urllib3/pull/5500",
+   "title": "Drop differently-cased headers overridden by make_multipart()",
+   "status": "open",
+   "summary": "Drop differently-cased headers overridden by make_multipart()"
   },
   {
    "repo": "version-fox/vfox",
@@ -1392,6 +1584,14 @@
    "title": "Translations: 21 short Settings, library and achievements texts in the six languages",
    "status": "open",
    "summary": "Translations: 21 short Settings, library and achievements texts in the six languages"
+  },
+  {
+   "repo": "yoopta-editor/Yoopta-Editor",
+   "number": 617,
+   "url": "https://github.com/yoopta-editor/Yoopta-Editor/pull/617",
+   "title": "fix(editor): preserve strikethrough when importing Markdown",
+   "status": "open",
+   "summary": "fix(editor): preserve strikethrough when importing Markdown"
   },
   {
    "repo": "zerobrewhq/zerobrew",
