@@ -70,7 +70,7 @@
    "number": 1088,
    "url": "https://github.com/bpython/bpython/pull/1088",
    "title": "Fix forward history search skipping entries with include_current",
-   "status": "open",
+   "status": "merged",
    "summary": "Fix forward history search skipping entries with include_current"
   },
   {
@@ -470,7 +470,7 @@
    "number": 4488,
    "url": "https://github.com/markedjs/marked/pull/4488",
    "title": "fix: do not treat an escaped backtick as a code span in link labels",
-   "status": "open",
+   "status": "merged",
    "summary": "fix: do not treat an escaped backtick as a code span in link labels"
   },
   {
@@ -1174,7 +1174,7 @@
    "number": 1620,
    "url": "https://github.com/postcss/autoprefixer/pull/1620",
    "title": "Prefix at-rules regardless of name case",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "Prefix at-rules regardless of name case"
   },
   {
@@ -1182,7 +1182,7 @@
    "number": 2255,
    "url": "https://github.com/postcss/postcss/pull/2255",
    "title": "Match walkDecls and walkAtRules filters regardless of case",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "Match walkDecls and walkAtRules filters regardless of case"
   },
   {
@@ -1422,7 +1422,7 @@
    "number": 530,
    "url": "https://github.com/sloria/environs/pull/530",
    "title": "Restore the outer prefix when a nested prefixed() block raises",
-   "status": "open",
+   "status": "merged",
    "summary": "Restore the outer prefix when a nested prefixed() block raises"
   },
   {
