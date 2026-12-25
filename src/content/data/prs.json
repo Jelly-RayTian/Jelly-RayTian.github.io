@@ -1606,7 +1606,7 @@
    "number": 6418,
    "url": "https://github.com/web-scrobbler/web-scrobbler/pull/6418",
    "title": "fix(cache): report cached scrobble batch results",
-   "status": "open",
+   "status": "merged",
    "summary": "fix(cache): report cached scrobble batch results"
   },
   {
