@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-24",
+ "generated_on": "2026-12-25",
  "prs": [
   {
    "repo": "adaltas/node-csv",
@@ -1398,7 +1398,7 @@
    "number": 1656,
    "url": "https://github.com/typicode/husky/pull/1656",
    "title": "fix: handle help and version flags without installing hooks",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "fix: handle help and version flags without installing hooks"
   },
   {
