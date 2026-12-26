@@ -630,7 +630,7 @@
    "number": 3812,
    "url": "https://github.com/octanejs/octane/pull/3812",
    "title": "fix(data): retain the latest queued value across failed refreshes",
-   "status": "open",
+   "status": "merged",
    "summary": "fix(data): retain the latest queued value across failed refreshes"
   },
   {
@@ -1294,7 +1294,7 @@
    "number": 2331,
    "url": "https://github.com/py-pdf/fpdf2/pull/2331",
    "title": "Write non-hex PDFString as escaped UTF-16BE instead of unescaped UTF-16LE",
-   "status": "open",
+   "status": "merged",
    "summary": "Write non-hex PDFString as escaped UTF-16BE instead of unescaped UTF-16LE"
   },
   {
