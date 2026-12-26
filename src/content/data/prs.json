@@ -614,7 +614,7 @@
    "number": 2172,
    "url": "https://github.com/neilotoole/sq/pull/2172",
    "title": "Unify SQL and SLQ insert error prefixes",
-   "status": "open",
+   "status": "merged",
    "summary": "Unify SQL and SLQ insert error prefixes"
   },
   {
@@ -1398,7 +1398,7 @@
    "number": 116,
    "url": "https://github.com/python-mechanize/mechanize/pull/116",
    "title": "Fix crash on numeric character references in http-equiv meta tags",
-   "status": "open",
+   "status": "merged",
    "summary": "Fix crash on numeric character references in http-equiv meta tags"
   },
   {
