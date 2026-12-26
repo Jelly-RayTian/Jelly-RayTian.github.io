@@ -318,7 +318,7 @@
    "number": 1107,
    "url": "https://github.com/guessit-io/guessit/pull/1107",
    "title": "fix(episodes): stop deriving seasons from release years",
-   "status": "open",
+   "status": "merged",
    "summary": "fix(episodes): stop deriving seasons from release years"
   },
   {
@@ -1334,7 +1334,7 @@
    "number": 1340,
    "url": "https://github.com/pypa/build/pull/1340",
    "title": "fix: only point the failure hint at --sdist-extract-dir when an sdist is extracted",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "fix: only point the failure hint at --sdist-extract-dir when an sdist is extracted"
   },
   {
