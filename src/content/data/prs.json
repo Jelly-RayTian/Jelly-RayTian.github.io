@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-25",
+ "generated_on": "2026-12-26",
  "prs": [
   {
    "repo": "adaltas/node-csv",
@@ -120,6 +120,22 @@
    "title": "Fix Template.to_json indent type annotation",
    "status": "closed_unverified",
    "summary": "Fix Template.to_json indent type annotation"
+  },
+  {
+   "repo": "color-js/color.js",
+   "number": 790,
+   "url": "https://github.com/color-js/color.js/pull/790",
+   "title": "[angles] Apply missing-hue fix-up for the \"raw\" hue interpolation arc",
+   "status": "open",
+   "summary": "[angles] Apply missing-hue fix-up for the \"raw\" hue interpolation arc"
+  },
+  {
+   "repo": "coveragepy/coveragepy",
+   "number": 2475,
+   "url": "https://github.com/coveragepy/coveragepy/pull/2475",
+   "title": "fix: don't keep untraced code objects alive in the sysmon core",
+   "status": "open",
+   "summary": "fix: don't keep untraced code objects alive in the sysmon core"
   },
   {
    "repo": "DaKheera47/job-ops",
@@ -378,6 +394,22 @@
    "summary": "fix: validate steps and chunk_size in from_bytes"
   },
   {
+   "repo": "john-kurkowski/tldextract",
+   "number": 401,
+   "url": "https://github.com/john-kurkowski/tldextract/pull/401",
+   "title": "Support file:// suffix list URLs with a caller-supplied session",
+   "status": "open",
+   "summary": "Support file:// suffix list URLs with a caller-supplied session"
+  },
+  {
+   "repo": "jquast/blessed",
+   "number": 446,
+   "url": "https://github.com/jquast/blessed/pull/446",
+   "title": "Fix xterm256gray_from_rgb to return the nearest grayscale entry",
+   "status": "open",
+   "summary": "Fix xterm256gray_from_rgb to return the nearest grayscale entry"
+  },
+  {
    "repo": "jshttp/cookie",
    "number": 302,
    "url": "https://github.com/jshttp/cookie/pull/302",
@@ -416,6 +448,14 @@
    "title": "fix(search): allow standalone $path leaf in logical queries",
    "status": "open",
    "summary": "fix(search): allow standalone $path leaf in logical queries"
+  },
+  {
+   "repo": "lark-parser/lark",
+   "number": 1779,
+   "url": "https://github.com/lark-parser/lark/pull/1779",
+   "title": "Fix Interpreter.__getattr__ impersonating dunder methods",
+   "status": "open",
+   "summary": "Fix Interpreter.__getattr__ impersonating dunder methods"
   },
   {
    "repo": "lepture/mistune",
@@ -466,6 +506,14 @@
    "summary": "fix: register the wildcard symbol in the global symbol registry"
   },
   {
+   "repo": "lukeed/sirv",
+   "number": 199,
+   "url": "https://github.com/lukeed/sirv/pull/199",
+   "title": "fix(sirv): do not crash when a cached file is deleted after startup",
+   "status": "open",
+   "summary": "fix(sirv): do not crash when a cached file is deleted after startup"
+  },
+  {
    "repo": "markedjs/marked",
    "number": 4488,
    "url": "https://github.com/markedjs/marked/pull/4488",
@@ -488,6 +536,14 @@
    "title": "fix(parse): apply cdata_separator to text split by comments",
    "status": "open",
    "summary": "fix(parse): apply cdata_separator to text split by comments"
+  },
+  {
+   "repo": "matthewwithanm/python-markdownify",
+   "number": 364,
+   "url": "https://github.com/matthewwithanm/python-markdownify/pull/364",
+   "title": "Use srcset URL when an image has no src",
+   "status": "open",
+   "summary": "Use srcset URL when an image has no src"
   },
   {
    "repo": "MauriceNino/dashdot",
@@ -534,8 +590,16 @@
    "number": 1308,
    "url": "https://github.com/mpmath/mpmath/pull/1308",
    "title": "Raise IndexError for out-of-range row/column in matrix slice indexing",
-   "status": "open",
+   "status": "merged",
    "summary": "Raise IndexError for out-of-range row/column in matrix slice indexing"
+  },
+  {
+   "repo": "msgpack/msgpack-python",
+   "number": 791,
+   "url": "https://github.com/msgpack/msgpack-python/pull/791",
+   "title": "Reject negative read_size/max_buffer_size/max_*_len in Unpacker",
+   "status": "open",
+   "summary": "Reject negative read_size/max_buffer_size/max_*_len in Unpacker"
   },
   {
    "repo": "neilotoole/sq",
@@ -1162,6 +1226,14 @@
    "summary": "Preserve the declared EPUB3 cover image"
   },
   {
+   "repo": "pgjones/hypercorn",
+   "number": 407,
+   "url": "https://github.com/pgjones/hypercorn/pull/407",
+   "title": "Set WSGI SERVER_PORT as a string",
+   "status": "open",
+   "summary": "Set WSGI SERVER_PORT as a string"
+  },
+  {
    "repo": "pimutils/khal",
    "number": 1532,
    "url": "https://github.com/pimutils/khal/pull/1532",
@@ -1250,6 +1322,14 @@
    "summary": "Groovy: lex `/` after an operand as division, not a slashy string"
   },
   {
+   "repo": "Pylons/waitress",
+   "number": 519,
+   "url": "https://github.com/Pylons/waitress/pull/519",
+   "title": "Answer 413 for a Content-Length with more than 4300 digits",
+   "status": "open",
+   "summary": "Answer 413 for a Content-Length with more than 4300 digits"
+  },
+  {
    "repo": "pypa/build",
    "number": 1340,
    "url": "https://github.com/pypa/build/pull/1340",
@@ -1290,12 +1370,36 @@
    "summary": "Normalize locale names in localedata.load() like exists() does"
   },
   {
+   "repo": "python-cmd2/cmd2",
+   "number": 1922,
+   "url": "https://github.com/python-cmd2/cmd2/pull/1922",
+   "title": "Keep a bool Settable from overriding caller completion settings",
+   "status": "open",
+   "summary": "Keep a bool Settable from overriding caller completion settings"
+  },
+  {
+   "repo": "python-hyper/h2",
+   "number": 1398,
+   "url": "https://github.com/python-hyper/h2/pull/1398",
+   "title": "Apply only the oldest SETTINGS frame on acknowledgement",
+   "status": "open",
+   "summary": "Apply only the oldest SETTINGS frame on acknowledgement"
+  },
+  {
    "repo": "python-lsp/python-lsp-server",
    "number": 758,
    "url": "https://github.com/python-lsp/python-lsp-server/pull/758",
    "title": "Fix release workflow and publish with the PyPA action",
    "status": "open",
    "summary": "Fix release workflow and publish with the PyPA action"
+  },
+  {
+   "repo": "python-mechanize/mechanize",
+   "number": 116,
+   "url": "https://github.com/python-mechanize/mechanize/pull/116",
+   "title": "Fix crash on numeric character references in http-equiv meta tags",
+   "status": "open",
+   "summary": "Fix crash on numeric character references in http-equiv meta tags"
   },
   {
    "repo": "python-validators/validators",
@@ -1418,6 +1522,14 @@
    "summary": "Use Chess.com public API for profile detection"
   },
   {
+   "repo": "simplejson/simplejson",
+   "number": 419,
+   "url": "https://github.com/simplejson/simplejson/pull/419",
+   "title": "Do not truncate simplejson.tool outfile before the input parses",
+   "status": "open",
+   "summary": "Do not truncate simplejson.tool outfile before the input parses"
+  },
+  {
    "repo": "sloria/environs",
    "number": 530,
    "url": "https://github.com/sloria/environs/pull/530",
@@ -1464,6 +1576,14 @@
    "title": "feat(opencode): OpenCode ACP runtime adapter and switcher contract (#231)",
    "status": "closed_unverified",
    "summary": "feat(opencode): OpenCode ACP runtime adapter and switcher contract (#231)"
+  },
+  {
+   "repo": "taoqf/node-html-parser",
+   "number": 394,
+   "url": "https://github.com/taoqf/node-html-parser/pull/394",
+   "title": "fix: querySelector should only return elements",
+   "status": "open",
+   "summary": "fix: querySelector should only return elements"
   },
   {
    "repo": "temporalio/sdk-python",
@@ -1538,6 +1658,14 @@
    "summary": "Preserve text IDs in dependency helpers when adding a todo"
   },
   {
+   "repo": "trentm/python-markdown2",
+   "number": 823,
+   "url": "https://github.com/trentm/python-markdown2/pull/823",
+   "title": "Recognise email autolinks with + and other atext characters",
+   "status": "open",
+   "summary": "Recognise email autolinks with + and other atext characters"
+  },
+  {
    "repo": "typicode/husky",
    "number": 1656,
    "url": "https://github.com/typicode/husky/pull/1656",
@@ -1570,6 +1698,14 @@
    "summary": "Drop differently-cased headers overridden by make_multipart()"
   },
   {
+   "repo": "urwid/urwid",
+   "number": 1939,
+   "url": "https://github.com/urwid/urwid/pull/1939",
+   "title": "Allow setting GridFlow.cell_width on an empty GridFlow",
+   "status": "open",
+   "summary": "Allow setting GridFlow.cell_width on an empty GridFlow"
+  },
+  {
    "repo": "vacanza/holidays",
    "number": 4869,
    "url": "https://github.com/vacanza/holidays/pull/4869",
@@ -1582,7 +1718,7 @@
    "number": 1117,
    "url": "https://github.com/version-fox/vfox/pull/1117",
    "title": "fix(upgrade): use published archive names on 32-bit platforms",
-   "status": "open",
+   "status": "merged",
    "summary": "fix(upgrade): use published archive names on 32-bit platforms"
   },
   {
@@ -1608,6 +1744,14 @@
    "title": "fix(cache): report cached scrobble batch results",
    "status": "merged",
    "summary": "fix(cache): report cached scrobble batch results"
+  },
+  {
+   "repo": "WebReflection/linkedom",
+   "number": 379,
+   "url": "https://github.com/WebReflection/linkedom/pull/379",
+   "title": "fix: support multiple classes in getElementsByClassName and \"*\" in getElementsByTagName",
+   "status": "open",
+   "summary": "fix: support multiple classes in getElementsByClassName and \"*\" in getElementsByTagName"
   },
   {
    "repo": "websockets/ws",
@@ -1734,8 +1878,16 @@
    "number": 605,
    "url": "https://github.com/willfaust/Madeira/pull/605",
    "title": "Translations: 21 short Settings, library and achievements texts in the six languages",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "Translations: 21 short Settings, library and achievements texts in the six languages"
+  },
+  {
+   "repo": "wntrblm/nox",
+   "number": 1316,
+   "url": "https://github.com/wntrblm/nox/pull/1316",
+   "title": "fix: apply parametrize ids/tags to Param values that don't set their own",
+   "status": "open",
+   "summary": "fix: apply parametrize ids/tags to Param values that don't set their own"
   },
   {
    "repo": "yoopta-editor/Yoopta-Editor",
