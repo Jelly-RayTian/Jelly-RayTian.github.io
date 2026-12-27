@@ -1502,7 +1502,7 @@
    "number": 1398,
    "url": "https://github.com/python-hyper/h2/pull/1398",
    "title": "Apply only the oldest SETTINGS frame on acknowledgement",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "Apply only the oldest SETTINGS frame on acknowledgement"
   },
   {
