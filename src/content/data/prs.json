@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-26",
+ "generated_on": "2026-12-27",
  "prs": [
   {
    "repo": "adaltas/node-csv",
@@ -58,12 +58,36 @@
    "summary": "fix: copy HTTPError mutable defaults per instance"
   },
   {
+   "repo": "avoidwork/filesize.js",
+   "number": 488,
+   "url": "https://github.com/avoidwork/filesize.js/pull/488",
+   "title": "fix: pad decimal places when locale is false",
+   "status": "open",
+   "summary": "fix: pad decimal places when locale is false"
+  },
+  {
    "repo": "BerriAI/litellm",
    "number": 58248,
    "url": "https://github.com/BerriAI/litellm/pull/58248",
    "title": "fix(router): import redis lazily so Router() works without the proxy extras",
    "status": "merged",
    "summary": "fix(router): import redis lazily so Router() works without the proxy extras"
+  },
+  {
+   "repo": "bottlepy/bottle",
+   "number": 1563,
+   "url": "https://github.com/bottlepy/bottle/pull/1563",
+   "title": "[AI] Fix _parse_http_header crash on flag attributes",
+   "status": "open",
+   "summary": "[AI] Fix _parse_http_header crash on flag attributes"
+  },
+  {
+   "repo": "boxed/mutmut",
+   "number": 742,
+   "url": "https://github.com/boxed/mutmut/pull/742",
+   "title": "Treat bare string TOML list config as one-item list",
+   "status": "open",
+   "summary": "Treat bare string TOML list config as one-item list"
   },
   {
    "repo": "bpython/bpython",
@@ -80,6 +104,22 @@
    "title": "fix: leave Mime instance unchanged when define() throws",
    "status": "open",
    "summary": "fix: leave Mime instance unchanged when define() throws"
+  },
+  {
+   "repo": "buriy/python-readability",
+   "number": 208,
+   "url": "https://github.com/buriy/python-readability/pull/208",
+   "title": "Strip event-handler attributes in clean_attributes",
+   "status": "open",
+   "summary": "Strip event-handler attributes in clean_attributes"
+  },
+  {
+   "repo": "C2FO/fast-csv",
+   "number": 1391,
+   "url": "https://github.com/C2FO/fast-csv/pull/1391",
+   "title": "fix(format): treat quote characters with RegExp meaning literally",
+   "status": "open",
+   "summary": "fix(format): treat quote characters with RegExp meaning literally"
   },
   {
    "repo": "cdgriffith/Box",
@@ -296,6 +336,14 @@
    "title": "fix(parser): implicitly close <caption> when table content opens",
    "status": "open",
    "summary": "fix(parser): implicitly close <caption> when table content opens"
+  },
+  {
+   "repo": "gajus/table",
+   "number": 259,
+   "url": "https://github.com/gajus/table/pull/259",
+   "title": "fix: truncate spanning cells to the sum of their columns",
+   "status": "open",
+   "summary": "fix: truncate spanning cells to the sum of their columns"
   },
   {
    "repo": "garethgeorge/backrest",
@@ -538,6 +586,14 @@
    "summary": "fix(parse): apply cdata_separator to text split by comments"
   },
   {
+   "repo": "mathiasbynens/he",
+   "number": 114,
+   "url": "https://github.com/mathiasbynens/he/pull/114",
+   "title": "Use `&fjlig;` shortening with decimal escapes too",
+   "status": "open",
+   "summary": "Use `&fjlig;` shortening with decimal escapes too"
+  },
+  {
    "repo": "matthewwithanm/python-markdownify",
    "number": 364,
    "url": "https://github.com/matthewwithanm/python-markdownify/pull/364",
@@ -552,6 +608,14 @@
    "title": "fix(docker): start the nvidia image with drivers older than CUDA 12.9",
    "status": "open",
    "summary": "fix(docker): start the nvidia image with drivers older than CUDA 12.9"
+  },
+  {
+   "repo": "mdevils/html-entities",
+   "number": 124,
+   "url": "https://github.com/mdevils/html-entities/pull/124",
+   "title": "fix: do not encode C1 controls as numeric references in HTML levels",
+   "status": "open",
+   "summary": "fix: do not encode C1 controls as numeric references in HTML levels"
   },
   {
    "repo": "MechanicalSoup/MechanicalSoup",
@@ -602,6 +666,22 @@
    "summary": "Reject negative read_size/max_buffer_size/max_*_len in Unpacker"
   },
   {
+   "repo": "msiemens/tinydb",
+   "number": 686,
+   "url": "https://github.com/msiemens/tinydb/pull/686",
+   "title": "Apply duplicate doc_ids only once in update() and remove()",
+   "status": "open",
+   "summary": "Apply duplicate doc_ids only once in update() and remove()"
+  },
+  {
+   "repo": "NaturalIntelligence/fast-xml-parser",
+   "number": 968,
+   "url": "https://github.com/NaturalIntelligence/fast-xml-parser/pull/968",
+   "title": "fix(validator): reject content after a self-closing root element",
+   "status": "open",
+   "summary": "fix(validator): reject content after a self-closing root element"
+  },
+  {
    "repo": "neilotoole/sq",
    "number": 2116,
    "url": "https://github.com/neilotoole/sq/pull/2116",
@@ -624,6 +704,30 @@
    "title": "Fix Google docstring formatting for extended entries",
    "status": "open",
    "summary": "Fix Google docstring formatting for extended entries"
+  },
+  {
+   "repo": "node-config/node-config",
+   "number": 946,
+   "url": "https://github.com/node-config/node-config/pull/946",
+   "title": "fix: apply the documented default depth in Util.equalsDeep",
+   "status": "open",
+   "summary": "fix: apply the documented default depth in Util.equalsDeep"
+  },
+  {
+   "repo": "node-formidable/formidable",
+   "number": 1139,
+   "url": "https://github.com/node-formidable/formidable/pull/1139",
+   "title": "fix(querystring): decode urlencoded bodies with StringDecoder so raw UTF-8 survives",
+   "status": "open",
+   "summary": "fix(querystring): decode urlencoded bodies with StringDecoder so raw UTF-8 survives"
+  },
+  {
+   "repo": "oauthlib/oauthlib",
+   "number": 1038,
+   "url": "https://github.com/oauthlib/oauthlib/pull/1038",
+   "title": "Accept bytes input in urldecode and extract_params",
+   "status": "open",
+   "summary": "Accept bytes input in urldecode and extract_params"
   },
   {
    "repo": "octanejs/octane",
@@ -1234,6 +1338,22 @@
    "summary": "Set WSGI SERVER_PORT as a string"
   },
   {
+   "repo": "pikepdf/pikepdf",
+   "number": 807,
+   "url": "https://github.com/pikepdf/pikepdf/pull/807",
+   "title": "fix: unscaled_char_width no longer raises IndexError for unmappable characters",
+   "status": "open",
+   "summary": "fix: unscaled_char_width no longer raises IndexError for unmappable characters"
+  },
+  {
+   "repo": "pillarjs/path-to-regexp",
+   "number": 477,
+   "url": "https://github.com/pillarjs/path-to-regexp/pull/477",
+   "title": "fix: treat inherited Object.prototype members as missing compile parameters",
+   "status": "open",
+   "summary": "fix: treat inherited Object.prototype members as missing compile parameters"
+  },
+  {
    "repo": "pimutils/khal",
    "number": 1532,
    "url": "https://github.com/pimutils/khal/pull/1532",
@@ -1522,6 +1642,14 @@
    "summary": "Use Chess.com public API for profile detection"
   },
   {
+   "repo": "simonw/sqlite-utils",
+   "number": 1159,
+   "url": "https://github.com/simonw/sqlite-utils/pull/1159",
+   "title": "TypeTracker: do not detect non-integer floats as integer",
+   "status": "open",
+   "summary": "TypeTracker: do not detect non-integer floats as integer"
+  },
+  {
    "repo": "simplejson/simplejson",
    "number": 419,
    "url": "https://github.com/simplejson/simplejson/pull/419",
@@ -1762,6 +1890,14 @@
    "summary": "[fix] Finish the stream if the websocket is terminated"
   },
   {
+   "repo": "whitequark/ipaddr.js",
+   "number": 240,
+   "url": "https://github.com/whitequark/ipaddr.js/pull/240",
+   "title": "Declare IP as a type-only interface instead of a class",
+   "status": "open",
+   "summary": "Declare IP as a type-only interface instead of a class"
+  },
+  {
    "repo": "willfaust/Madeira",
    "number": 396,
    "url": "https://github.com/willfaust/Madeira/pull/396",
@@ -1880,6 +2016,14 @@
    "title": "Translations: 21 short Settings, library and achievements texts in the six languages",
    "status": "closed_unverified",
    "summary": "Translations: 21 short Settings, library and achievements texts in the six languages"
+  },
+  {
+   "repo": "wireservice/csvkit",
+   "number": 1440,
+   "url": "https://github.com/wireservice/csvkit/pull/1440",
+   "title": "fix: csvjson interprets --lat/--lon column indices with inverted numbering",
+   "status": "open",
+   "summary": "fix: csvjson interprets --lat/--lon column indices with inverted numbering"
   },
   {
    "repo": "wntrblm/nox",
