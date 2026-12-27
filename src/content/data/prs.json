@@ -1334,7 +1334,7 @@
    "number": 407,
    "url": "https://github.com/pgjones/hypercorn/pull/407",
    "title": "Set WSGI SERVER_PORT as a string",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "Set WSGI SERVER_PORT as a string"
   },
   {
