@@ -78,7 +78,7 @@
    "number": 1563,
    "url": "https://github.com/bottlepy/bottle/pull/1563",
    "title": "[AI] Fix _parse_http_header crash on flag attributes",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "[AI] Fix _parse_http_header crash on flag attributes"
   },
   {
@@ -86,7 +86,7 @@
    "number": 742,
    "url": "https://github.com/boxed/mutmut/pull/742",
    "title": "Treat bare string TOML list config as one-item list",
-   "status": "open",
+   "status": "merged",
    "summary": "Treat bare string TOML list config as one-item list"
   },
   {
@@ -326,7 +326,7 @@
    "number": 1996,
    "url": "https://github.com/fb55/css-select/pull/1996",
    "title": "fix(pseudos): match editing hosts in :read-write",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "fix(pseudos): match editing hosts in :read-write"
   },
   {
@@ -614,7 +614,7 @@
    "number": 124,
    "url": "https://github.com/mdevils/html-entities/pull/124",
    "title": "fix: do not encode C1 controls as numeric references in HTML levels",
-   "status": "open",
+   "status": "merged",
    "summary": "fix: do not encode C1 controls as numeric references in HTML levels"
   },
   {
