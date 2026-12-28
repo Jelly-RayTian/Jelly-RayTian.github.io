@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-27",
+ "generated_on": "2026-12-28",
  "prs": [
   {
    "repo": "adaltas/node-csv",
@@ -24,6 +24,14 @@
    "title": "fix(csv-generate): report column function errors instead of crashing or hanging",
    "status": "open",
    "summary": "fix(csv-generate): report column function errors instead of crashing or hanging"
+  },
+  {
+   "repo": "agronholm/apscheduler",
+   "number": 1294,
+   "url": "https://github.com/agronholm/apscheduler/pull/1294",
+   "title": "Reject non-finite floats in metadata",
+   "status": "open",
+   "summary": "Reject non-finite floats in metadata"
   },
   {
    "repo": "aio-libs/yarl",
@@ -298,6 +306,14 @@
    "summary": "Add Simplified Chinese interface (work in progress)"
   },
   {
+   "repo": "EvanHahn/HumanizeDuration.js",
+   "number": 263,
+   "url": "https://github.com/EvanHahn/HumanizeDuration.js/pull/263",
+   "title": "Fix undefined options crashing or printing \"undefined\"",
+   "status": "open",
+   "summary": "Fix undefined options crashing or printing \"undefined\""
+  },
+  {
    "repo": "executablebooks/markdown-it-py",
    "number": 528,
    "url": "https://github.com/executablebooks/markdown-it-py/pull/528",
@@ -360,6 +376,14 @@
    "title": "Restore a file to the version of a selected commit from file history",
    "status": "open",
    "summary": "Restore a file to the version of a selected commit from file history"
+  },
+  {
+   "repo": "gorakhargosh/watchdog",
+   "number": 1586,
+   "url": "https://github.com/gorakhargosh/watchdog/pull/1586",
+   "title": "[snapshot] Include broken symlinks in DirectorySnapshot",
+   "status": "open",
+   "summary": "[snapshot] Include broken symlinks in DirectorySnapshot"
   },
   {
    "repo": "guessit-io/guessit",
@@ -442,6 +466,14 @@
    "summary": "fix: validate steps and chunk_size in from_bytes"
   },
   {
+   "repo": "jendrikseipp/vulture",
+   "number": 484,
+   "url": "https://github.com/jendrikseipp/vulture/pull/484",
+   "title": "Count augmented assignments as uses of their target",
+   "status": "open",
+   "summary": "Count augmented assignments as uses of their target"
+  },
+  {
    "repo": "john-kurkowski/tldextract",
    "number": 401,
    "url": "https://github.com/john-kurkowski/tldextract/pull/401",
@@ -480,6 +512,14 @@
    "title": "Decode responses with differently-cased Content-Encoding",
    "status": "open",
    "summary": "Decode responses with differently-cased Content-Encoding"
+  },
+  {
+   "repo": "Knio/dominate",
+   "number": 254,
+   "url": "https://github.com/Knio/dominate/pull/254",
+   "title": "Do not double-escape util.text attribute values",
+   "status": "open",
+   "summary": "Do not double-escape util.text attribute values"
   },
   {
    "repo": "koajs/koa",
@@ -752,6 +792,14 @@
    "title": "fix: reject invalid ret_type in croniter_range",
    "status": "merged",
    "summary": "fix: reject invalid ret_type in croniter_range"
+  },
+  {
+   "repo": "paulmillr/chokidar",
+   "number": 1531,
+   "url": "https://github.com/paulmillr/chokidar/pull/1531",
+   "title": "fix: report permission-only changes",
+   "status": "open",
+   "summary": "fix: report permission-only changes"
   },
   {
    "repo": "PDFCraftTool/pdfcraft",
@@ -1378,6 +1426,14 @@
    "summary": "Match walkDecls and walkAtRules filters regardless of case"
   },
   {
+   "repo": "praw-dev/praw",
+   "number": 2262,
+   "url": "https://github.com/praw-dev/praw/pull/2262",
+   "title": "Fix permissions_string double-prefixing already-prefixed permissions",
+   "status": "open",
+   "summary": "Fix permissions_string double-prefixing already-prefixed permissions"
+  },
+  {
    "repo": "PrefectHQ/prefect",
    "number": 24384,
    "url": "https://github.com/PrefectHQ/prefect/pull/24384",
@@ -1408,6 +1464,14 @@
    "title": "Count ZWJ and flag emoji as one wide glyph in get_cwidth",
    "status": "open",
    "summary": "Count ZWJ and flag emoji as one wide glyph in get_cwidth"
+  },
+  {
+   "repo": "psycopg/psycopg",
+   "number": 1603,
+   "url": "https://github.com/psycopg/psycopg/pull/1603",
+   "title": "fix(sql): include the format in Placeholder equality",
+   "status": "open",
+   "summary": "fix(sql): include the format in Placeholder equality"
   },
   {
    "repo": "py-pdf/fpdf2",
@@ -1626,6 +1690,14 @@
    "summary": "Return empty attrib and no-op remove_namespaces for non-element selectors"
   },
   {
+   "repo": "scttcper/tinycolor",
+   "number": 290,
+   "url": "https://github.com/scttcper/tinycolor/pull/290",
+   "title": "fix(random): honor a seed of 0 and a hue of 0",
+   "status": "open",
+   "summary": "fix(random): honor a seed of 0 and a hue of 0"
+  },
+  {
    "repo": "sharkdp/pastel",
    "number": 331,
    "url": "https://github.com/sharkdp/pastel/pull/331",
@@ -1712,6 +1784,14 @@
    "title": "fix: querySelector should only return elements",
    "status": "open",
    "summary": "fix: querySelector should only return elements"
+  },
+  {
+   "repo": "taskiq-python/taskiq",
+   "number": 767,
+   "url": "https://github.com/taskiq-python/taskiq/pull/767",
+   "title": "fix: acknowledge a message only once under concurrent ack calls",
+   "status": "open",
+   "summary": "fix: acknowledge a message only once under concurrent ack calls"
   },
   {
    "repo": "temporalio/sdk-python",
@@ -1894,7 +1974,15 @@
    "number": 240,
    "url": "https://github.com/whitequark/ipaddr.js/pull/240",
    "title": "Declare IP as a type-only interface instead of a class",
-   "status": "open",
+   "status": "closed_unverified",
+   "summary": "Declare IP as a type-only interface instead of a class"
+  },
+  {
+   "repo": "whitequark/ipaddr.js",
+   "number": 241,
+   "url": "https://github.com/whitequark/ipaddr.js/pull/241",
+   "title": "Declare IP as a type-only interface instead of a class",
+   "status": "merged",
    "summary": "Declare IP as a type-only interface instead of a class"
   },
   {
