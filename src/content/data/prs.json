@@ -70,7 +70,7 @@
    "number": 488,
    "url": "https://github.com/avoidwork/filesize.js/pull/488",
    "title": "fix: pad decimal places when locale is false",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "fix: pad decimal places when locale is false"
   },
   {
@@ -1758,7 +1758,7 @@
    "number": 290,
    "url": "https://github.com/scttcper/tinycolor/pull/290",
    "title": "fix(random): honor a seed of 0 and a hue of 0",
-   "status": "open",
+   "status": "merged",
    "summary": "fix(random): honor a seed of 0 and a hue of 0"
   },
   {
@@ -1776,6 +1776,14 @@
    "title": "Use Chess.com public API for profile detection",
    "status": "merged",
    "summary": "Use Chess.com public API for profile detection"
+  },
+  {
+   "repo": "shuxiachai/academic-commercialization-agent",
+   "number": 1538,
+   "url": "https://github.com/shuxiachai/academic-commercialization-agent/pull/1538",
+   "title": "Explain tab-only history before anonymous BYOK users leave a run",
+   "status": "merged",
+   "summary": "Explain tab-only history before anonymous BYOK users leave a run"
   },
   {
    "repo": "simonw/sqlite-utils",
@@ -1998,7 +2006,7 @@
    "number": 1939,
    "url": "https://github.com/urwid/urwid/pull/1939",
    "title": "Allow setting GridFlow.cell_width on an empty GridFlow",
-   "status": "open",
+   "status": "merged",
    "summary": "Allow setting GridFlow.cell_width on an empty GridFlow"
   },
   {
