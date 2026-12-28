@@ -186,6 +186,14 @@
    "summary": "fix: don't keep untraced code objects alive in the sysmon core"
   },
   {
+   "repo": "d3/d3-interpolate",
+   "number": 131,
+   "url": "https://github.com/d3/d3-interpolate/pull/131",
+   "title": "Fix quantize(interpolator, 1) returning a NaN sample",
+   "status": "open",
+   "summary": "Fix quantize(interpolator, 1) returning a NaN sample"
+  },
+  {
    "repo": "DaKheera47/job-ops",
    "number": 787,
    "url": "https://github.com/DaKheera47/job-ops/pull/787",
@@ -272,6 +280,14 @@
    "title": "Preserve identifiers and subclass type in Choices.__add__",
    "status": "open",
    "summary": "Preserve identifiers and subclass type in Choices.__add__"
+  },
+  {
+   "repo": "django-q2/django-q2",
+   "number": 373,
+   "url": "https://github.com/django-q2/django-q2/pull/373",
+   "title": "Fix scheduler aborting all schedules on non-dict kwargs",
+   "status": "open",
+   "summary": "Fix scheduler aborting all schedules on non-dict kwargs"
   },
   {
    "repo": "dongdongbh/Mindwtr",
@@ -386,6 +402,14 @@
    "summary": "[snapshot] Include broken symlinks in DirectorySnapshot"
   },
   {
+   "repo": "graphql-python/graphql-core",
+   "number": 336,
+   "url": "https://github.com/graphql-python/graphql-core/pull/336",
+   "title": "Reject all control characters in is_printable_as_block_string",
+   "status": "open",
+   "summary": "Reject all control characters in is_printable_as_block_string"
+  },
+  {
    "repo": "guessit-io/guessit",
    "number": 1107,
    "url": "https://github.com/guessit-io/guessit/pull/1107",
@@ -442,6 +466,14 @@
    "summary": "Avoid exponential growth when merging lazy config values 🤖🤖"
   },
   {
+   "repo": "isaacs/node-lru-cache",
+   "number": 449,
+   "url": "https://github.com/isaacs/node-lru-cache/pull/449",
+   "title": "fix: validate per-entry ttl values",
+   "status": "open",
+   "summary": "fix: validate per-entry ttl values"
+  },
+  {
    "repo": "jab/bidict",
    "number": 441,
    "url": "https://github.com/jab/bidict/pull/441",
@@ -462,7 +494,7 @@
    "number": 858,
    "url": "https://github.com/jawah/charset_normalizer/pull/858",
    "title": "fix: validate steps and chunk_size in from_bytes",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "fix: validate steps and chunk_size in from_bytes"
   },
   {
@@ -682,6 +714,14 @@
    "summary": "fix: return HTTP 200 for Flask field execution errors"
   },
   {
+   "repo": "miyuchina/mistletoe",
+   "number": 403,
+   "url": "https://github.com/miyuchina/mistletoe/pull/403",
+   "title": "Convert piped stdin instead of entering the interactive loop",
+   "status": "open",
+   "summary": "Convert piped stdin instead of entering the interactive loop"
+  },
+  {
    "repo": "mozilla/multi-account-containers",
    "number": 2965,
    "url": "https://github.com/mozilla/multi-account-containers/pull/2965",
@@ -762,6 +802,14 @@
    "summary": "fix(querystring): decode urlencoded bodies with StringDecoder so raw UTF-8 survives"
   },
   {
+   "repo": "nodejs/undici",
+   "number": 6479,
+   "url": "https://github.com/nodejs/undici/pull/6479",
+   "title": "fix: validate time separators in asctime HTTP dates",
+   "status": "open",
+   "summary": "fix: validate time separators in asctime HTTP dates"
+  },
+  {
    "repo": "oauthlib/oauthlib",
    "number": 1038,
    "url": "https://github.com/oauthlib/oauthlib/pull/1038",
@@ -776,6 +824,14 @@
    "title": "fix(data): retain the latest queued value across failed refreshes",
    "status": "merged",
    "summary": "fix(data): retain the latest queued value across failed refreshes"
+  },
+  {
+   "repo": "oculus42/short-uuid",
+   "number": 84,
+   "url": "https://github.com/oculus42/short-uuid/pull/84",
+   "title": "fix: return false from rigorous validate for out-of-range ids",
+   "status": "open",
+   "summary": "fix: return false from rigorous validate for out-of-range ids"
   },
   {
    "repo": "onnx/onnx",
@@ -1514,6 +1570,14 @@
    "summary": "Answer 413 for a Content-Length with more than 4300 digits"
   },
   {
+   "repo": "PyMySQL/PyMySQL",
+   "number": 1304,
+   "url": "https://github.com/PyMySQL/PyMySQL/pull/1304",
+   "title": "Escape subclass instances with their base type's encoder",
+   "status": "open",
+   "summary": "Escape subclass instances with their base type's encoder"
+  },
+  {
    "repo": "pypa/build",
    "number": 1340,
    "url": "https://github.com/pypa/build/pull/1340",
@@ -1866,6 +1930,14 @@
    "summary": "Preserve text IDs in dependency helpers when adding a todo"
   },
   {
+   "repo": "tortoise/tortoise-orm",
+   "number": 2541,
+   "url": "https://github.com/tortoise/tortoise-orm/pull/2541",
+   "title": "fix(converters): escape string items in array literals",
+   "status": "open",
+   "summary": "fix(converters): escape string items in array literals"
+  },
+  {
    "repo": "trentm/python-markdown2",
    "number": 823,
    "url": "https://github.com/trentm/python-markdown2/pull/823",
@@ -1888,6 +1960,22 @@
    "title": "fix: do not mutate plugin options of the processor a copy was made from",
    "status": "open",
    "summary": "fix: do not mutate plugin options of the processor a copy was made from"
+  },
+  {
+   "repo": "unionai-oss/pandera",
+   "number": 2873,
+   "url": "https://github.com/unionai-oss/pandera/pull/2873",
+   "title": "fix(schema_statistics): do not mutate check statistics or caller dicts",
+   "status": "closed_unverified",
+   "summary": "fix(schema_statistics): do not mutate check statistics or caller dicts"
+  },
+  {
+   "repo": "unionai-oss/pandera",
+   "number": 2874,
+   "url": "https://github.com/unionai-oss/pandera/pull/2874",
+   "title": "fix(schema_statistics): do not mutate check statistics or caller dicts",
+   "status": "open",
+   "summary": "fix(schema_statistics): do not mutate check statistics or caller dicts"
   },
   {
    "repo": "unjs/destr",
