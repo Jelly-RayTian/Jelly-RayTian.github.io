@@ -86,7 +86,7 @@
    "number": 566,
    "url": "https://github.com/bear/parsedatetime/pull/566",
    "title": "Return NotImplemented from pdtContext.__eq__ for other types",
-   "status": "open",
+   "status": "merged",
    "summary": "Return NotImplemented from pdtContext.__eq__ for other types"
   },
   {
@@ -702,7 +702,7 @@
    "number": 468,
    "url": "https://github.com/lincolnloop/python-qrcode/pull/468",
    "title": "Reject a negative border set after construction",
-   "status": "open",
+   "status": "merged",
    "summary": "Reject a negative border set after construction"
   },
   {
@@ -1918,7 +1918,7 @@
    "number": 408,
    "url": "https://github.com/scrapy/parsel/pull/408",
    "title": "Return empty attrib and no-op remove_namespaces for non-element selectors",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "Return empty attrib and no-op remove_namespaces for non-element selectors"
   },
   {
@@ -1952,6 +1952,14 @@
    "title": "Explain tab-only history before anonymous BYOK users leave a run",
    "status": "merged",
    "summary": "Explain tab-only history before anonymous BYOK users leave a run"
+  },
+  {
+   "repo": "shuxiachai/academic-commercialization-agent",
+   "number": 1642,
+   "url": "https://github.com/shuxiachai/academic-commercialization-agent/pull/1642",
+   "title": "Make the run print smoke resilient to citation-card resize dismissal",
+   "status": "merged",
+   "summary": "Make the run print smoke resilient to citation-card resize dismissal"
   },
   {
    "repo": "simonw/sqlite-utils",
