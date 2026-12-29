@@ -214,7 +214,7 @@
    "number": 131,
    "url": "https://github.com/d3/d3-interpolate/pull/131",
    "title": "Fix quantize(interpolator, 1) returning a NaN sample",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "Fix quantize(interpolator, 1) returning a NaN sample"
   },
   {
@@ -382,7 +382,7 @@
    "number": 806,
    "url": "https://github.com/expressjs/body-parser/pull/806",
    "title": "fix: treat defaultCharset case-insensitively",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "fix: treat defaultCharset case-insensitively"
   },
   {
@@ -413,7 +413,7 @@
    "repo": "fb55/htmlparser2",
    "number": 2621,
    "url": "https://github.com/fb55/htmlparser2/pull/2621",
-   "title": "fix(parser): implicitly close <caption> when table content opens",
+   "title": "fix(parser): close an open <caption> when table content starts",
    "status": "open",
    "summary": "fix(parser): implicitly close <caption> when table content opens"
   },
@@ -462,7 +462,7 @@
    "number": 336,
    "url": "https://github.com/graphql-python/graphql-core/pull/336",
    "title": "Reject all control characters in is_printable_as_block_string",
-   "status": "open",
+   "status": "merged",
    "summary": "Reject all control characters in is_printable_as_block_string"
   },
   {
@@ -704,6 +704,14 @@
    "title": "Reject a negative border set after construction",
    "status": "merged",
    "summary": "Reject a negative border set after construction"
+  },
+  {
+   "repo": "llmmanorg/llmman",
+   "number": 1266,
+   "url": "https://github.com/llmmanorg/llmman/pull/1266",
+   "title": "fix(web): align markdown table columns",
+   "status": "open",
+   "summary": "fix(web): align markdown table columns"
   },
   {
    "repo": "lucaong/minisearch",
@@ -966,7 +974,7 @@
    "number": 1531,
    "url": "https://github.com/paulmillr/chokidar/pull/1531",
    "title": "fix: report permission-only changes",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "fix: report permission-only changes"
   },
   {
@@ -1646,7 +1654,7 @@
    "number": 634,
    "url": "https://github.com/prettytable/prettytable/pull/634",
    "title": "Fix sliced tables sharing mutable options with the original",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "Fix sliced tables sharing mutable options with the original"
   },
   {
