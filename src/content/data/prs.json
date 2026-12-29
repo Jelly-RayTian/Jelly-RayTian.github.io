@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-28",
+ "generated_on": "2026-12-29",
  "prs": [
   {
    "repo": "adaltas/node-csv",
@@ -32,6 +32,14 @@
    "title": "Reject non-finite floats in metadata",
    "status": "open",
    "summary": "Reject non-finite floats in metadata"
+  },
+  {
+   "repo": "ahupp/python-magic",
+   "number": 387,
+   "url": "https://github.com/ahupp/python-magic/pull/387",
+   "title": "Check MAGIC_EXTENSION support before opening libmagic",
+   "status": "open",
+   "summary": "Check MAGIC_EXTENSION support before opening libmagic"
   },
   {
    "repo": "aio-libs/yarl",
@@ -72,6 +80,22 @@
    "title": "fix: pad decimal places when locale is false",
    "status": "closed_unverified",
    "summary": "fix: pad decimal places when locale is false"
+  },
+  {
+   "repo": "bear/parsedatetime",
+   "number": 566,
+   "url": "https://github.com/bear/parsedatetime/pull/566",
+   "title": "Return NotImplemented from pdtContext.__eq__ for other types",
+   "status": "open",
+   "summary": "Return NotImplemented from pdtContext.__eq__ for other types"
+  },
+  {
+   "repo": "Belval/pdf2image",
+   "number": 322,
+   "url": "https://github.com/Belval/pdf2image/pull/322",
+   "title": "Raise ValueError when paths_only=True without output_folder",
+   "status": "open",
+   "summary": "Raise ValueError when paths_only=True without output_folder"
   },
   {
    "repo": "BerriAI/litellm",
@@ -266,12 +290,28 @@
    "summary": ""
   },
   {
+   "repo": "daviddrysdale/python-phonenumbers",
+   "number": 355,
+   "url": "https://github.com/daviddrysdale/python-phonenumbers/pull/355",
+   "title": "Show the CountryCodeSource name in PhoneNumber.__unicode__, like Java",
+   "status": "open",
+   "summary": "Show the CountryCodeSource name in PhoneNumber.__unicode__, like Java"
+  },
+  {
    "repo": "debug-js/debug",
    "number": 1074,
    "url": "https://github.com/debug-js/debug/pull/1074",
    "title": "fix: keep the fractional part of %d in the browser",
    "status": "open",
    "summary": "fix: keep the fractional part of %d in the browser"
+  },
+  {
+   "repo": "delvedor/find-my-way",
+   "number": 493,
+   "url": "https://github.com/delvedor/find-my-way/pull/493",
+   "title": "fix: find bare wildcard routes in findRoute/hasRoute",
+   "status": "open",
+   "summary": "fix: find bare wildcard routes in findRoute/hasRoute"
   },
   {
    "repo": "django-commons/django-model-utils",
@@ -338,11 +378,19 @@
    "summary": "🐛 FIX: Keep SyntaxTreeNode parent in sync when children are reassigned"
   },
   {
+   "repo": "expressjs/body-parser",
+   "number": 806,
+   "url": "https://github.com/expressjs/body-parser/pull/806",
+   "title": "fix: treat defaultCharset case-insensitively",
+   "status": "open",
+   "summary": "fix: treat defaultCharset case-insensitively"
+  },
+  {
    "repo": "fabiocaccamo/python-benedict",
    "number": 702,
    "url": "https://github.com/fabiocaccamo/python-benedict/pull/702",
    "title": "Fix `get_bool` ignoring boolean strings with surrounding whitespace",
-   "status": "open",
+   "status": "merged",
    "summary": "Fix `get_bool` ignoring boolean strings with surrounding whitespace"
   },
   {
@@ -392,6 +440,14 @@
    "title": "Restore a file to the version of a selected commit from file history",
    "status": "open",
    "summary": "Restore a file to the version of a selected commit from file history"
+  },
+  {
+   "repo": "goadesign/goa",
+   "number": 4143,
+   "url": "https://github.com/goadesign/goa/pull/4143",
+   "title": "Preserve automatic CLI flags when request parameters collide",
+   "status": "merged",
+   "summary": "Preserve automatic CLI flags when request parameters collide"
   },
   {
    "repo": "gorakhargosh/watchdog",
@@ -474,12 +530,28 @@
    "summary": "fix: validate per-entry ttl values"
   },
   {
+   "repo": "isaacs/sax-js",
+   "number": 315,
+   "url": "https://github.com/isaacs/sax-js/pull/315",
+   "title": "fix: report a literal < in an attribute value in strict mode",
+   "status": "open",
+   "summary": "fix: report a literal < in an attribute value in strict mode"
+  },
+  {
    "repo": "jab/bidict",
    "number": 441,
    "url": "https://github.com/jab/bidict/pull/441",
    "title": "Give bidict views a .mapping attribute, like dict views",
    "status": "open",
    "summary": "Give bidict views a .mapping attribute, like dict views"
+  },
+  {
+   "repo": "jamesturk/jellyfish",
+   "number": 255,
+   "url": "https://github.com/jamesturk/jellyfish/pull/255",
+   "title": "Raise ValueError for jaccard_similarity ngram_size=0 instead of panicking",
+   "status": "open",
+   "summary": "Raise ValueError for jaccard_similarity ngram_size=0 instead of panicking"
   },
   {
    "repo": "jaraco/inflect",
@@ -538,6 +610,14 @@
    "summary": "Fix to_csv() dropping attributes that appear only on later objects"
   },
   {
+   "repo": "kennethreitz/maya",
+   "number": 213,
+   "url": "https://github.com/kennethreitz/maya/pull/213",
+   "title": "Reject non-positive intervals in maya.intervals()",
+   "status": "open",
+   "summary": "Reject non-positive intervals in maya.intervals()"
+  },
+  {
    "repo": "kevin1024/vcrpy",
    "number": 1155,
    "url": "https://github.com/kevin1024/vcrpy/pull/1155",
@@ -557,6 +637,14 @@
    "repo": "koajs/koa",
    "number": 2135,
    "url": "https://github.com/koajs/koa/pull/2135",
+   "title": "fix(response): do not send \"Invalid Date\" for an invalid lastModified",
+   "status": "closed_unverified",
+   "summary": "fix(response): do not send \"Invalid Date\" for an invalid lastModified"
+  },
+  {
+   "repo": "koajs/koa",
+   "number": 2150,
+   "url": "https://github.com/koajs/koa/pull/2150",
    "title": "fix(response): do not send \"Invalid Date\" for an invalid lastModified",
    "status": "open",
    "summary": "fix(response): do not send \"Invalid Date\" for an invalid lastModified"
@@ -642,6 +730,14 @@
    "summary": "fix: do not treat an escaped backtick as a code span in link labels"
   },
   {
+   "repo": "marshmallow-code/apispec",
+   "number": 1109,
+   "url": "https://github.com/marshmallow-code/apispec/pull/1109",
+   "title": "Resolve schema references in additionalProperties and patternProperties",
+   "status": "open",
+   "summary": "Resolve schema references in additionalProperties and patternProperties"
+  },
+  {
    "repo": "marshmallow-code/marshmallow",
    "number": 3153,
    "url": "https://github.com/marshmallow-code/marshmallow/pull/3153",
@@ -722,6 +818,14 @@
    "summary": "Convert piped stdin instead of entering the interactive loop"
   },
   {
+   "repo": "model-bakers/model_bakery",
+   "number": 716,
+   "url": "https://github.com/model-bakers/model_bakery/pull/716",
+   "title": "Fix prepare() sharing one related object for foreign_key(one_to_one=True)",
+   "status": "open",
+   "summary": "Fix prepare() sharing one related object for foreign_key(one_to_one=True)"
+  },
+  {
    "repo": "mozilla/multi-account-containers",
    "number": 2965,
    "url": "https://github.com/mozilla/multi-account-containers/pull/2965",
@@ -752,6 +856,14 @@
    "title": "Apply duplicate doc_ids only once in update() and remove()",
    "status": "open",
    "summary": "Apply duplicate doc_ids only once in update() and remove()"
+  },
+  {
+   "repo": "nackjicholson/aiosql",
+   "number": 238,
+   "url": "https://github.com/nackjicholson/aiosql/pull/238",
+   "title": "Raise on duplicate query names when loading from a directory",
+   "status": "open",
+   "summary": "Raise on duplicate query names when loading from a directory"
   },
   {
    "repo": "NaturalIntelligence/fast-xml-parser",
@@ -1426,6 +1538,22 @@
    "summary": "Fix Plane.find missing objects at negative fractional coordinates"
   },
   {
+   "repo": "pdm-project/pdm",
+   "number": 4117,
+   "url": "https://github.com/pdm-project/pdm/pull/4117",
+   "title": "fix: compare incomplete Python versions as zero-padded",
+   "status": "merged",
+   "summary": "fix: compare incomplete Python versions as zero-padded"
+  },
+  {
+   "repo": "peterbrittain/asciimatics",
+   "number": 430,
+   "url": "https://github.com/peterbrittain/asciimatics/pull/430",
+   "title": "Keep Path.next_pos() from raising after the path finishes",
+   "status": "open",
+   "summary": "Keep Path.next_pos() from raising after the path finishes"
+  },
+  {
    "repo": "pgaskin/kepubify",
    "number": 126,
    "url": "https://github.com/pgaskin/kepubify/pull/126",
@@ -1456,6 +1584,14 @@
    "title": "fix: treat inherited Object.prototype members as missing compile parameters",
    "status": "open",
    "summary": "fix: treat inherited Object.prototype members as missing compile parameters"
+  },
+  {
+   "repo": "pillarjs/send",
+   "number": 328,
+   "url": "https://github.com/pillarjs/send/pull/328",
+   "title": "fix: honor If-Unmodified-Since when lastModified is disabled",
+   "status": "open",
+   "summary": "fix: honor If-Unmodified-Since when lastModified is disabled"
   },
   {
    "repo": "pimutils/khal",
@@ -1504,6 +1640,14 @@
    "title": "Retry the hosted API server health check after a request timeout",
    "status": "closed_unverified",
    "summary": "Retry the hosted API server health check after a request timeout"
+  },
+  {
+   "repo": "prettytable/prettytable",
+   "number": 634,
+   "url": "https://github.com/prettytable/prettytable/pull/634",
+   "title": "Fix sliced tables sharing mutable options with the original",
+   "status": "open",
+   "summary": "Fix sliced tables sharing mutable options with the original"
   },
   {
    "repo": "prompt-toolkit/python-prompt-toolkit",
@@ -1586,6 +1730,14 @@
    "summary": "fix: only point the failure hint at --sdist-extract-dir when an sdist is extracted"
   },
   {
+   "repo": "pypa/hatch",
+   "number": 2551,
+   "url": "https://github.com/pypa/hatch/pull/2551",
+   "title": "fix: reject project names ending in a newline",
+   "status": "open",
+   "summary": "fix: reject project names ending in a newline"
+  },
+  {
    "repo": "pypa/virtualenv",
    "number": 3853,
    "url": "https://github.com/pypa/virtualenv/pull/3853",
@@ -1656,6 +1808,14 @@
    "title": "Reject base32/base64 encodings with nonzero pad bits",
    "status": "open",
    "summary": "Reject base32/base64 encodings with nonzero pad bits"
+  },
+  {
+   "repo": "python-websockets/websockets",
+   "number": 1803,
+   "url": "https://github.com/python-websockets/websockets/pull/1803",
+   "title": "Accept multiple spaces after the Basic auth scheme",
+   "status": "open",
+   "summary": "Accept multiple spaces after the Basic auth scheme"
   },
   {
    "repo": "python-zeroconf/python-zeroconf",
@@ -1744,6 +1904,14 @@
    "title": "Convert aware datetimes to UTC in utcformat instead of labelling local time as UTC",
    "status": "open",
    "summary": "Convert aware datetimes to UTC in utcformat instead of labelling local time as UTC"
+  },
+  {
+   "repo": "rthalley/dnspython",
+   "number": 1564,
+   "url": "https://github.com/rthalley/dnspython/pull/1564",
+   "title": "Return False when comparing a dns.set.Set with a non-Set",
+   "status": "open",
+   "summary": "Return False when comparing a dns.set.Set with a non-Set"
   },
   {
    "repo": "scrapy/parsel",
@@ -1842,6 +2010,14 @@
    "summary": "fix(applyTransforms): apply transforms to paths with a style attribute"
   },
   {
+   "repo": "syrupy-project/syrupy",
+   "number": 1385,
+   "url": "https://github.com/syrupy-project/syrupy/pull/1385",
+   "title": "fix(json): sort NaN deterministically in JSON snapshots",
+   "status": "open",
+   "summary": "fix(json): sort NaN deterministically in JSON snapshots"
+  },
+  {
    "repo": "Taku-OS/taku-os",
    "number": 232,
    "url": "https://github.com/Taku-OS/taku-os/pull/232",
@@ -1853,7 +2029,7 @@
    "repo": "taoqf/node-html-parser",
    "number": 394,
    "url": "https://github.com/taoqf/node-html-parser/pull/394",
-   "title": "fix: querySelector should only return elements",
+   "title": "fix: querySelector should not return text nodes",
    "status": "open",
    "summary": "fix: querySelector should only return elements"
   },
