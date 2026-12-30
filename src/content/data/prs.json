@@ -358,7 +358,7 @@
    "number": 703,
    "url": "https://github.com/django-commons/django-constance/pull/703",
    "title": "Fix codecs.loads(first_level=False) crashing on plain scalar values",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "Fix codecs.loads(first_level=False) crashing on plain scalar values"
   },
   {
@@ -582,7 +582,7 @@
    "number": 1991,
    "url": "https://github.com/inikulin/parse5/pull/1991",
    "title": "fix(serializer): keep a leading newline in pre, textarea and listing",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "fix(serializer): keep a leading newline in pre, textarea and listing"
   },
   {
@@ -1086,7 +1086,7 @@
    "number": 3046,
    "url": "https://github.com/pallets-eco/flask-admin/pull/3046",
    "title": "Fix JSONField rendering falsy JSON values as {}",
-   "status": "open",
+   "status": "merged",
    "summary": "Fix JSONField rendering falsy JSON values as {}"
   },
   {
@@ -1822,7 +1822,7 @@
    "number": 4721,
    "url": "https://github.com/py-pdf/pypdf/pull/4721",
    "title": "BUG: Keep nested XMP structure fields when setting metadata",
-   "status": "open",
+   "status": "merged",
    "summary": "BUG: Keep nested XMP structure fields when setting metadata"
   },
   {
@@ -2126,7 +2126,7 @@
    "number": 1696,
    "url": "https://github.com/shuxiachai/academic-commercialization-agent/pull/1696",
    "title": "fix(brief): skip multilingual report introductions",
-   "status": "open",
+   "status": "merged",
    "summary": "fix(brief): skip multilingual report introductions"
   },
   {
@@ -2326,7 +2326,7 @@
    "number": 277,
    "url": "https://github.com/unifiedjs/unified/pull/277",
    "title": "fix: do not mutate plugin options of the processor a copy was made from",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "fix: do not mutate plugin options of the processor a copy was made from"
   },
   {
@@ -2582,7 +2582,7 @@
    "number": 1316,
    "url": "https://github.com/wntrblm/nox/pull/1316",
    "title": "fix: apply parametrize ids/tags to Param values that don't set their own",
-   "status": "open",
+   "status": "merged",
    "summary": "fix: apply parametrize ids/tags to Param values that don't set their own"
   },
   {
