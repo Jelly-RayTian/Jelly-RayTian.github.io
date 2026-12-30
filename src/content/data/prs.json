@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-29",
+ "generated_on": "2026-12-30",
  "prs": [
   {
    "repo": "adaltas/node-csv",
@@ -206,7 +206,7 @@
    "number": 2475,
    "url": "https://github.com/coveragepy/coveragepy/pull/2475",
    "title": "fix: don't keep untraced code objects alive in the sysmon core",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "fix: don't keep untraced code objects alive in the sysmon core"
   },
   {
@@ -710,8 +710,16 @@
    "number": 1266,
    "url": "https://github.com/llmmanorg/llmman/pull/1266",
    "title": "fix(web): align markdown table columns",
-   "status": "open",
+   "status": "merged",
    "summary": "fix(web): align markdown table columns"
+  },
+  {
+   "repo": "llmmanorg/llmman",
+   "number": 1278,
+   "url": "https://github.com/llmmanorg/llmman/pull/1278",
+   "title": "fix(web): account for full-width markdown table characters",
+   "status": "merged",
+   "summary": "fix(web): account for full-width markdown table characters"
   },
   {
    "repo": "lucaong/minisearch",
