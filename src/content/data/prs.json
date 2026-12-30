@@ -38,7 +38,7 @@
    "number": 387,
    "url": "https://github.com/ahupp/python-magic/pull/387",
    "title": "Check MAGIC_EXTENSION support before opening libmagic",
-   "status": "open",
+   "status": "merged",
    "summary": "Check MAGIC_EXTENSION support before opening libmagic"
   },
   {
@@ -678,7 +678,7 @@
    "number": 375,
    "url": "https://github.com/jsonpath-ng/jsonpath-ng/pull/375",
    "title": "Fix Where.filter removing nothing",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "Fix Where.filter removing nothing"
   },
   {
