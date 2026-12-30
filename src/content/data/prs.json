@@ -82,6 +82,14 @@
    "summary": "fix: pad decimal places when locale is false"
   },
   {
+   "repo": "barrust/pyspellchecker",
+   "number": 223,
+   "url": "https://github.com/barrust/pyspellchecker/pull/223",
+   "title": "Fix too-long words being treated as correct",
+   "status": "open",
+   "summary": "Fix too-long words being treated as correct"
+  },
+  {
    "repo": "bear/parsedatetime",
    "number": 566,
    "url": "https://github.com/bear/parsedatetime/pull/566",
@@ -154,6 +162,14 @@
    "summary": "fix(format): treat quote characters with RegExp meaning literally"
   },
   {
+   "repo": "callowayproject/bump-my-version",
+   "number": 497,
+   "url": "https://github.com/callowayproject/bump-my-version/pull/497",
+   "title": "Fix NumericFunction with an alphanumeric first_value",
+   "status": "open",
+   "summary": "Fix NumericFunction with an alphanumeric first_value"
+  },
+  {
    "repo": "cdgriffith/Box",
    "number": 395,
    "url": "https://github.com/cdgriffith/Box/pull/395",
@@ -200,6 +216,30 @@
    "title": "[angles] Apply missing-hue fix-up for the \"raw\" hue interpolation arc",
    "status": "open",
    "summary": "[angles] Apply missing-hue fix-up for the \"raw\" hue interpolation arc"
+  },
+  {
+   "repo": "commitizen-tools/commitizen",
+   "number": 2174,
+   "url": "https://github.com/commitizen-tools/commitizen/pull/2174",
+   "title": "fix(bump): do not rewrite longer versions containing the current version",
+   "status": "open",
+   "summary": "fix(bump): do not rewrite longer versions containing the current version"
+  },
+  {
+   "repo": "commonmark/commonmark.js",
+   "number": 326,
+   "url": "https://github.com/commonmark/commonmark.js/pull/326",
+   "title": "Reset XmlRenderer state at the start of render()",
+   "status": "open",
+   "summary": "Reset XmlRenderer state at the start of render()"
+  },
+  {
+   "repo": "connor4312/cockatiel",
+   "number": 151,
+   "url": "https://github.com/connor4312/cockatiel/pull/151",
+   "title": "fix: support timeouts and backoffs longer than setTimeout's 32-bit limit",
+   "status": "open",
+   "summary": "fix: support timeouts and backoffs longer than setTimeout's 32-bit limit"
   },
   {
    "repo": "coveragepy/coveragepy",
@@ -314,6 +354,14 @@
    "summary": "fix: find bare wildcard routes in findRoute/hasRoute"
   },
   {
+   "repo": "django-commons/django-constance",
+   "number": 703,
+   "url": "https://github.com/django-commons/django-constance/pull/703",
+   "title": "Fix codecs.loads(first_level=False) crashing on plain scalar values",
+   "status": "open",
+   "summary": "Fix codecs.loads(first_level=False) crashing on plain scalar values"
+  },
+  {
    "repo": "django-commons/django-model-utils",
    "number": 689,
    "url": "https://github.com/django-commons/django-model-utils/pull/689",
@@ -336,6 +384,14 @@
    "title": "feat(desktop): add a native macOS Settings menu item",
    "status": "merged",
    "summary": "feat(desktop): add a native macOS Settings menu item"
+  },
+  {
+   "repo": "dynaconf/dynaconf",
+   "number": 1511,
+   "url": "https://github.com/dynaconf/dynaconf/pull/1511",
+   "title": "Fix tomlfy_filter never matching plain keys and being ignored for DataDict",
+   "status": "open",
+   "summary": "Fix tomlfy_filter never matching plain keys and being ignored for DataDict"
   },
   {
    "repo": "EmuKit/emukit",
@@ -418,6 +474,14 @@
    "summary": "fix(parser): implicitly close <caption> when table content opens"
   },
   {
+   "repo": "formulajs/formulajs",
+   "number": 309,
+   "url": "https://github.com/formulajs/formulajs/pull/309",
+   "title": "Fix wrong CONVERT conversion factors (pica/Pica, ly3, eV, gauss, and others)",
+   "status": "open",
+   "summary": "Fix wrong CONVERT conversion factors (pica/Pica, ly3, eV, gauss, and others)"
+  },
+  {
    "repo": "gajus/table",
    "number": 259,
    "url": "https://github.com/gajus/table/pull/259",
@@ -472,6 +536,14 @@
    "title": "fix(episodes): stop deriving seasons from release years",
    "status": "merged",
    "summary": "fix(episodes): stop deriving seasons from release years"
+  },
+  {
+   "repo": "hamcrest/PyHamcrest",
+   "number": 360,
+   "url": "https://github.com/hamcrest/PyHamcrest/pull/360",
+   "title": "Fix contains_inanyorder when greedy matcher assignment fails",
+   "status": "open",
+   "summary": "Fix contains_inanyorder when greedy matcher assignment fails"
   },
   {
    "repo": "hgrecco/pint",
@@ -602,6 +674,14 @@
    "summary": "fix: parse a lone \"=\" as an empty-name, empty-value cookie"
   },
   {
+   "repo": "jsonpath-ng/jsonpath-ng",
+   "number": 375,
+   "url": "https://github.com/jsonpath-ng/jsonpath-ng/pull/375",
+   "title": "Fix Where.filter removing nothing",
+   "status": "open",
+   "summary": "Fix Where.filter removing nothing"
+  },
+  {
    "repo": "jsvine/pdfplumber",
    "number": 1484,
    "url": "https://github.com/jsvine/pdfplumber/pull/1484",
@@ -648,6 +728,14 @@
    "title": "fix(response): do not send \"Invalid Date\" for an invalid lastModified",
    "status": "open",
    "summary": "fix(response): do not send \"Invalid Date\" for an invalid lastModified"
+  },
+  {
+   "repo": "kpdecker/jsdiff",
+   "number": 797,
+   "url": "https://github.com/kpdecker/jsdiff/pull/797",
+   "title": "fix(diffJson): don't crash when an object serializes to undefined at the root",
+   "status": "open",
+   "summary": "fix(diffJson): don't crash when an object serializes to undefined at the root"
   },
   {
    "repo": "krisk/Fuse",
@@ -890,6 +978,14 @@
    "summary": "fix(validator): reject content after a self-closing root element"
   },
   {
+   "repo": "naver/billboard.js",
+   "number": 4342,
+   "url": "https://github.com/naver/billboard.js/pull/4342",
+   "title": "fix(dsv): do not append an empty field after a quoted field at EOF",
+   "status": "open",
+   "summary": "fix(dsv): do not append an empty field after a quoted field at EOF"
+  },
+  {
    "repo": "neilotoole/sq",
    "number": 2116,
    "url": "https://github.com/neilotoole/sq/pull/2116",
@@ -904,6 +1000,14 @@
    "title": "Unify SQL and SLQ insert error prefixes",
    "status": "merged",
    "summary": "Unify SQL and SLQ insert error prefixes"
+  },
+  {
+   "repo": "nicfit/eyeD3",
+   "number": 748,
+   "url": "https://github.com/nicfit/eyeD3/pull/748",
+   "title": "Fix AudioFile.rename(preserve_file_time=True) crashing on files without a tag",
+   "status": "open",
+   "summary": "Fix AudioFile.rename(preserve_file_time=True) crashing on files without a tag"
   },
   {
    "repo": "NiklasRosenstein/pydoc-markdown",
@@ -976,6 +1080,14 @@
    "title": "fix: reject invalid ret_type in croniter_range",
    "status": "merged",
    "summary": "fix: reject invalid ret_type in croniter_range"
+  },
+  {
+   "repo": "pallets-eco/flask-admin",
+   "number": 3046,
+   "url": "https://github.com/pallets-eco/flask-admin/pull/3046",
+   "title": "Fix JSONField rendering falsy JSON values as {}",
+   "status": "open",
+   "summary": "Fix JSONField rendering falsy JSON values as {}"
   },
   {
    "repo": "paulmillr/chokidar",
@@ -1566,7 +1678,7 @@
    "number": 430,
    "url": "https://github.com/peterbrittain/asciimatics/pull/430",
    "title": "Keep Path.next_pos() from raising after the path finishes",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "Keep Path.next_pos() from raising after the path finishes"
   },
   {
@@ -1590,7 +1702,7 @@
    "number": 807,
    "url": "https://github.com/pikepdf/pikepdf/pull/807",
    "title": "fix: unscaled_char_width no longer raises IndexError for unmappable characters",
-   "status": "open",
+   "status": "merged",
    "summary": "fix: unscaled_char_width no longer raises IndexError for unmappable characters"
   },
   {
@@ -1606,7 +1718,7 @@
    "number": 328,
    "url": "https://github.com/pillarjs/send/pull/328",
    "title": "fix: honor If-Unmodified-Since when lastModified is disabled",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "fix: honor If-Unmodified-Since when lastModified is disabled"
   },
   {
@@ -1680,6 +1792,14 @@
    "title": "Count ZWJ and flag emoji as one wide glyph in get_cwidth",
    "status": "open",
    "summary": "Count ZWJ and flag emoji as one wide glyph in get_cwidth"
+  },
+  {
+   "repo": "psf/cachecontrol",
+   "number": 525,
+   "url": "https://github.com/psf/cachecontrol/pull/525",
+   "title": "Honor response Cache-Control: no-cache before reuse",
+   "status": "closed_unverified",
+   "summary": "Honor response Cache-Control: no-cache before reuse"
   },
   {
    "repo": "psycopg/psycopg",
@@ -1818,6 +1938,22 @@
    "summary": "Fix crash on numeric character references in http-equiv meta tags"
   },
   {
+   "repo": "python-pendulum/pendulum",
+   "number": 1156,
+   "url": "https://github.com/python-pendulum/pendulum/pull/1156",
+   "title": "Include years and months in AbsoluteDuration totals",
+   "status": "open",
+   "summary": "Include years and months in AbsoluteDuration totals"
+  },
+  {
+   "repo": "python-social-auth/social-core",
+   "number": 2404,
+   "url": "https://github.com/python-social-auth/social-core/pull/2404",
+   "title": "fix(utils): preserve repeated query parameters in url_add_parameters",
+   "status": "open",
+   "summary": "fix(utils): preserve repeated query parameters in url_add_parameters"
+  },
+  {
    "repo": "python-validators/validators",
    "number": 636,
    "url": "https://github.com/python-validators/validators/pull/636",
@@ -1830,7 +1966,7 @@
    "number": 1803,
    "url": "https://github.com/python-websockets/websockets/pull/1803",
    "title": "Accept multiple spaces after the Basic auth scheme",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "Accept multiple spaces after the Basic auth scheme"
   },
   {
@@ -1848,6 +1984,14 @@
    "title": "Fix reduceby with custom or vector initial values",
    "status": "open",
    "summary": "Fix reduceby with custom or vector initial values"
+  },
+  {
+   "repo": "quodlibet/mutagen",
+   "number": 820,
+   "url": "https://github.com/quodlibet/mutagen/pull/820",
+   "title": "smf: raise SMFError for truncated track events instead of IndexError",
+   "status": "open",
+   "summary": "smf: raise SMFError for truncated track events instead of IndexError"
   },
   {
    "repo": "r1chardj0n3s/parse",
@@ -1978,6 +2122,14 @@
    "summary": "Make the run print smoke resilient to citation-card resize dismissal"
   },
   {
+   "repo": "shuxiachai/academic-commercialization-agent",
+   "number": 1696,
+   "url": "https://github.com/shuxiachai/academic-commercialization-agent/pull/1696",
+   "title": "fix(brief): skip multilingual report introductions",
+   "status": "open",
+   "summary": "fix(brief): skip multilingual report introductions"
+  },
+  {
    "repo": "simonw/sqlite-utils",
    "number": 1159,
    "url": "https://github.com/simonw/sqlite-utils/pull/1159",
@@ -2024,6 +2176,14 @@
    "title": "join_with()/merge_with() return the input dict itself for a single dict",
    "status": "open",
    "summary": "join_with()/merge_with() return the input dict itself for a single dict"
+  },
+  {
+   "repo": "supercharge/promise-pool",
+   "number": 95,
+   "url": "https://github.com/supercharge/promise-pool/pull/95",
+   "title": "fix: preserve onTaskStarted/onTaskFinished handlers and corresponding-results setting in for()",
+   "status": "open",
+   "summary": "fix: preserve onTaskStarted/onTaskFinished handlers and corresponding-results setting in for()"
   },
   {
    "repo": "svg/svgo",
@@ -2256,6 +2416,14 @@
    "title": "fix: support multiple classes in getElementsByClassName and \"*\" in getElementsByTagName",
    "status": "open",
    "summary": "fix: support multiple classes in getElementsByClassName and \"*\" in getElementsByTagName"
+  },
+  {
+   "repo": "websocket-client/websocket-client",
+   "number": 1106,
+   "url": "https://github.com/websocket-client/websocket-client/pull/1106",
+   "title": "Accept uppercase WS/WSS URL schemes",
+   "status": "open",
+   "summary": "Accept uppercase WS/WSS URL schemes"
   },
   {
    "repo": "websockets/ws",
