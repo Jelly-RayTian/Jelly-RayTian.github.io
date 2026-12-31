@@ -1086,7 +1086,7 @@
    "number": 4342,
    "url": "https://github.com/naver/billboard.js/pull/4342",
    "title": "fix(dsv): do not append an empty field after a quoted field at EOF",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "fix(dsv): do not append an empty field after a quoted field at EOF"
   },
   {
