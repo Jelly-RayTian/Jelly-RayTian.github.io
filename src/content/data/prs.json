@@ -1950,6 +1950,14 @@
    "number": 2916,
    "url": "https://github.com/PyCQA/isort/pull/2916",
    "title": "identify: do not drop the statement after a bare yield",
+   "status": "closed_unverified",
+   "summary": "identify: do not drop the statement after a bare yield"
+  },
+  {
+   "repo": "PyCQA/isort",
+   "number": 2947,
+   "url": "https://github.com/PyCQA/isort/pull/2947",
+   "title": "identify: do not drop the statement after a bare yield",
    "status": "open",
    "summary": "identify: do not drop the statement after a bare yield"
   },
@@ -2094,7 +2102,7 @@
    "number": 2598,
    "url": "https://github.com/python-visualization/folium/pull/2598",
    "title": "Return empty bounds for a geometry without coordinates",
-   "status": "open",
+   "status": "merged",
    "summary": "Return empty bounds for a geometry without coordinates"
   },
   {
@@ -2198,7 +2206,7 @@
    "number": 431,
    "url": "https://github.com/restic/rest-server/pull/431",
    "title": "Publish Docker images to the GitHub Container Registry",
-   "status": "open",
+   "status": "merged",
    "summary": "Publish Docker images to the GitHub Container Registry"
   },
   {
