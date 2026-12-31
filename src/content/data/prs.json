@@ -1,6 +1,14 @@
 {
- "generated_on": "2026-12-30",
+ "generated_on": "2026-12-31",
  "prs": [
+  {
+   "repo": "23andMe/Yamale",
+   "number": 307,
+   "url": "https://github.com/23andMe/Yamale/pull/307",
+   "title": "Fix day() min/max raising TypeError for datetime values",
+   "status": "open",
+   "summary": "Fix day() min/max raising TypeError for datetime values"
+  },
   {
    "repo": "adaltas/node-csv",
    "number": 584,
@@ -72,6 +80,14 @@
    "title": "fix: copy HTTPError mutable defaults per instance",
    "status": "open",
    "summary": "fix: copy HTTPError mutable defaults per instance"
+  },
+  {
+   "repo": "arthurdejong/python-stdnum",
+   "number": 557,
+   "url": "https://github.com/arthurdejong/python-stdnum/pull/557",
+   "title": "Check the format of the AT-02 creditor identifier prefix",
+   "status": "open",
+   "summary": "Check the format of the AT-02 creditor identifier prefix"
   },
   {
    "repo": "avoidwork/filesize.js",
@@ -168,6 +184,14 @@
    "title": "Fix NumericFunction with an alphanumeric first_value",
    "status": "open",
    "summary": "Fix NumericFunction with an alphanumeric first_value"
+  },
+  {
+   "repo": "camelot-dev/camelot",
+   "number": 984,
+   "url": "https://github.com/camelot-dev/camelot/pull/984",
+   "title": "[MRG] Reject infinite coordinates in a table area",
+   "status": "open",
+   "summary": "[MRG] Reject infinite coordinates in a table area"
   },
   {
    "repo": "cdgriffith/Box",
@@ -378,6 +402,14 @@
    "summary": "Fix scheduler aborting all schedules on non-dict kwargs"
   },
   {
+   "repo": "django/asgiref",
+   "number": 641,
+   "url": "https://github.com/django/asgiref/pull/641",
+   "title": "Fixed WsgiToAsgi crashing on non-ASCII query strings.",
+   "status": "open",
+   "summary": "Fixed WsgiToAsgi crashing on non-ASCII query strings."
+  },
+  {
    "repo": "dongdongbh/Mindwtr",
    "number": 1610,
    "url": "https://github.com/dongdongbh/Mindwtr/pull/1610",
@@ -434,12 +466,28 @@
    "summary": "🐛 FIX: Keep SyntaxTreeNode parent in sync when children are reassigned"
   },
   {
+   "repo": "express-rate-limit/express-rate-limit",
+   "number": 740,
+   "url": "https://github.com/express-rate-limit/express-rate-limit/pull/740",
+   "title": "fix: do not create a client when decrementing an unknown key in MemoryStore",
+   "status": "open",
+   "summary": "fix: do not create a client when decrementing an unknown key in MemoryStore"
+  },
+  {
    "repo": "expressjs/body-parser",
    "number": 806,
    "url": "https://github.com/expressjs/body-parser/pull/806",
    "title": "fix: treat defaultCharset case-insensitively",
    "status": "closed_unverified",
    "summary": "fix: treat defaultCharset case-insensitively"
+  },
+  {
+   "repo": "expressjs/session",
+   "number": 1169,
+   "url": "https://github.com/expressjs/session/pull/1169",
+   "title": "fix: ignore non-string cookie values when reading the session ID",
+   "status": "open",
+   "summary": "fix: ignore non-string cookie values when reading the session ID"
   },
   {
    "repo": "fabiocaccamo/python-benedict",
@@ -522,12 +570,28 @@
    "summary": "[snapshot] Include broken symlinks in DirectorySnapshot"
   },
   {
+   "repo": "graphology/graphology",
+   "number": 576,
+   "url": "https://github.com/graphology/graphology/pull/576",
+   "title": "[operators] fixing disjointUnion with \"__proto__\" node keys",
+   "status": "open",
+   "summary": "[operators] fixing disjointUnion with \"__proto__\" node keys"
+  },
+  {
    "repo": "graphql-python/graphql-core",
    "number": 336,
    "url": "https://github.com/graphql-python/graphql-core/pull/336",
    "title": "Reject all control characters in is_printable_as_block_string",
    "status": "merged",
    "summary": "Reject all control characters in is_printable_as_block_string"
+  },
+  {
+   "repo": "gruns/furl",
+   "number": 240,
+   "url": "https://github.com/gruns/furl/pull/240",
+   "title": "Do not double-encode percent escapes in path segments",
+   "status": "open",
+   "summary": "Do not double-encode percent escapes in path segments"
   },
   {
    "repo": "guessit-io/guessit",
@@ -650,6 +714,14 @@
    "summary": "Count augmented assignments as uses of their target"
   },
   {
+   "repo": "jiggzson/nerdamer",
+   "number": 701,
+   "url": "https://github.com/jiggzson/nerdamer/pull/701",
+   "title": "fix(hypot): only apply the sin/cos identity for equal arguments",
+   "status": "open",
+   "summary": "fix(hypot): only apply the sin/cos identity for equal arguments"
+  },
+  {
    "repo": "john-kurkowski/tldextract",
    "number": 401,
    "url": "https://github.com/john-kurkowski/tldextract/pull/401",
@@ -674,6 +746,14 @@
    "summary": "fix: parse a lone \"=\" as an empty-name, empty-value cookie"
   },
   {
+   "repo": "jsonata-js/jsonata",
+   "number": 947,
+   "url": "https://github.com/jsonata-js/jsonata/pull/947",
+   "title": "Reject malformed hex/octal/binary strings in $number instead of returning NaN",
+   "status": "open",
+   "summary": "Reject malformed hex/octal/binary strings in $number instead of returning NaN"
+  },
+  {
    "repo": "jsonpath-ng/jsonpath-ng",
    "number": 375,
    "url": "https://github.com/jsonpath-ng/jsonpath-ng/pull/375",
@@ -688,6 +768,14 @@
    "title": "Fix to_csv() dropping attributes that appear only on later objects",
    "status": "open",
    "summary": "Fix to_csv() dropping attributes that appear only on later objects"
+  },
+  {
+   "repo": "jupytext/jupytext",
+   "number": 1766,
+   "url": "https://github.com/jupytext/jupytext/pull/1766",
+   "title": "Strip a UTF-8 byte order mark when reading notebooks",
+   "status": "open",
+   "summary": "Strip a UTF-8 byte order mark when reading notebooks"
   },
   {
    "repo": "kennethreitz/maya",
@@ -826,6 +914,14 @@
    "summary": "fix(sirv): do not crash when a cached file is deleted after startup"
   },
   {
+   "repo": "mapbox/pbf",
+   "number": 164,
+   "url": "https://github.com/mapbox/pbf/pull/164",
+   "title": "fix(compile): handle inf/nan and non-decimal proto2 defaults",
+   "status": "open",
+   "summary": "fix(compile): handle inf/nan and non-decimal proto2 defaults"
+  },
+  {
    "repo": "markedjs/marked",
    "number": 4488,
    "url": "https://github.com/markedjs/marked/pull/4488",
@@ -912,6 +1008,14 @@
    "title": "fix: return HTTP 200 for Flask field execution errors",
    "status": "open",
    "summary": "fix: return HTTP 200 for Flask field execution errors"
+  },
+  {
+   "repo": "mirumee/ariadne",
+   "number": 1357,
+   "url": "https://github.com/mirumee/ariadne/pull/1357",
+   "title": "fix: decode global IDs whose ID part contains colons",
+   "status": "open",
+   "summary": "fix: decode global IDs whose ID part contains colons"
   },
   {
    "repo": "miyuchina/mistletoe",
@@ -1698,6 +1802,14 @@
    "summary": "Set WSGI SERVER_PORT as a string"
   },
   {
+   "repo": "piccolo-orm/piccolo",
+   "number": 1493,
+   "url": "https://github.com/piccolo-orm/piccolo/pull/1493",
+   "title": "Render bytes and timedelta values as valid SQL literals in check constraints",
+   "status": "open",
+   "summary": "Render bytes and timedelta values as valid SQL literals in check constraints"
+  },
+  {
    "repo": "pikepdf/pikepdf",
    "number": 807,
    "url": "https://github.com/pikepdf/pikepdf/pull/807",
@@ -1728,6 +1840,14 @@
    "title": "configure: fall back to 'vdirsyncer showconfig' if vdirsyncer can't be imported",
    "status": "closed_unverified",
    "summary": "configure: fall back to 'vdirsyncer showconfig' if vdirsyncer can't be imported"
+  },
+  {
+   "repo": "pinterest/pymemcache",
+   "number": 675,
+   "url": "https://github.com/pinterest/pymemcache/pull/675",
+   "title": "Fix FallbackClient.get_many/gets_many to fall back per missing key",
+   "status": "open",
+   "summary": "Fix FallbackClient.get_many/gets_many to fall back per missing key"
   },
   {
    "repo": "postcss/autoprefixer",
@@ -1840,6 +1960,14 @@
    "title": "Groovy: lex `/` after an operand as division, not a slashy string",
    "status": "merged",
    "summary": "Groovy: lex `/` after an operand as division, not a slashy string"
+  },
+  {
+   "repo": "pyjanitor-devs/pyjanitor",
+   "number": 1964,
+   "url": "https://github.com/pyjanitor-devs/pyjanitor/pull/1964",
+   "title": "[BUG] Raise JanitorError for wrong number of names in deconcatenate_column",
+   "status": "open",
+   "summary": "[BUG] Raise JanitorError for wrong number of names in deconcatenate_column"
   },
   {
    "repo": "Pylons/waitress",
@@ -1962,6 +2090,14 @@
    "summary": "Reject base32/base64 encodings with nonzero pad bits"
   },
   {
+   "repo": "python-visualization/folium",
+   "number": 2598,
+   "url": "https://github.com/python-visualization/folium/pull/2598",
+   "title": "Return empty bounds for a geometry without coordinates",
+   "status": "open",
+   "summary": "Return empty bounds for a geometry without coordinates"
+  },
+  {
    "repo": "python-websockets/websockets",
    "number": 1803,
    "url": "https://github.com/python-websockets/websockets/pull/1803",
@@ -2000,6 +2136,14 @@
    "title": "Allow date-only input for the ts type",
    "status": "open",
    "summary": "Allow date-only input for the ts type"
+  },
+  {
+   "repo": "radashi-org/radashi",
+   "number": 537,
+   "url": "https://github.com/radashi-org/radashi/pull/537",
+   "title": "fix(round): avoid NaN when shifting very large numbers",
+   "status": "open",
+   "summary": "fix(round): avoid NaN when shifting very large numbers"
   },
   {
    "repo": "rails/rails",
@@ -2288,6 +2432,14 @@
    "title": "Fix Pyright override diagnostics for Application.main",
    "status": "open",
    "summary": "Fix Pyright override diagnostics for Application.main"
+  },
+  {
+   "repo": "tomerfiliba/plumbum",
+   "number": 899,
+   "url": "https://github.com/tomerfiliba/plumbum/pull/899",
+   "title": "fix(cli): preserve case in Set callable validators and match all_markers case-insensitively",
+   "status": "open",
+   "summary": "fix(cli): preserve case in Set callable validators and match all_markers case-insensitively"
   },
   {
    "repo": "topydo/topydo",
@@ -2584,6 +2736,14 @@
    "title": "fix: apply parametrize ids/tags to Param values that don't set their own",
    "status": "merged",
    "summary": "fix: apply parametrize ids/tags to Param values that don't set their own"
+  },
+  {
+   "repo": "Yomguithereal/talisman",
+   "number": 198,
+   "url": "https://github.com/Yomguithereal/talisman/pull/198",
+   "title": "fix(metrics/canberra): treat a zero coordinate pair as contributing 0",
+   "status": "open",
+   "summary": "fix(metrics/canberra): treat a zero coordinate pair as contributing 0"
   },
   {
    "repo": "yoopta-editor/Yoopta-Editor",
