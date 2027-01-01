@@ -34,6 +34,14 @@
    "summary": "fix(csv-generate): report column function errors instead of crashing or hanging"
   },
   {
+   "repo": "af/envalid",
+   "number": 269,
+   "url": "https://github.com/af/envalid/pull/269",
+   "title": "fix: email() must reject clearly invalid addresses",
+   "status": "open",
+   "summary": "fix: email() must reject clearly invalid addresses"
+  },
+  {
    "repo": "agronholm/apscheduler",
    "number": 1294,
    "url": "https://github.com/agronholm/apscheduler/pull/1294",
@@ -106,12 +114,28 @@
    "summary": "Fix too-long words being treated as correct"
   },
   {
+   "repo": "bashtage/arch",
+   "number": 1146,
+   "url": "https://github.com/bashtage/arch/pull/1146",
+   "title": "BUG: Raise for constant columns in optimal_block_length instead of returning NaN",
+   "status": "open",
+   "summary": "BUG: Raise for constant columns in optimal_block_length instead of returning NaN"
+  },
+  {
    "repo": "bear/parsedatetime",
    "number": 566,
    "url": "https://github.com/bear/parsedatetime/pull/566",
    "title": "Return NotImplemented from pdtContext.__eq__ for other types",
    "status": "merged",
    "summary": "Return NotImplemented from pdtContext.__eq__ for other types"
+  },
+  {
+   "repo": "behave/behave",
+   "number": 1375,
+   "url": "https://github.com/behave/behave/pull/1375",
+   "title": "Fix UserDataNamespace keys()/items() with an empty namespace",
+   "status": "open",
+   "summary": "Fix UserDataNamespace keys()/items() with an empty namespace"
   },
   {
    "repo": "Belval/pdf2image",
@@ -266,6 +290,14 @@
    "summary": "fix: support timeouts and backoffs longer than setTimeout's 32-bit limit"
   },
   {
+   "repo": "cosmiconfig/cosmiconfig",
+   "number": 383,
+   "url": "https://github.com/cosmiconfig/cosmiconfig/pull/383",
+   "title": "fix: do not cache failed async loads/searches",
+   "status": "open",
+   "summary": "fix: do not cache failed async loads/searches"
+  },
+  {
    "repo": "coveragepy/coveragepy",
    "number": 2475,
    "url": "https://github.com/coveragepy/coveragepy/pull/2475",
@@ -402,6 +434,14 @@
    "summary": "Fix scheduler aborting all schedules on non-dict kwargs"
   },
   {
+   "repo": "django-waffle/django-waffle",
+   "number": 624,
+   "url": "https://github.com/django-waffle/django-waffle/pull/624",
+   "title": "Apply WAFFLE_CACHE_PREFIX to the get_all() cache keys",
+   "status": "open",
+   "summary": "Apply WAFFLE_CACHE_PREFIX to the get_all() cache keys"
+  },
+  {
    "repo": "django/asgiref",
    "number": 641,
    "url": "https://github.com/django/asgiref/pull/641",
@@ -456,6 +496,14 @@
    "title": "Fix undefined options crashing or printing \"undefined\"",
    "status": "open",
    "summary": "Fix undefined options crashing or printing \"undefined\""
+  },
+  {
+   "repo": "evansd/whitenoise",
+   "number": 755,
+   "url": "https://github.com/evansd/whitenoise/pull/755",
+   "title": "Fix static prefix when FORCE_SCRIPT_NAME is a string prefix of STATIC_URL",
+   "status": "open",
+   "summary": "Fix static prefix when FORCE_SCRIPT_NAME is a string prefix of STATIC_URL"
   },
   {
    "repo": "executablebooks/markdown-it-py",
@@ -528,6 +576,14 @@
    "title": "Fix wrong CONVERT conversion factors (pica/Pica, ly3, eV, gauss, and others)",
    "status": "open",
    "summary": "Fix wrong CONVERT conversion factors (pica/Pica, ly3, eV, gauss, and others)"
+  },
+  {
+   "repo": "frictionlessdata/frictionless-py",
+   "number": 1921,
+   "url": "https://github.com/frictionlessdata/frictionless-py/pull/1921",
+   "title": "fix: validate yearmonth values given as a tuple or list",
+   "status": "open",
+   "summary": "fix: validate yearmonth values given as a tuple or list"
   },
   {
    "repo": "gajus/table",
@@ -618,6 +674,14 @@
    "summary": "Raise TypeError for a missing required argument in wraps"
   },
   {
+   "repo": "holoviz/param",
+   "number": 1332,
+   "url": "https://github.com/holoviz/param/pull/1332",
+   "title": "fix: Round-trip empty ListSelector/ObjectSelector selections in dict serialization",
+   "status": "open",
+   "summary": "fix: Round-trip empty ListSelector/ObjectSelector selections in dict serialization"
+  },
+  {
    "repo": "ics-py/ics-py",
    "number": 447,
    "url": "https://github.com/ics-py/ics-py/pull/447",
@@ -662,7 +726,7 @@
    "number": 449,
    "url": "https://github.com/isaacs/node-lru-cache/pull/449",
    "title": "fix: validate per-entry ttl values",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "fix: validate per-entry ttl values"
   },
   {
@@ -736,6 +800,14 @@
    "title": "Fix xterm256gray_from_rgb to return the nearest grayscale entry",
    "status": "open",
    "summary": "Fix xterm256gray_from_rgb to return the nearest grayscale entry"
+  },
+  {
+   "repo": "jschneier/django-storages",
+   "number": 1636,
+   "url": "https://github.com/jschneier/django-storages/pull/1636",
+   "title": "Fix clean_name() not normalizing Windows-style paths with . or .. components",
+   "status": "open",
+   "summary": "Fix clean_name() not normalizing Windows-style paths with . or .. components"
   },
   {
    "repo": "jshttp/cookie",
@@ -882,6 +954,14 @@
    "summary": "Reject a negative border set after construction"
   },
   {
+   "repo": "lk-geimfari/mimesis",
+   "number": 1811,
+   "url": "https://github.com/lk-geimfari/mimesis/pull/1811",
+   "title": "fix(internet): do not generate private-use ASNs in asn()",
+   "status": "open",
+   "summary": "fix(internet): do not generate private-use ASNs in asn()"
+  },
+  {
    "repo": "llmmanorg/llmman",
    "number": 1266,
    "url": "https://github.com/llmmanorg/llmman/pull/1266",
@@ -920,6 +1000,14 @@
    "title": "Do not discard parses with quoted reserved-word identifiers",
    "status": "open",
    "summary": "Do not discard parses with quoted reserved-word identifiers"
+  },
+  {
+   "repo": "magmax/python-inquirer",
+   "number": 732,
+   "url": "https://github.com/magmax/python-inquirer/pull/732",
+   "title": "Do not mutate the caller's choices list",
+   "status": "open",
+   "summary": "Do not mutate the caller's choices list"
   },
   {
    "repo": "mapbox/pbf",
@@ -1086,7 +1174,7 @@
    "number": 968,
    "url": "https://github.com/NaturalIntelligence/fast-xml-parser/pull/968",
    "title": "fix(validator): reject content after a self-closing root element",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "fix(validator): reject content after a self-closing root element"
   },
   {
@@ -1184,6 +1272,14 @@
    "title": "test(backend): add DictVectorizer conformance cases",
    "status": "open",
    "summary": "test(backend): add DictVectorizer conformance cases"
+  },
+  {
+   "repo": "open-circle/valibot",
+   "number": 1927,
+   "url": "https://github.com/open-circle/valibot/pull/1927",
+   "title": "fix(isbn): reject leading, trailing and consecutive separators",
+   "status": "open",
+   "summary": "fix(isbn): reject leading, trailing and consecutive separators"
   },
   {
    "repo": "pallets-eco/croniter",
@@ -1970,6 +2066,14 @@
    "summary": "identify: do not drop the statement after a bare yield"
   },
   {
+   "repo": "pyexcel/pyexcel",
+   "number": 389,
+   "url": "https://github.com/pyexcel/pyexcel/pull/389",
+   "title": "Raise IndexError for an out-of-range sheet index",
+   "status": "open",
+   "summary": "Raise IndexError for an out-of-range sheet index"
+  },
+  {
    "repo": "pygments/pygments",
    "number": 3659,
    "url": "https://github.com/pygments/pygments/pull/3659",
@@ -1998,7 +2102,7 @@
    "number": 1304,
    "url": "https://github.com/PyMySQL/PyMySQL/pull/1304",
    "title": "Escape subclass instances with their base type's encoder",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "Escape subclass instances with their base type's encoder"
   },
   {
@@ -2234,6 +2338,14 @@
    "summary": "Return False when comparing a dns.set.Set with a non-Set"
   },
   {
+   "repo": "scikit-bio/scikit-bio",
+   "number": 2843,
+   "url": "https://github.com/scikit-bio/scikit-bio/pull/2843",
+   "title": "BUG: Validate delta in multi_replace",
+   "status": "open",
+   "summary": "BUG: Validate delta in multi_replace"
+  },
+  {
    "repo": "scrapy/parsel",
    "number": 408,
    "url": "https://github.com/scrapy/parsel/pull/408",
@@ -2296,6 +2408,14 @@
    "title": "TypeTracker: do not detect non-integer floats as integer",
    "status": "open",
    "summary": "TypeTracker: do not detect non-integer floats as integer"
+  },
+  {
+   "repo": "simov/slugify",
+   "number": 235,
+   "url": "https://github.com/simov/slugify/pull/235",
+   "title": "fix: remove every occurrence for string and non-global RegExp remove options",
+   "status": "open",
+   "summary": "fix: remove every occurrence for string and non-global RegExp remove options"
   },
   {
    "repo": "simplejson/simplejson",
@@ -2386,6 +2506,14 @@
    "summary": "fix: acknowledge a message only once under concurrent ack calls"
   },
   {
+   "repo": "taverntesting/tavern",
+   "number": 1227,
+   "url": "https://github.com/taverntesting/tavern/pull/1227",
+   "title": "fix: raise MissingFormatError for a missing !force_include variable",
+   "status": "open",
+   "summary": "fix: raise MissingFormatError for a missing !force_include variable"
+  },
+  {
    "repo": "temporalio/sdk-python",
    "number": 2297,
    "url": "https://github.com/temporalio/sdk-python/pull/2297",
@@ -2448,6 +2576,14 @@
    "title": "Escape XML special characters in root element attributes",
    "status": "open",
    "summary": "Escape XML special characters in root element attributes"
+  },
+  {
+   "repo": "tmbo/questionary",
+   "number": 540,
+   "url": "https://github.com/tmbo/questionary/pull/540",
+   "title": "Match a fresh Choice/dict default by value in select/checkbox",
+   "status": "open",
+   "summary": "Match a fresh Choice/dict default by value in select/checkbox"
   },
   {
    "repo": "tomerfiliba/plumbum",
@@ -2760,6 +2896,14 @@
    "title": "fix: apply parametrize ids/tags to Param values that don't set their own",
    "status": "merged",
    "summary": "fix: apply parametrize ids/tags to Param values that don't set their own"
+  },
+  {
+   "repo": "yahoo/serialize-javascript",
+   "number": 252,
+   "url": "https://github.com/yahoo/serialize-javascript/pull/252",
+   "title": "fix: throw TypeError instead of stack overflow on circular Map/Set",
+   "status": "open",
+   "summary": "fix: throw TypeError instead of stack overflow on circular Map/Set"
   },
   {
    "repo": "Yomguithereal/talisman",
