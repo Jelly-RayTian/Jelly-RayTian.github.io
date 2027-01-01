@@ -1005,7 +1005,7 @@
    "repo": "magmax/python-inquirer",
    "number": 732,
    "url": "https://github.com/magmax/python-inquirer/pull/732",
-   "title": "Do not mutate the caller's choices list",
+   "title": "Do not add duplicate 'other' choice when reusing choices",
    "status": "open",
    "summary": "Do not mutate the caller's choices list"
   },
@@ -2126,7 +2126,7 @@
    "number": 3853,
    "url": "https://github.com/pypa/virtualenv/pull/3853",
    "title": "Quote non-UTF-8 filesystem bytes in bash and xonsh activation scripts",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "Quote non-UTF-8 filesystem bytes in bash and xonsh activation scripts"
   },
   {
