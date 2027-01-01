@@ -206,7 +206,7 @@
    "number": 497,
    "url": "https://github.com/callowayproject/bump-my-version/pull/497",
    "title": "Fix NumericFunction with an alphanumeric first_value",
-   "status": "open",
+   "status": "merged",
    "summary": "Fix NumericFunction with an alphanumeric first_value"
   },
   {
@@ -390,7 +390,7 @@
    "number": 355,
    "url": "https://github.com/daviddrysdale/python-phonenumbers/pull/355",
    "title": "Show the CountryCodeSource name in PhoneNumber.__unicode__, like Java",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "Show the CountryCodeSource name in PhoneNumber.__unicode__, like Java"
   },
   {
@@ -774,7 +774,7 @@
    "number": 484,
    "url": "https://github.com/jendrikseipp/vulture/pull/484",
    "title": "Count augmented assignments as uses of their target",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "Count augmented assignments as uses of their target"
   },
   {
