@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-31",
+ "generated_on": "2027-01-01",
  "prs": [
   {
    "repo": "23andMe/Yamale",
@@ -912,6 +912,14 @@
    "title": "fix(sirv): do not crash when a cached file is deleted after startup",
    "status": "open",
    "summary": "fix(sirv): do not crash when a cached file is deleted after startup"
+  },
+  {
+   "repo": "macbre/sql-metadata",
+   "number": 763,
+   "url": "https://github.com/macbre/sql-metadata/pull/763",
+   "title": "Do not discard parses with quoted reserved-word identifiers",
+   "status": "open",
+   "summary": "Do not discard parses with quoted reserved-word identifiers"
   },
   {
    "repo": "mapbox/pbf",
@@ -2432,6 +2440,14 @@
    "title": "Make readable() synchronous on text files, matching binary files",
    "status": "open",
    "summary": "Make readable() synchronous on text files, matching binary files"
+  },
+  {
+   "repo": "tkrajina/gpxpy",
+   "number": 367,
+   "url": "https://github.com/tkrajina/gpxpy/pull/367",
+   "title": "Escape XML special characters in root element attributes",
+   "status": "open",
+   "summary": "Escape XML special characters in root element attributes"
   },
   {
    "repo": "tomerfiliba/plumbum",
