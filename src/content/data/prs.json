@@ -1,5 +1,5 @@
 {
- "generated_on": "2027-01-01",
+ "generated_on": "2027-01-02",
  "prs": [
   {
    "repo": "23andMe/Yamale",
@@ -66,6 +66,14 @@
    "summary": "Reject empty bytes and other falsy invalid query values"
   },
   {
+   "repo": "airspeed-velocity/asv",
+   "number": 1648,
+   "url": "https://github.com/airspeed-velocity/asv/pull/1648",
+   "title": "fix: write regression feed timestamps in UTC",
+   "status": "open",
+   "summary": "fix: write regression feed timestamps in UTC"
+  },
+  {
    "repo": "alecthomas/voluptuous",
    "number": 589,
    "url": "https://github.com/alecthomas/voluptuous/pull/589",
@@ -88,6 +96,14 @@
    "title": "fix: copy HTTPError mutable defaults per instance",
    "status": "open",
    "summary": "fix: copy HTTPError mutable defaults per instance"
+  },
+  {
+   "repo": "arktypeio/arktype",
+   "number": 1867,
+   "url": "https://github.com/arktypeio/arktype/pull/1867",
+   "title": "fix(util): keep string enum members colliding with numeric member names in enumValues",
+   "status": "open",
+   "summary": "fix(util): keep string enum members colliding with numeric member names in enumValues"
   },
   {
    "repo": "arthurdejong/python-stdnum",
@@ -178,6 +194,14 @@
    "summary": "Fix forward history search skipping entries with include_current"
   },
   {
+   "repo": "bradymholt/cRonstrue",
+   "number": 527,
+   "url": "https://github.com/bradymholt/cRonstrue/pull/527",
+   "title": "fix: reject malformed day-of-week 'L' expressions instead of describing them with 'undefined'",
+   "status": "open",
+   "summary": "fix: reject malformed day-of-week 'L' expressions instead of describing them with 'undefined'"
+  },
+  {
    "repo": "broofa/mime",
    "number": 375,
    "url": "https://github.com/broofa/mime/pull/375",
@@ -192,6 +216,14 @@
    "title": "Strip event-handler attributes in clean_attributes",
    "status": "open",
    "summary": "Strip event-handler attributes in clean_attributes"
+  },
+  {
+   "repo": "bw2/ConfigArgParse",
+   "number": 385,
+   "url": "https://github.com/bw2/ConfigArgParse/pull/385",
+   "title": "fix: read every file when a config-file arg is repeated",
+   "status": "open",
+   "summary": "fix: read every file when a config-file arg is repeated"
   },
   {
    "repo": "C2FO/fast-csv",
@@ -384,6 +416,14 @@
    "title": "feat(settings): refresh model suggestions without changing selection",
    "status": "merged",
    "summary": ""
+  },
+  {
+   "repo": "danmactough/node-feedparser",
+   "number": 310,
+   "url": "https://github.com/danmactough/node-feedparser/pull/310",
+   "title": "fix: resolve unquoted HTML attribute values containing slashes",
+   "status": "open",
+   "summary": "fix: resolve unquoted HTML attribute values containing slashes"
   },
   {
    "repo": "daviddrysdale/python-phonenumbers",
@@ -602,6 +642,14 @@
    "summary": "feat: allow restoring into an existing directory"
   },
   {
+   "repo": "getmoto/moto",
+   "number": 10808,
+   "url": "https://github.com/getmoto/moto/pull/10808",
+   "title": "fix(paginator): make parameter checksum stable across processes",
+   "status": "open",
+   "summary": "fix(paginator): make parameter checksum stable across processes"
+  },
+  {
    "repo": "gitui-org/gitui",
    "number": 3074,
    "url": "https://github.com/gitui-org/gitui/pull/3074",
@@ -664,6 +712,14 @@
    "title": "Fix contains_inanyorder when greedy matcher assignment fails",
    "status": "open",
    "summary": "Fix contains_inanyorder when greedy matcher assignment fails"
+  },
+  {
+   "repo": "harrisiirak/cron-parser",
+   "number": 554,
+   "url": "https://github.com/harrisiirak/cron-parser/pull/554",
+   "title": "fix(fields): include nthDayOfWeek in day-of-week serialization",
+   "status": "open",
+   "summary": "fix(fields): include nthDayOfWeek in day-of-week serialization"
   },
   {
    "repo": "hgrecco/pint",
@@ -850,12 +906,28 @@
    "summary": "Strip a UTF-8 byte order mark when reading notebooks"
   },
   {
+   "repo": "jxmorris12/language_tool_python",
+   "number": 289,
+   "url": "https://github.com/jxmorris12/language_tool_python/pull/289",
+   "title": "fix: do not exhaust a generator of supported languages in LanguageTag",
+   "status": "open",
+   "summary": "fix: do not exhaust a generator of supported languages in LanguageTag"
+  },
+  {
    "repo": "kennethreitz/maya",
    "number": 213,
    "url": "https://github.com/kennethreitz/maya/pull/213",
    "title": "Reject non-positive intervals in maya.intervals()",
    "status": "open",
    "summary": "Reject non-positive intervals in maya.intervals()"
+  },
+  {
+   "repo": "kentcdodds/match-sorter",
+   "number": 193,
+   "url": "https://github.com/kentcdodds/match-sorter/pull/193",
+   "title": "fix: rank matches after a hyphen or non-space whitespace as word starts",
+   "status": "open",
+   "summary": "fix: rank matches after a hyphen or non-space whitespace as word starts"
   },
   {
    "repo": "kevin1024/vcrpy",
@@ -914,6 +986,14 @@
    "summary": "Fix Interpreter.__getattr__ impersonating dunder methods"
   },
   {
+   "repo": "lebrice/SimpleParsing",
+   "number": 396,
+   "url": "https://github.com/lebrice/SimpleParsing/pull/396",
+   "title": "fix: keep every file when --config_path is repeated",
+   "status": "open",
+   "summary": "fix: keep every file when --config_path is repeated"
+  },
+  {
    "repo": "lepture/mistune",
    "number": 591,
    "url": "https://github.com/lepture/mistune/pull/591",
@@ -952,6 +1032,14 @@
    "title": "Reject a negative border set after construction",
    "status": "merged",
    "summary": "Reject a negative border set after construction"
+  },
+  {
+   "repo": "linuxscout/pyarabic",
+   "number": 164,
+   "url": "https://github.com/linuxscout/pyarabic/pull/164",
+   "title": "Return text unchanged from trans.convert() for identity and unknown source codes",
+   "status": "open",
+   "summary": "Return text unchanged from trans.convert() for identity and unknown source codes"
   },
   {
    "repo": "lk-geimfari/mimesis",
@@ -1136,6 +1224,14 @@
    "title": "Fix #2871: keep privileged tabs when using the Reopen in Container shortcut",
    "status": "open",
    "summary": "Fix #2871: keep privileged tabs when using the Reopen in Container shortcut"
+  },
+  {
+   "repo": "mozillazg/python-pinyin",
+   "number": 429,
+   "url": "https://github.com/mozillazg/python-pinyin/pull/429",
+   "title": "Raise ValueError for invalid errors value instead of silently dropping characters",
+   "status": "open",
+   "summary": "Raise ValueError for invalid errors value instead of silently dropping characters"
   },
   {
    "repo": "mpmath/mpmath",
@@ -1914,6 +2010,14 @@
    "summary": "Render bytes and timedelta values as valid SQL literals in check constraints"
   },
   {
+   "repo": "pika/pika",
+   "number": 2010,
+   "url": "https://github.com/pika/pika/pull/2010",
+   "title": "Reject non-integer prefetch values in basic_qos validation",
+   "status": "open",
+   "summary": "Reject non-integer prefetch values in basic_qos validation"
+  },
+  {
    "repo": "pikepdf/pikepdf",
    "number": 807,
    "url": "https://github.com/pikepdf/pikepdf/pull/807",
@@ -2088,6 +2192,14 @@
    "title": "[BUG] Raise JanitorError for wrong number of names in deconcatenate_column",
    "status": "open",
    "summary": "[BUG] Raise JanitorError for wrong number of names in deconcatenate_column"
+  },
+  {
+   "repo": "Pylons/pyramid",
+   "number": 3895,
+   "url": "https://github.com/Pylons/pyramid/pull/3895",
+   "title": "Compare hostnames case-insensitively in is_same_domain",
+   "status": "open",
+   "summary": "Compare hostnames case-insensitively in is_same_domain"
   },
   {
    "repo": "Pylons/waitress",
@@ -2426,6 +2538,14 @@
    "summary": "Do not truncate simplejson.tool outfile before the input parses"
   },
   {
+   "repo": "skyfielders/python-skyfield",
+   "number": 1186,
+   "url": "https://github.com/skyfielders/python-skyfield/pull/1186",
+   "title": "Preserve preference/signed when copying an Angle, and reject Angle() with no value",
+   "status": "open",
+   "summary": "Preserve preference/signed when copying an Angle, and reject Angle() with no value"
+  },
+  {
    "repo": "sloria/environs",
    "number": 530,
    "url": "https://github.com/sloria/environs/pull/530",
@@ -2474,6 +2594,14 @@
    "summary": "fix(applyTransforms): apply transforms to paths with a style attribute"
   },
   {
+   "repo": "swansonk14/typed-argument-parser",
+   "number": 215,
+   "url": "https://github.com/swansonk14/typed-argument-parser/pull/215",
+   "title": "fix: reject empty string for explicit boolean arguments",
+   "status": "open",
+   "summary": "fix: reject empty string for explicit boolean arguments"
+  },
+  {
    "repo": "syrupy-project/syrupy",
    "number": 1385,
    "url": "https://github.com/syrupy-project/syrupy/pull/1385",
@@ -2496,6 +2624,14 @@
    "title": "fix: querySelector should not return text nodes",
    "status": "open",
    "summary": "fix: querySelector should only return elements"
+  },
+  {
+   "repo": "tarpas/pytest-testmon",
+   "number": 303,
+   "url": "https://github.com/tarpas/pytest-testmon/pull/303",
+   "title": "Fix git_current_branch for branch names containing slashes",
+   "status": "open",
+   "summary": "Fix git_current_branch for branch names containing slashes"
   },
   {
    "repo": "taskiq-python/taskiq",
@@ -2560,6 +2696,14 @@
    "title": "Reject too few values for fixed-length tuple hints in value_to_type",
    "status": "closed_unverified",
    "summary": "Reject too few values for fixed-length tuple hints in value_to_type"
+  },
+  {
+   "repo": "thysultan/stylis",
+   "number": 405,
+   "url": "https://github.com/thysultan/stylis/pull/405",
+   "title": "fix: preserve @charset when serializing",
+   "status": "open",
+   "summary": "fix: preserve @charset when serializing"
   },
   {
    "repo": "Tinche/aiofiles",
@@ -2632,6 +2776,14 @@
    "title": "fix: handle help and version flags without installing hooks",
    "status": "closed_unverified",
    "summary": "fix: handle help and version flags without installing hooks"
+  },
+  {
+   "repo": "uber/h3-py",
+   "number": 529,
+   "url": "https://github.com/uber/h3-py/pull/529",
+   "title": "Copy LatLngPoly hole loops on construction",
+   "status": "open",
+   "summary": "Copy LatLngPoly hole loops on construction"
   },
   {
    "repo": "unifiedjs/unified",
@@ -2720,6 +2872,14 @@
    "title": "fix(cache): report cached scrobble batch results",
    "status": "merged",
    "summary": "fix(cache): report cached scrobble batch results"
+  },
+  {
+   "repo": "webdiscus/ansis",
+   "number": 64,
+   "url": "https://github.com/webdiscus/ansis/pull/64",
+   "title": "fix: strip DCS/APC/PM/SOS string sequences in ansis.strip()",
+   "status": "open",
+   "summary": "fix: strip DCS/APC/PM/SOS string sequences in ansis.strip()"
   },
   {
    "repo": "WebReflection/linkedom",
