@@ -614,7 +614,7 @@
    "number": 309,
    "url": "https://github.com/formulajs/formulajs/pull/309",
    "title": "Fix wrong CONVERT conversion factors (pica/Pica, ly3, eV, gauss, and others)",
-   "status": "open",
+   "status": "merged",
    "summary": "Fix wrong CONVERT conversion factors (pica/Pica, ly3, eV, gauss, and others)"
   },
   {
@@ -870,7 +870,7 @@
    "number": 302,
    "url": "https://github.com/jshttp/cookie/pull/302",
    "title": "fix: parse a lone \"=\" as an empty-name, empty-value cookie",
-   "status": "open",
+   "status": "merged",
    "summary": "fix: parse a lone \"=\" as an empty-name, empty-value cookie"
   },
   {
@@ -1182,7 +1182,7 @@
    "number": 1239,
    "url": "https://github.com/mholt/PapaParse/pull/1239",
    "title": "Fix StringStreamer prototype inheritance",
-   "status": "open",
+   "status": "merged",
    "summary": "Fix StringStreamer prototype inheritance"
   },
   {
@@ -2878,7 +2878,7 @@
    "number": 64,
    "url": "https://github.com/webdiscus/ansis/pull/64",
    "title": "fix: strip DCS/APC/PM/SOS string sequences in ansis.strip()",
-   "status": "open",
+   "status": "closed_unverified",
    "summary": "fix: strip DCS/APC/PM/SOS string sequences in ansis.strip()"
   },
   {
